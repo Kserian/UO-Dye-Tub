@@ -20,7 +20,7 @@ namespace HueEditor
 
     public static class Updater
     {
-        public const string Repository = "Kserian/UO-Dye-Tub-Releases";
+        public const string Repository = "Kserian/UO-Dye-Tub";
 
         static WebClient Client()
         {

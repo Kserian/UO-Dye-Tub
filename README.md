@@ -4,6 +4,10 @@ A hue editor for Ultima Online, by Levy. Make your own hues and see them on a pa
 
 ![UO Dye Tub](src/help/en/main.png)
 
+## Download
+
+Get the latest version from [Releases](https://github.com/Kserian/UO-Dye-Tub/releases/latest): download the zip, unpack it and run `UO Dye Tub.exe`. The program tells you when a newer version is out.
+
 ## Features
 
 - Randomizer with gradients, variations, harmonies, crossbreeding and shine styles
@@ -14,6 +18,7 @@ A hue editor for Ultima Online, by Levy. Make your own hues and see them on a pa
 - Reads `.mul` and `.uop` client files, with a UOP ↔ MUL converter
 - Automatic backup of `hues.mul` before every save
 - English and Polish interface
+- Auto-update: at startup the program checks for a newer version and installs it after you agree
 
 ## Requirements
 
