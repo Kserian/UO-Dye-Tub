@@ -240,7 +240,7 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Deshacer y rehacer.
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Esta guía. También la abre README.exe.
 Ustawienia|Leżą w folderze config obok programu.	Ajustes|Se guardan en la carpeta config junto al programa.
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	En el juego|Solo verán un hue nuevo los jugadores con el mismo hues.mul.
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File src\\build.ps1	Para desarrolladores|Recompilar: powershell -ExecutionPolicy Bypass -File src\\build.ps1
+Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	Para desarrolladores|Recompilar: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - cómo se usa
 Wstecz	Atrás
 Dalej	Siguiente

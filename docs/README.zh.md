@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="src/welcome.png" alt="UO Dye Tub" width="420">
+  <img src="../shared/welcome.png" alt="UO Dye Tub" width="420">
 </p>
 
 <p align="center">
-  <a href="README.da.md">Dansk</a> | <a href="README.de.md">Deutsch</a> | <a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <a href="README.pl.md">Polski</a> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <a href="README.uk.md">Українська</a> | <b>中文</b> | <a href="README.ja.md">日本語</a>
+  <a href="README.da.md">Dansk</a> | <a href="README.de.md">Deutsch</a> | <a href="../README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <a href="README.pl.md">Polski</a> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <a href="README.uk.md">Українська</a> | <b>中文</b> | <a href="README.ja.md">日本語</a>
 </p>
 
 # UO Dye Tub
 
 Levy 制作的 Ultima Online hue 编辑器。调出自己的颜色，先在 paperdoll、物品图像和角色动画上查看效果，再写入 `hues.mul`。
 
-![UO Dye Tub](src/help/zh/main.png)
+![UO Dye Tub](../shared/help/zh/main.png)
 
 ## 下载
 
@@ -35,7 +35,7 @@ Levy 制作的 Ultima Online hue 编辑器。调出自己的颜色，先在 pape
 ## 构建
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File src\build.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
 ```
 
 无需 SDK：脚本使用 Windows 自带的 C# 编译器。

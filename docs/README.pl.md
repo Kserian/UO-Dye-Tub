@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="src/welcome.png" alt="UO Dye Tub" width="420">
+  <img src="../shared/welcome.png" alt="UO Dye Tub" width="420">
 </p>
 
 <p align="center">
-  <a href="README.da.md">Dansk</a> | <a href="README.de.md">Deutsch</a> | <a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <b>Polski</b> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <a href="README.uk.md">Українська</a> | <a href="README.zh.md">中文</a> | <a href="README.ja.md">日本語</a>
+  <a href="README.da.md">Dansk</a> | <a href="README.de.md">Deutsch</a> | <a href="../README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <b>Polski</b> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <a href="README.uk.md">Українська</a> | <a href="README.zh.md">中文</a> | <a href="README.ja.md">日本語</a>
 </p>
 
 # UO Dye Tub
 
 Edytor hue do Ultimy Online, autor: Levy. Twórz własne kolory i sprawdzaj je na paperdollu, na grafice przedmiotu i na animowanych postaciach, zanim zapiszesz je do `hues.mul`.
 
-![UO Dye Tub](src/help/main.png)
+![UO Dye Tub](../shared/help/main.png)
 
 ## Pobieranie
 
@@ -35,7 +35,7 @@ Windows z .NET Framework 4 i własne pliki klienta Ultima Online.
 ## Budowanie
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File src\build.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
 ```
 
 SDK nie jest potrzebne: skrypt używa kompilatora C#, który jest częścią Windows.

@@ -53,7 +53,7 @@ jobs:
           xvfb-run -a -s "-screen 0 1600x900x24" bash window.sh
       - name: Package
         run: |
-          version=$(grep -oP 'Version = "\K[0-9.]+' src/Version.cs)
+          version=$(grep -oP 'Version = "\K[0-9.]+' shared/Version.cs)
           chmod +x out/uo-dye-tub
           mkdir package && tar -czf "package/UO-Dye-Tub-linux-x64-v$version.tar.gz" -C out uo-dye-tub
       - uses: actions/upload-artifact@v4

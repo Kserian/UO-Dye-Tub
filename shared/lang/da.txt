@@ -240,7 +240,7 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Fortryd og gentag.
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Denne vejledning. README.exe åbner den også.
 Ustawienia|Leżą w folderze config obok programu.	Indstillinger|Gemmes i mappen config ved siden af programmet.
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	I spillet|Kun spillere med samme hues.mul kan se en ny hue.
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File src\\build.ps1	For udviklere|Genbyg: powershell -ExecutionPolicy Bypass -File src\\build.ps1
+Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	For udviklere|Genbyg: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - sådan bruges det
 Wstecz	Tilbage
 Dalej	Næste

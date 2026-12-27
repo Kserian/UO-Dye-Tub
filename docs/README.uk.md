@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="src/welcome.png" alt="UO Dye Tub" width="420">
+  <img src="../shared/welcome.png" alt="UO Dye Tub" width="420">
 </p>
 
 <p align="center">
-  <a href="README.da.md">Dansk</a> | <a href="README.de.md">Deutsch</a> | <a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <a href="README.pl.md">Polski</a> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <b>Українська</b> | <a href="README.zh.md">中文</a> | <a href="README.ja.md">日本語</a>
+  <a href="README.da.md">Dansk</a> | <a href="README.de.md">Deutsch</a> | <a href="../README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <a href="README.pl.md">Polski</a> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <b>Українська</b> | <a href="README.zh.md">中文</a> | <a href="README.ja.md">日本語</a>
 </p>
 
 # UO Dye Tub
 
 Редактор hue для Ultima Online від Levy. Створюйте власні кольори та дивіться їх на paperdoll, на зображеннях предметів і на анімованих персонажах, перш ніж записати в `hues.mul`.
 
-![UO Dye Tub](src/help/uk/main.png)
+![UO Dye Tub](../shared/help/uk/main.png)
 
 ## Завантаження
 
@@ -35,7 +35,7 @@ Windows із .NET Framework 4 та ваші власні файли клієнт
 ## Збірка
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File src\build.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
 ```
 
 SDK не потрібен: скрипт використовує компілятор C#, що входить до Windows.

@@ -13,26 +13,26 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="*.cs" />
-    <Compile Include="..\src\Bwt.cs;..\src\Colors.cs;..\src\Config.cs;..\src\Convert.cs;..\src\Data.cs;..\src\Files.cs;..\src\Guide.cs;..\src\Lang.cs;..\src\Render.cs;..\src\Uo.cs;..\src\Variations.cs;..\src\Version.cs" />
+    <Compile Include="..\shared\Bwt.cs;..\shared\Colors.cs;..\shared\Config.cs;..\shared\Convert.cs;..\shared\Data.cs;..\shared\Files.cs;..\shared\Guide.cs;..\shared\Lang.cs;..\shared\Render.cs;..\shared\Uo.cs;..\shared\Variations.cs;..\shared\Version.cs" />
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="..\src\lang\*.txt" LogicalName="lang.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\*.png" LogicalName="%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\zh\*.png" LogicalName="zh.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\uk\*.png" LogicalName="uk.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\ru\*.png" LogicalName="ru.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\pt\*.png" LogicalName="pt.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\ja\*.png" LogicalName="ja.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\it\*.png" LogicalName="it.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\fr\*.png" LogicalName="fr.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\es\*.png" LogicalName="es.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\en\*.png" LogicalName="en.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\de\*.png" LogicalName="de.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\help\da\*.png" LogicalName="da.%(Filename)%(Extension)" />
-    <EmbeddedResource Include="..\src\app.ico" LogicalName="app.ico" />
-    <EmbeddedResource Include="..\src\welcome.png" LogicalName="welcome.png" />
-    <EmbeddedResource Include="..\src\discord.png" LogicalName="discord.png" />
-    <EmbeddedResource Include="..\src\anims.png" LogicalName="anims.png" />
+    <EmbeddedResource Include="..\shared\lang\*.txt" LogicalName="lang.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\*.png" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\zh\*.png" LogicalName="zh.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\uk\*.png" LogicalName="uk.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\ru\*.png" LogicalName="ru.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\pt\*.png" LogicalName="pt.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\ja\*.png" LogicalName="ja.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\it\*.png" LogicalName="it.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\fr\*.png" LogicalName="fr.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\es\*.png" LogicalName="es.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\en\*.png" LogicalName="en.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\de\*.png" LogicalName="de.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\da\*.png" LogicalName="da.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\app.ico" LogicalName="app.ico" />
+    <EmbeddedResource Include="..\shared\welcome.png" LogicalName="welcome.png" />
+    <EmbeddedResource Include="..\shared\discord.png" LogicalName="discord.png" />
+    <EmbeddedResource Include="..\shared\anims.png" LogicalName="anims.png" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Avalonia" Version="11.3.*" />

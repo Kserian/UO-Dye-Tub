@@ -106,7 +106,7 @@ namespace HueEditor
                 "Aktualizacje|Przy starcie program sprawdza, czy jest nowsza wersja, i pyta, czy ją pobrać. Ręcznie: menu Pomoc.",
                 "Ustawienia|Leżą w folderze config obok programu.",
                 "W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.",
-                "Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File src\\build.ps1")
+                "Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1")
         };
     }
 }

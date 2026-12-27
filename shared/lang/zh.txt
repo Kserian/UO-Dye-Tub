@@ -240,7 +240,7 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|撤销和重做。
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|本指南。README.exe 也可打开。
 Ustawienia|Leżą w folderze config obok programu.	设置|保存在程序旁的 config 文件夹中。
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	游戏中|只有使用相同 hues.mul 的玩家才能看到新 hue。
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File src\\build.ps1	开发者|重新构建：powershell -ExecutionPolicy Bypass -File src\\build.ps1
+Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	开发者|重新构建：powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - 使用方法
 Wstecz	上一步
 Dalej	下一步

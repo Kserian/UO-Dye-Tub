@@ -326,7 +326,7 @@ namespace HueEditor
             { "F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.", "F1|This guide. README.exe opens it too." },
             { "Ustawienia|Leżą w folderze config obok programu.", "Settings|Kept in the config folder next to the program." },
             { "W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.", "In game|Only players with the same hues.mul will see a new hue." },
-            { "Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File src\\build.ps1", "For developers|Rebuild: powershell -ExecutionPolicy Bypass -File src\\build.ps1" },
+            { "Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1", "For developers|Rebuild: powershell -ExecutionPolicy Bypass -File windows\\build.ps1" },
             { " - jak używać", " - how to use" },
             { "Wstecz", "Back" },
             { "Dalej", "Next" },
