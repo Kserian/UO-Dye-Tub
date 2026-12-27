@@ -4,10 +4,14 @@ on:
   workflow_dispatch:
   push:
     branches: [test-linux]
+  release:
+    types: [published]
 
 jobs:
   build:
     runs-on: ubuntu-22.04
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
@@ -56,6 +60,14 @@ jobs:
           version=$(grep -oP 'Version = "\K[0-9.]+' shared/Version.cs)
           chmod +x out/uo-dye-tub
           mkdir package && tar -czf "package/UO-Dye-Tub-linux-x64-v$version.tar.gz" -C out uo-dye-tub
+      - name: Attach to release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd package
+          cp UO-Dye-Tub-linux-x64-v*.tar.gz UO-Dye-Tub-linux-x64.tar.gz
+          gh release upload "${{ github.event.release.tag_name }}" *.tar.gz --clobber --repo "${{ github.repository }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
