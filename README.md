@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="src/welcome.png" alt="UO Dye Tub" width="420">
+</p>
+
+<p align="center">
+  <b>English</b> | <a href="README.pl.md">Polski</a>
+</p>
+
 # UO Dye Tub
 
 A hue editor for Ultima Online, by Levy. Make your own hues and see them on a paperdoll, on item art and on animated characters before writing them to `hues.mul`.

@@ -1,0 +1,45 @@
+<p align="center">
+  <img src="src/welcome.png" alt="UO Dye Tub" width="420">
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> | <b>Polski</b>
+</p>
+
+# UO Dye Tub
+
+Edytor hue do Ultimy Online, autor: Levy. Twórz własne kolory i sprawdzaj je na paperdollu, na grafice przedmiotu i na animowanych postaciach, zanim zapiszesz je do `hues.mul`.
+
+![UO Dye Tub](src/help/main.png)
+
+## Pobieranie
+
+Najnowszą wersję znajdziesz w [Releases](https://github.com/Kserian/UO-Dye-Tub/releases/latest): pobierz zip, rozpakuj i uruchom `UO Dye Tub.exe`. Program sam informuje, gdy pojawi się nowsza wersja.
+
+## Funkcje
+
+- Losowanie z gradientami, wariacjami, harmoniami, krzyżowaniem i stylami połysku
+- Ręczne malowanie wszystkich 32 odcieni: gradienty, kopiowanie i wklejanie, cofanie i ponawianie
+- Podgląd na paperdollu, grafice przedmiotu i w animacji jak w grze (człowiek, elf, gargulec i stworzenia)
+- Zestawy hue, także z nowymi kolorami, które nie mają jeszcze numeru
+- Eksport do JPG: paperdoll, art i podgląd w grze
+- Odczyt plików klienta `.mul` i `.uop`, z konwerterem UOP ↔ MUL
+- Automatyczna kopia zapasowa `hues.mul` przed każdym zapisem
+- Interfejs po angielsku i po polsku
+- Autoaktualizacja: przy starcie program sprawdza, czy jest nowsza wersja, i instaluje ją po Twojej zgodzie
+
+## Wymagania
+
+Windows z .NET Framework 4 i własne pliki klienta Ultima Online.
+
+## Budowanie
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File src\build.ps1
+```
+
+SDK nie jest potrzebne: skrypt używa kompilatora C#, który jest częścią Windows.
+
+## Społeczność
+
+Nowe animacje ubrań i sprzętu do UO i nie tylko: https://discord.gg/kcmfmftDA2
