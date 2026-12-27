@@ -59,4 +59,4 @@ Nuove animazioni di vestiti ed equipaggiamento per UO e altro: https://discord.g
 
 Codice: Apache 2.0 con Commons Clause. Puoi usarlo, modificarlo e condividerlo citando Levy, ma non venderlo. Loghi e grafica: CC BY-NC-ND 4.0.
 
-[LICENSE](../LICENSE) · [NOTICE](../NOTICE) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt)
+[LICENSE](../licenses/LICENSE) · [NOTICE](../licenses/NOTICE) · [THIRD-PARTY-NOTICES](../licenses/THIRD-PARTY-NOTICES.txt)

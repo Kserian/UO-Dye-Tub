@@ -59,4 +59,4 @@ Nuevas animaciones de ropa y equipo para UO y mucho más: https://discord.gg/kcm
 
 Código: Apache 2.0 con Commons Clause. Puedes usarlo, modificarlo y compartirlo citando a Levy, pero no venderlo. Logotipos y gráficos: CC BY-NC-ND 4.0.
 
-[LICENSE](../LICENSE) · [NOTICE](../NOTICE) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt)
+[LICENSE](../licenses/LICENSE) · [NOTICE](../licenses/NOTICE) · [THIRD-PARTY-NOTICES](../licenses/THIRD-PARTY-NOTICES.txt)

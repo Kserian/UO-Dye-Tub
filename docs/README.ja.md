@@ -59,4 +59,4 @@ UO の新しい衣装・装備アニメーションなど： https://discord.gg/
 
 ソースコード：Apache 2.0（Commons Clause 付き）。Levy のクレジットを表示すれば利用・改変・共有できますが、販売はできません。ロゴと画像：CC BY-NC-ND 4.0。
 
-[LICENSE](../LICENSE) · [NOTICE](../NOTICE) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt)
+[LICENSE](../licenses/LICENSE) · [NOTICE](../licenses/NOTICE) · [THIRD-PARTY-NOTICES](../licenses/THIRD-PARTY-NOTICES.txt)

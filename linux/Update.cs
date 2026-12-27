@@ -94,7 +94,7 @@ namespace HueEditor
 
         public static void Clean(string folder)
         {
-            try { foreach (var name in new[] { Program, "LICENSE", "NOTICE", "THIRD-PARTY-NOTICES.txt" }) File.Delete(Path.Combine(folder, name + ".old")); }
+            try { File.Delete(Path.Combine(folder, Program + ".old")); }
             catch (IOException) { }
             catch (UnauthorizedAccessException) { }
         }

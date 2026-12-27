@@ -1,7 +1,7 @@
 UO Dye Tub by Levy
 https://github.com/Kserian/UO-Dye-Tub
 
-Source code: Apache License 2.0 with the Commons Clause (see LICENSE).
+Source code: Apache License 2.0 with the Commons Clause (see LICENSE in this folder).
 You may use, change and share it, including changed versions, as long as you
 credit Levy and keep this file. You may not sell it.
 
@@ -20,4 +20,4 @@ Not covered
 -----------
 Ultima Online is a trademark of Electronic Arts Inc. Game art visible in
 screenshots belongs to its owners. Discord and its logo belong to Discord Inc.
-Third-party libraries keep their own licenses (see THIRD-PARTY-NOTICES.txt).
+Third-party libraries keep their own licenses (see THIRD-PARTY-NOTICES.txt in this folder).

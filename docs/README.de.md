@@ -59,4 +59,4 @@ Neue UO-Animationen für Kleidung und Ausrüstung und mehr: https://discord.gg/k
 
 Quellcode: Apache 2.0 mit Commons Clause. Nutzen, Ändern und Weitergeben mit Nennung von Levy ist erlaubt, Verkaufen nicht. Logos und Grafiken: CC BY-NC-ND 4.0.
 
-[LICENSE](../LICENSE) · [NOTICE](../NOTICE) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt)
+[LICENSE](../licenses/LICENSE) · [NOTICE](../licenses/NOTICE) · [THIRD-PARTY-NOTICES](../licenses/THIRD-PARTY-NOTICES.txt)

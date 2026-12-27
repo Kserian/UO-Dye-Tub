@@ -59,4 +59,4 @@ dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained tr
 
 Код: Apache 2.0 с Commons Clause. Его можно использовать, изменять и распространять с указанием автора (Levy), но нельзя продавать. Логотипы и графика: CC BY-NC-ND 4.0.
 
-[LICENSE](../LICENSE) · [NOTICE](../NOTICE) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt)
+[LICENSE](../licenses/LICENSE) · [NOTICE](../licenses/NOTICE) · [THIRD-PARTY-NOTICES](../licenses/THIRD-PARTY-NOTICES.txt)

@@ -59,4 +59,4 @@ Nouvelles animations de vêtements et d'équipement pour UO et plus encore : htt
 
 Code source : Apache 2.0 avec la Commons Clause. Vous pouvez l’utiliser, le modifier et le partager en citant Levy, mais pas le vendre. Logos et graphismes : CC BY-NC-ND 4.0.
 
-[LICENSE](../LICENSE) · [NOTICE](../NOTICE) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt)
+[LICENSE](../licenses/LICENSE) · [NOTICE](../licenses/NOTICE) · [THIRD-PARTY-NOTICES](../licenses/THIRD-PARTY-NOTICES.txt)

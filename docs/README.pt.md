@@ -59,4 +59,4 @@ Novas animações de roupas e equipamentos para UO e muito mais: https://discord
 
 Código: Apache 2.0 com Commons Clause. Pode usar, alterar e partilhar com crédito a Levy, mas não pode vender. Logótipos e gráficos: CC BY-NC-ND 4.0.
 
-[LICENSE](../LICENSE) · [NOTICE](../NOTICE) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt)
+[LICENSE](../licenses/LICENSE) · [NOTICE](../licenses/NOTICE) · [THIRD-PARTY-NOTICES](../licenses/THIRD-PARTY-NOTICES.txt)

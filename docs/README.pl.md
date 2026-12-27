@@ -59,4 +59,4 @@ Nowe animacje ubrań i sprzętu do UO i nie tylko: https://discord.gg/kcmfmftDA2
 
 Kod: Apache 2.0 z Commons Clause. Można go używać, przerabiać i udostępniać z podaniem autora (Levy), ale nie wolno go sprzedawać. Logo i grafiki: CC BY-NC-ND 4.0.
 
-[LICENSE](../LICENSE) · [NOTICE](../NOTICE) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt)
+[LICENSE](../licenses/LICENSE) · [NOTICE](../licenses/NOTICE) · [THIRD-PARTY-NOTICES](../licenses/THIRD-PARTY-NOTICES.txt)
