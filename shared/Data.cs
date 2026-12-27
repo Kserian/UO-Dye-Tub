@@ -39,7 +39,7 @@ namespace HueEditor
             var lines = new List<string>();
             foreach (var s in sets)
                 lines.Add(s.Dir + "|" + s.Name + "|" + string.Join(",", s.Hues.ConvertAll(delegate(int i) { return (i + 1).ToString(); }).ToArray()));
-            File.WriteAllLines(file, lines.ToArray(), Encoding.UTF8);
+            Files.WriteLines(file, lines);
         }
     }
 
@@ -100,7 +100,7 @@ namespace HueEditor
         {
             var lines = new List<string>();
             foreach (var p in list) lines.Add(p.Name + "|" + p.Dir + (p.SaveDir.Length > 0 ? "|" + p.SaveDir : ""));
-            File.WriteAllLines(file, lines.ToArray(), Encoding.UTF8);
+            Files.WriteLines(file, lines);
         }
     }
 

@@ -83,7 +83,7 @@ namespace HueEditor
         FlatBtn maleBtn, femaleBtn;
         readonly Timer timer = new Timer();
         readonly DarkTip tips = new DarkTip();
-        public string SettingsFile = Config.Profiles(AppDomain.CurrentDomain.BaseDirectory);
+        public string SettingsFile = Config.Profiles(Program.Root);
 
         const int UopActionCount = 80;
         static string[] uopActions;
@@ -210,7 +210,7 @@ namespace HueEditor
             for (int i = 1; i < hues.Real && free < 0; i++) if (hues.Hues[i].IsFree) free = i;
             SelectHue(free >= 0 ? free : 0);
             LoadSets();
-            PurgeDrafts();
+            RecoverDrafts();
             ResetBodies();
             FillItems();
             SelectItem(0x1F03);
@@ -279,6 +279,7 @@ namespace HueEditor
                 int count = mod.Count;
                 var backup = hues.Save(target);
                 if (!saveAs) hues.Adopt(target);
+                SaveDrafts();
                 status.Text = L.T("Zapisano ") + target + (backup != null ? L.T("   |   kopia: ") + Path.GetFileName(backup) : "");
                 hueList.Invalidate();
                 using (var done = new SavedForm(count, target, backup)) done.ShowDialog(this);
@@ -918,7 +919,7 @@ namespace HueEditor
                 if (key == (Keys.Control | Keys.Y)) { UndoRedo(redo, undo); return true; }
                 if (key == (Keys.Control | Keys.C)) { CopySegment(); return true; }
                 if (key == (Keys.Control | Keys.X)) { CutSegment(); return true; }
-                if (key == Keys.Delete) { DeleteSegment(); return true; }
+                if (key == Keys.Delete) { if (focus == setList) RemoveFromSet(); else DeleteSegment(); return true; }
                 if (key == (Keys.Control | Keys.V)) { PasteShortcut(); return true; }
                 if (key == (Keys.Control | Keys.A)) { strip.SelectAll(); return true; }
             }

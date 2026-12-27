@@ -1,8 +1,6 @@
 using System;
 using System.Collections.Generic;
-using System.Globalization;
 using System.IO;
-using System.Text;
 using System.Windows.Forms;
 
 namespace HueEditor
@@ -10,6 +8,7 @@ namespace HueEditor
     public partial class MainForm
     {
         readonly List<int> drafts = new List<int>();
+        readonly Dictionary<int, int> assigned = new Dictionary<int, int>();
 
         string DraftsFile { get { return Path.Combine(Path.GetDirectoryName(SettingsFile), "new-colors.txt"); } }
         bool IsDraft(int i) { return hues != null && i >= hues.Real; }
@@ -17,53 +16,22 @@ namespace HueEditor
 
         void LoadDrafts()
         {
+            assigned.Clear();
             drafts.Clear();
-            if (!File.Exists(DraftsFile)) return;
-            foreach (var line in File.ReadAllLines(DraftsFile, Encoding.UTF8))
-            {
-                var t = line.Split('|');
-                int k;
-                if (t.Length != 4 || t[0] != uo.Dir || t[3].Length != 128 || !int.TryParse(t[1], out k)) continue;
-                int i = hues.Real + k - 1;
-                if (k < 1 || i >= hues.Hues.Length || drafts.Contains(i)) continue;
-                var h = new HueEntry();
-                h.Name = t[2];
-                bool ok = true;
-                for (int c = 0; c < 32; c++)
-                    ok &= ushort.TryParse(t[3].Substring(c * 4, 4), NumberStyles.HexNumber, null, out h.Colors[c]);
-                if (!ok) continue;
-                hues.Hues[i] = h;
-                hues.Original[i] = h.Clone();
-                drafts.Add(i);
-            }
-            drafts.Sort();
+            drafts.AddRange(DraftStore.Load(DraftsFile, uo.Dir, hues));
         }
 
-        void PurgeDrafts()
+        void RecoverDrafts()
         {
-            var lost = drafts.FindAll(delegate(int i) { return !allSets.Exists(delegate(HueSet s) { return s.Dir == uo.Dir && s.Hues.Contains(i); }); });
-            if (lost.Count == 0) return;
-            foreach (int i in lost) drafts.Remove(i);
-            SaveDrafts();
+            if (!DraftStore.Recover(drafts, allSets, uo.Dir, L.T("Odzyskane"))) return;
+            SaveSets();
+            FillSets(null);
         }
 
         void SaveDrafts()
         {
             if (hues == null || uo == null) return;
-            var lines = new List<string>();
-            try
-            {
-                if (File.Exists(DraftsFile))
-                    foreach (var line in File.ReadAllLines(DraftsFile, Encoding.UTF8))
-                        if (!line.StartsWith(uo.Dir + "|")) lines.Add(line);
-                foreach (int i in drafts)
-                {
-                    var sb = new StringBuilder();
-                    foreach (var c in hues.Hues[i].Colors) sb.Append(c.ToString("X4"));
-                    lines.Add(uo.Dir + "|" + (i - hues.Real + 1) + "|" + hues.Hues[i].Name.Replace("|", " ") + "|" + sb);
-                }
-                File.WriteAllLines(DraftsFile, lines.ToArray(), Encoding.UTF8);
-            }
+            try { DraftStore.Save(DraftsFile, uo.Dir, hues, drafts, assigned); }
             catch (IOException) { status.Text = L.T("Nie udało się zapisać nowych kolorów."); }
             catch (UnauthorizedAccessException) { status.Text = L.T("Nie udało się zapisać nowych kolorów."); }
         }
@@ -72,7 +40,7 @@ namespace HueEditor
         {
             for (int i = hues.Real; i < hues.Hues.Length; i++)
             {
-                if (drafts.Contains(i)) continue;
+                if (drafts.Contains(i) || assigned.ContainsKey(i)) continue;
                 hues.Hues[i] = new HueEntry();
                 hues.Original[i] = new HueEntry();
                 undo.Remove(i);
@@ -125,7 +93,10 @@ namespace HueEditor
                 s.Hues.Remove(draft);
                 if (!s.Hues.Contains(slot)) { s.Hues.Add(slot); s.Hues.Sort(); }
             }
-            RemoveDraft(draft);
+            drafts.Remove(draft);
+            assigned[draft] = slot;
+            SaveDrafts();
+            SaveSets();
             FillHues();
             SelectHue(slot);
             FillSetList();

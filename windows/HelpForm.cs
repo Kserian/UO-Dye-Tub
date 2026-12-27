@@ -98,7 +98,7 @@ namespace HueEditor
             language.SelectionChangeCommitted += delegate
             {
                 L.Language = L.Codes[language.SelectedIndex];
-                L.Save(AppDomain.CurrentDomain.BaseDirectory, L.Language);
+                L.Save(Program.Root, L.Language);
                 Text = App.Name + L.T(" - jak używać");
                 invite.Text = Promo.Line;
                 join.Text = L.T("DOŁĄCZ DO SERWERA!");

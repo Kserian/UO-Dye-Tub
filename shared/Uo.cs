@@ -246,7 +246,7 @@ namespace HueEditor
                 backup = target + ".bak_" + DateTime.Now.ToString("yyyyMMdd_HHmmss_fff");
                 File.Copy(target, backup, false);
             }
-            File.WriteAllBytes(target, d);
+            Files.Write(target, d);
             if (inPlace) foreach (int i in mod) Original[i] = Hues[i].Clone();
             return backup;
         }
@@ -400,7 +400,7 @@ namespace HueEditor
             if (Ex("artLegacyMUL.uop")) artUop = new UopFile(P("artLegacyMUL.uop"));
             else art = new MulPair(P("artidx.mul"), P("art.mul"));
             if (Ex("gumpartLegacyMUL.uop")) gumpUop = new UopFile(P("gumpartLegacyMUL.uop"));
-            else if (Ex("Gumpart.mul")) gump = new MulPair(P("Gumpidx.mul"), P("Gumpart.mul"));
+            else if (Ex("Gumpart.mul") && Ex("Gumpidx.mul")) gump = new MulPair(P("Gumpidx.mul"), P("Gumpart.mul"));
             for (int i = 1; i <= 6; i++)
             {
                 string s = i == 1 ? "" : i.ToString();

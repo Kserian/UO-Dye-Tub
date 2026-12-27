@@ -7,7 +7,9 @@ using System.Net.Http;
 using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
+using Avalonia;
 using Avalonia.Controls;
+using Avalonia.Controls.ApplicationLifetimes;
 
 namespace HueEditor
 {
@@ -20,6 +22,16 @@ namespace HueEditor
     {
         public const string Repository = "Kserian/UO-Dye-Tub";
         public const string Program = "uo-dye-tub";
+        public static bool Busy;
+
+        static void Block(Window owner, bool busy)
+        {
+            Busy = busy;
+            owner.Title = busy ? App.Name + " - " + L.T("Pobieranie aktualizacji…") : App.Name;
+            var desktop = Application.Current.ApplicationLifetime as IClassicDesktopStyleApplicationLifetime;
+            if (desktop == null) owner.IsEnabled = !busy;
+            else foreach (var window in desktop.Windows) window.IsEnabled = !busy;
+        }
 
         static HttpClient Client(TimeSpan timeout)
         {
@@ -103,6 +115,7 @@ namespace HueEditor
 
         public static async Task<bool> Install(Window owner, UpdateInfo info)
         {
+            Block(owner, true);
             try
             {
                 var archive = Path.Combine(Path.GetTempPath(), "uo-dye-tub-" + info.Version + ".tar.gz");
@@ -114,6 +127,7 @@ namespace HueEditor
             }
             catch (Exception ex)
             {
+                Block(owner, false);
                 await Ui.Show(owner, L.T("Nie udało się zaktualizować programu:\n") + ex.Message);
                 return false;
             }

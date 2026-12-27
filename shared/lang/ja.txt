@@ -542,3 +542,7 @@ Utworzono układ: 	レイアウトを作成しました:
 Przywrócono domyślne rozmieszczenie.	既定の配置に戻しました。
 Układu domyślnego nie można usunąć (użyj Resetuj).	デフォルトのレイアウトは削除できません（リセットを使ってください）。
 Usunąć układ \"	次のレイアウトを削除しますか: \"
+Odzyskane	復元済み
+Pobieranie aktualizacji…	アップデートをダウンロード中…
+Profil \"	プロファイル \"
+Wszystkie	すべてのファイル

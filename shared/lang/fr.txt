@@ -542,3 +542,7 @@ Utworzono układ: 	Disposition créée :
 Przywrócono domyślne rozmieszczenie.	Disposition par défaut restaurée.
 Układu domyślnego nie można usunąć (użyj Resetuj).	La disposition par défaut ne peut pas être supprimée (utilisez Réinitialiser).
 Usunąć układ \"	Supprimer la disposition \"
+Odzyskane	Récupérées
+Pobieranie aktualizacji…	Téléchargement de la mise à jour…
+Profil \"	Le profil \"
+Wszystkie	Tous les fichiers

@@ -542,3 +542,7 @@ Utworzono układ: 	Layout creato:
 Przywrócono domyślne rozmieszczenie.	Disposizione predefinita ripristinata.
 Układu domyślnego nie można usunąć (użyj Resetuj).	Il layout predefinito non si può eliminare (usa Ripristina).
 Usunąć układ \"	Eliminare il layout \"
+Odzyskane	Recuperati
+Pobieranie aktualizacji…	Download dell'aggiornamento…
+Profil \"	Il profilo \"
+Wszystkie	Tutti i file

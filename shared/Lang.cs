@@ -628,6 +628,10 @@ namespace HueEditor
             { "Przywrócono domyślne rozmieszczenie.", "Default arrangement restored." },
             { "Układu domyślnego nie można usunąć (użyj Resetuj).", "The default layout cannot be deleted (use Reset)." },
             { "Usunąć układ \"", "Delete the layout \"" },
+            { "Odzyskane", "Recovered" },
+            { "Pobieranie aktualizacji…", "Downloading the update…" },
+            { "Profil \"", "Profile \"" },
+            { "Wszystkie", "All files" },
         };
     }
 }

@@ -542,3 +542,7 @@ Utworzono układ: 	Створено макет:
 Przywrócono domyślne rozmieszczenie.	Відновлено типове розташування.
 Układu domyślnego nie można usunąć (użyj Resetuj).	Типовий макет не можна видалити (скористайтеся «Скинути»).
 Usunąć układ \"	Видалити макет \"
+Odzyskane	Відновлені
+Pobieranie aktualizacji…	Завантаження оновлення…
+Profil \"	Профіль \"
+Wszystkie	Усі файли

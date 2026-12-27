@@ -15,23 +15,8 @@ namespace HueEditor
     static class Program
     {
         public static readonly string Folder = AppContext.BaseDirectory;
-        public static string Root = DataFolder(AppContext.BaseDirectory);
+        public static string Root = Config.DataFolder(AppContext.BaseDirectory);
 
-        public static string DataFolder(string folder)
-        {
-            try
-            {
-                var probe = Path.Combine(folder, "." + Guid.NewGuid().ToString("N"));
-                File.WriteAllText(probe, "");
-                File.Delete(probe);
-                return folder;
-            }
-            catch (IOException) { }
-            catch (UnauthorizedAccessException) { }
-            var home = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "uo-dye-tub");
-            Directory.CreateDirectory(home);
-            return home;
-        }
         public static bool HelpOnly;
 
         [STAThread]
