@@ -54,3 +54,9 @@ dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained tr
 ## 社区
 
 UO 新的服装和装备动画等内容： https://discord.gg/kcmfmftDA2
+
+## 许可证
+
+源代码：Apache 2.0 附加 Commons Clause。注明作者 Levy 即可使用、修改和分享，但不得出售。徽标和图片：CC BY-NC-ND 4.0。
+
+[LICENSE](../LICENSE) · [NOTICE](../NOTICE) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt)

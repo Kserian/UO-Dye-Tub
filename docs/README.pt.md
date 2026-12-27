@@ -54,3 +54,9 @@ dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained tr
 ## Comunidade
 
 Novas animações de roupas e equipamentos para UO e muito mais: https://discord.gg/kcmfmftDA2
+
+## Licença
+
+Código: Apache 2.0 com Commons Clause. Pode usar, alterar e partilhar com crédito a Levy, mas não pode vender. Logótipos e gráficos: CC BY-NC-ND 4.0.
+
+[LICENSE](../LICENSE) · [NOTICE](../NOTICE) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt)
