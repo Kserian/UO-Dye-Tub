@@ -41,8 +41,10 @@ option{text-align:left}
 h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 h2{margin:0 0 12px;font-size:var(--title);font-weight:600;line-height:1.2}
 p{margin:0}
-.intro{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:24px 8%;text-align:center;font-size:clamp(var(--title),1.7vw,24px);line-height:1.6;color:#e6e6e9;background:radial-gradient(70% 80% at 50% 40%,rgba(122,75,208,.25),transparent 75%);opacity:0;transition:opacity .7s ease-in-out}
+.intro{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:24px 8%;text-align:center;font-size:clamp(var(--title),1.7vw,24px);line-height:1.6;color:#fff;text-shadow:0 1px 3px #000,0 0 14px #000;opacity:0;transition:opacity .7s ease-in-out}
 .intro.on{opacity:1}
+.stage #cover{object-fit:cover;filter:brightness(.3)}
+.stage #cover.on{opacity:1}
 .button{width:100%;max-width:210px;display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.35;margin-bottom:10px;padding:7px 10px;border-radius:14px;border:1px solid #4a4a55;background:#2a2a31;color:#fff;text-decoration:none;font-size:var(--text);font-weight:600}
 .button small{font-weight:400;font-size:var(--small);white-space:nowrap;color:#b9b9c2}
 .button:hover,.button:focus-visible{border-color:#a3a3b4}
@@ -78,7 +80,8 @@ footer{flex:none;padding:0 20px 10px;font-size:var(--small);line-height:1.4;colo
 .dots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:#4a4a55;cursor:pointer}
 .dots button[aria-current="true"]{width:28px;border-radius:5px;background:#8f7cf0}
 footer p{display:inline;margin:0 4px}
-@media (max-width:700px),(max-height:520px){body{height:auto;min-height:100vh}.side{align-items:center}.side .button{align-self:center}.help{align-self:center}.ad{margin:12px 0 0}.page{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"logo" "nav" "side" "view";justify-items:center;text-align:center;padding:16px 16px 8px}nav{justify-self:center}.view{width:100%}.stage{flex:none;width:100%;aspect-ratio:4/3}}
+@media (max-width:900px),(max-height:520px){body{height:auto;min-height:100vh}.page{display:flex;flex-direction:column;align-items:center;row-gap:0;text-align:center;padding:14px 16px 8px}.logo{width:170px}nav{align-self:center;margin-top:12px}.side{display:contents}.help{align-self:center}h2{margin:14px 0 10px}.view{order:1;width:100%;margin-top:16px}.stage{flex:none;width:100%}.count{order:2;margin-top:14px}.ad{order:3;margin:12px 0 8px}}
+@media (max-width:600px){.stage{aspect-ratio:4/3}.intro{font-size:15px;line-height:1.45;padding:12px 6%}}
 </style>
 </head>
 <body>
@@ -100,7 +103,7 @@ footer p{display:inline;margin:0 4px}
 <section class="view">
 <h1>UO Dye Tub</h1>
 <div class="show" id="show" tabindex="0">
-<a class="stage" id="full"><p class="intro on" id="intro" data-key="lead">A hue editor for Ultima Online. Make your own hues and see them on a paperdoll, on item art and on animated characters before writing them to hues.mul.</p><img id="shot" src="shots/en/main.png" alt=""></a>
+<a class="stage" id="full"><img class="on" id="cover" src="shots/en/main.png" alt=""><p class="intro on" id="intro" data-key="lead">A hue editor for Ultima Online. Make your own hues and see them on a paperdoll, on item art and on animated characters before writing them to hues.mul.</p><img id="shot" src="shots/en/main.png" alt=""></a>
 <div class="bar">
 <button type="button" class="arrow" id="prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
 <div class="caption" id="caption"><strong id="title"></strong><span id="text"></span></div>
@@ -153,6 +156,7 @@ function go(i) {
   var code = document.documentElement.lang, slide = slides[code][index], path = "shots/" + code + "/" + images[index];
   var full = document.getElementById("full");
   document.getElementById("intro").classList.toggle("on", !images[index]);
+  document.getElementById("cover").classList.toggle("on", !images[index]);
   if (images[index]) {
     picture(path, slide[0]);
     full.dataset.src = path; full.tabIndex = 0; full.setAttribute("role", "link"); full.style.cursor = "pointer";
@@ -181,6 +185,7 @@ var repository = "https://github.com/Kserian/UO-Dye-Tub";
 function show(code) {
   var t = texts[code];
   document.querySelectorAll("[data-key]").forEach(function (e) { e.textContent = t[e.getAttribute("data-key")]; });
+  document.getElementById("cover").src = "shots/" + code + "/main.png";
   document.documentElement.lang = code;
   select.value = code;
   select.setAttribute("aria-label", t.language);
@@ -203,7 +208,7 @@ function counted(total) {
 }
 function alignAd() {
   var ad = document.querySelector(".ad");
-  if (matchMedia("(max-width:700px),(max-height:520px)").matches) { ad.style.marginBottom = ""; return; }
+  if (matchMedia("(max-width:900px),(max-height:520px)").matches) { ad.style.marginBottom = ""; return; }
   var gap = document.querySelector(".side").getBoundingClientRect().bottom - document.querySelector(".stage").getBoundingClientRect().bottom;
   ad.style.marginBottom = Math.max(0, gap) + "px";
 }
