@@ -24,7 +24,7 @@ namespace HueEditor
 
         public static readonly Entry[] Entries =
         {
-            new Entry("1.6.5",
+            new Entry("1.6.4",
                 "Okno „Co nowego”: pokazuje się po aktualizacji, a później otworzysz je z okna wyboru profilu.",
                 "Windows: w folderze tylko do odczytu okno powitalne nie wraca już przy każdym starcie.",
                 "Licencja: program można używać, przerabiać i udostępniać, ale nie wolno go sprzedawać."),
