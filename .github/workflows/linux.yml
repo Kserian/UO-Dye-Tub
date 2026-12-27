@@ -1,0 +1,67 @@
+name: linux
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [test-linux]
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: System packages
+        run: sudo apt-get update && sudo apt-get install -y xvfb imagemagick x11-utils xdotool fonts-noto-cjk libice6 libsm6 libfontconfig1
+      - name: Publish
+        run: dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=none -o out
+      - name: Self test
+        run: |
+          ./out/uo-dye-tub --makeclient "$PWD/fake"
+          set +e
+          ./out/uo-dye-tub --selftest "$PWD/fake" "$PWD/results"
+          code=$?
+          ok=$(grep -c '^OK' results/report.txt)
+          echo "::notice title=selftest::$ok checks passed, exit code $code"
+          grep '^FAIL' results/report.txt | head -8 | cut -c1-900 | while IFS= read -r line; do echo "::error title=selftest::$line"; done
+          exit $code
+      - name: Real window
+        run: |
+          rm -rf run && mkdir -p run/config
+          cp out/uo-dye-tub run/
+          echo "Test|$PWD/fake" > run/config/profiles.ini
+          echo 1 > run/config/skip-profile.txt
+          echo x > run/config/joined.txt
+          cat > window.sh <<'SH'
+          ./run/uo-dye-tub > results/window.log 2>&1 &
+          app=$!
+          sleep 20
+          titles=$(xwininfo -root -tree | grep -o '"UO Dye Tub[^"]*"' | head -3 | tr '\n' ' ')
+          import -window root results/window.png
+          xdotool search --name 'UO Dye Tub' windowactivate --sync 2>/dev/null
+          xdotool key r
+          sleep 3
+          import -window root results/window-random.png
+          if kill -0 $app 2>/dev/null; then alive=yes; else alive=no; fi
+          echo "::notice title=window::alive=$alive windows: $titles"
+          kill $app 2>/dev/null
+          head -5 results/window.log | cut -c1-600 | while IFS= read -r line; do echo "::warning title=window log::$line"; done
+          [ "$alive" = yes ] && [ -n "$titles" ]
+          SH
+          xvfb-run -a -s "-screen 0 1600x900x24" bash window.sh
+      - name: Package
+        run: |
+          version=$(grep -oP 'Version = "\K[0-9.]+' shared/Version.cs)
+          chmod +x out/uo-dye-tub
+          mkdir package && tar -czf "package/UO-Dye-Tub-linux-x64-v$version.tar.gz" -C out uo-dye-tub
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results
+          path: results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: package
+          path: package

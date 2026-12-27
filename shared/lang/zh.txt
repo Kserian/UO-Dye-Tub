@@ -1,0 +1,544 @@
+Numer body (bodyvalue): dziesiętnie 400 albo szesnastkowo 0x190	Body 值：十进制 400 或十六进制 0x190
+Brak animacji dla body 	没有动画，body 
+Dowolny	任意
+Drewno	木质
+Dwukolorowy	双色
+Kamień	石质
+Klejnot	宝石
+Kość	骨质
+Krew	血色
+Las	森林
+Lód	冰霜
+Metal	金属
+Morze	海洋
+Mrok	暗影
+Neon	霓虹
+Ogień	火焰
+Pastel	粉彩
+Popiół	灰烬
+Rdza	铁锈
+Skóra	皮革
+Światło	光明
+Tęcza	彩虹
+Tkanina	布料
+Trucizna	剧毒
+Złoto	黄金
+Harmonie	色彩搭配
+Krzyżówka dwóch hue	混合两个 hue
+Gradient	渐变
+Od mojego koloru	自选颜色
+Połysk i opalizacja	珠光与光泽
+Wariacja bieżącego	当前颜色变体
+Dowolna	任意
+Dopełniające	互补色
+Rozbite dopełniające	分裂互补
+Sąsiednie	类似色
+Triada	三角色
+Cienie i światła	阴影与高光
+Paski	条纹
+Płynne mieszanie	平滑混合
+Cienie w innym odcieniu	异色阴影
+Matowy	哑光
+Z połyskiem	亮光
+Dwa refleksy	双反光
+Jeden refleks	单反光
+Opalizacja	虹彩
+Delikatna	轻微
+Tylko jasność i kontrast	仅亮度和对比度
+Tylko nasycenie	仅饱和度
+Tylko odcień	仅色相
+Wyraźna	强烈
+Chód	行走
+Chód z bronią	行走（持械）
+Bieg	奔跑
+Bieg z bronią	奔跑（持械）
+Stoi	站立
+Rozgląda się 1	小动作 1
+Rozgląda się 2	小动作 2
+Stoi (walka 1H)	站立（战斗，单手）
+Stoi (walka 2H)	站立（战斗，双手）
+Atak 1H cięcie	单手挥砍
+Atak 1H pchnięcie	单手刺击
+Atak 1H z góry	单手重击
+Atak 2H z góry	双手重击
+Atak 2H cięcie	双手挥砍
+Atak 2H pchnięcie	双手刺击
+Chód w trybie walki	行走（战斗模式）
+Czar (kierunkowy)	施法（指向）
+Czar (obszarowy)	施法（范围）
+Strzał z łuku	射弓
+Strzał z kuszy	射弩
+Trafiony	受击
+Śmierć (w tył)	死亡（后倒）
+Śmierć (w przód)	死亡（前倒）
+Konno - stęp	骑乘 - 慢走
+Konno - galop	骑乘 - 奔跑
+Konno - stoi	骑乘 - 站立
+Konno - atak	骑乘 - 攻击
+Konno - łuk	骑乘 - 弓
+Konno - kusza	骑乘 - 弩
+Konno - cios	骑乘 - 打击
+Blok	格挡
+Cios pięścią	拳击
+Ukłon	鞠躬
+Salut	敬礼
+Jedzenie	进食
+Śmierć 1	死亡 1
+Śmierć 2	死亡 2
+Atak 1	攻击 1
+Atak 2	攻击 2
+Atak 3	攻击 3
+Inne 1	其他 1
+Inne 2	其他 2
+Inne 3	其他 3
+Potknięcie	踉跄
+Uderzenie w ziemię	猛击地面
+Czar	施法
+Trafiony 1	受击 1
+Inne 4	其他 4
+Trafiony 2	受击 2
+Trafiony 3	受击 3
+Lot	飞行
+Lądowanie	降落
+Śmierć w locie	空中死亡
+Je	进食
+Czujny	警觉
+Kładzie się	趴下
+Akcja 	动作 
+Chód (walka)	行走（战斗）
+Stoi (walka)	站立（战斗）
+Postać: body 	角色：body 
+Brak animacji dla tego body.	此 body 没有动画。
+Typ body 	Body 类型 
+stwór z UOP	UOP 生物
+H (potwór)	H（怪物）
+L (zwierzę)	L（动物）
+P (człowiek)	P（人物）
+, akcji: 	，动作数: 
+Wszystkie warstwy	所有层
+Broń 1H	单手武器
+Broń 2H / tarcza	双手武器 / 盾
+Buty	鞋
+Spodnie	裤子
+Koszula	衬衫
+Hełm / czapka	头盔 / 帽子
+Rękawice	手套
+Pierścień	戒指
+Szyja	颈部
+Włosy	头发
+Pas	腰部
+Zbroja (tors)	躯干（护甲）
+Bransoleta	手镯
+Twarz	面部
+Broda	胡须
+Tunika	中层躯干（外衣）
+Kolczyki	耳环
+Ramiona	手臂
+Płaszcz	斗篷
+Plecak	背包
+Szata / suknia	外层躯干（长袍）
+Spódnica	外层腿部（裙子）
+Nogi (zbroja)	内层腿部（护甲）
+Wierzchowiec	坐骑
+Wszystkie panele zamknięte - otwórz je w menu Widok.	所有面板都已关闭 - 可在“视图”菜单中重新打开。
+Przeciągnij tu panel	将面板拖到这里
+Nieznany węzeł układu: 	未知的布局节点: 
+Urwany zapis układu.	保存的布局不完整。
+Zła liczba w układzie.	布局中的数字无效。
+nowy 	新 
+Nie udało się zapisać nowych kolorów.	无法保存新颜色。
+Ten kolor ma już ID: 	此颜色已有 ID: 
+Przypisz do ID hue (1-	指定到 hue ID（1-
+Podaj numer od 1 do 	请输入编号，范围 1 到 
+ (albo 0x...).	 (或 0x...)。
+Hue 	Hue 
+) nie jest pusty. Nadpisać go?	) 不是空的。要覆盖吗？
+Przypisano do hue 	已指定到 hue 
+. Zapisz do hues.mul (Ctrl+S), żeby trafił do gry.	。保存到 hues.mul（Ctrl+S）后才会进入游戏。
+Do czego służy program	程序功能
+UO Dye Tub pozwala tworzyć własne kolory (hue) do Ultimy Online i od razu zobaczyć, jak wyglądają w grze.	UO Dye Tub 让你为 Ultima Online 制作自己的 hue，并立即查看游戏中的效果。
+Krok 1|Wybierz przedmiot (zakładka „Przedmioty”) lub stwora (zakładka „Ciało”) po prawej.	第 1 步|在右侧选择物品（“物品”页）或生物（“Body”页）。
+Krok 2|Wybierz kolor z listy po lewej.	第 2 步|在左侧列表中选择一个 hue。
+Krok 3|Stwórz go w edytorze na środku: wylosuj albo pomaluj ręcznie.	第 3 步|在中间的编辑器里制作：随机生成或手动上色。
+Krok 4|Zobacz podgląd w oknach „Paperdoll&Art” oraz „Podgląd w grze”.	第 4 步|在“Paperdoll&Art”和“游戏内预览”面板中查看效果。
+Krok 5|Zapisz przyciskiem „Zapisz do hues.mul” albo klawiszami Ctrl+S.	第 5 步|用“保存到 hues.mul”按钮或 Ctrl+S 保存。
+Pierwsze uruchomienie	首次启动
+Na początku program pyta, z którego klienta gry ma korzystać.	启动时，程序会询问使用哪个游戏客户端。
+Profil|Dowolna nazwa i folder z Ultimą Online. Możesz mieć kilka profili.	配置|任意名称加上你的 Ultima Online 文件夹。可建多个配置。
+Folder|Po najechaniu myszą na jego opis zobaczysz, jakie pliki muszą w nim być.	文件夹|将鼠标悬停在其标签上，可查看必需的文件。
+Zmiana|Profil przełączysz później w menu Opcje.	切换|之后可在“选项”菜单中更换配置。
+Język|Wybierzesz go w oknie profilu.	语言|在配置窗口中选择。
+Lista kolorów	Hue 列表
+Tu są wszystkie kolory z pliku hues.mul. Kliknij kolor, żeby go obejrzeć i edytować.	这里是 hues.mul 中的所有 hue。点击即可查看和编辑。
+Szukanie|Wpisz numer (1153 lub 0x481) albo część nazwy.	搜索|输入编号（1153 或 0x481）或名称的一部分。
+Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	星号|此 hue 已修改但尚未保存。
+Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	条目 0|无 hue：物品的原始外观。
+Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	按钮|“复制”和“粘贴”可转移整个 hue。“还原”恢复文件中的版本。
+Losowanie kolorów	随机 hue
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	在第一个列表选方法，第二个选类型，然后点击“随机生成”或按 R。
+Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	渐变|现成的由暗到亮风格，如金属、木质、火焰、黄金。
+Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	当前颜色变体|改造现有 hue：轻微、强烈或只改一项属性。
+Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	自选颜色|用取色器选色，自动配出相应的阴影和高光。
+Harmonie|Łączy kolory, które do siebie pasują, np. dopełniające albo sąsiednie.	色彩搭配|组合协调的颜色，如互补色或类似色。
+Krzyżówka dwóch hue|Miesza dwa istniejące kolory, z bieżącego zestawu lub z całej listy.	混合两个 hue|混合两个现有 hue，取自当前色组或整个列表。
+Połysk i opalizacja|Spokojne tło z jasnymi refleksami albo mieniące się przejścia.	珠光与光泽|沉稳的底色配明亮反光，或流光过渡。
+Małe paski pod przyciskiem to poprzednie losowania. Kliknij, żeby do któregoś wrócić.	按钮下的小色条是之前的结果。点击即可返回。
+Malowanie ręczne	手动上色
+Kolor składa się z 32 barw. Lewe barwy malują ciemne miejsca przedmiotu, prawe jasne.	一个 hue 有 32 个颜色。左侧的用于物品暗部，右侧的用于亮部。
+Zaznaczanie|Klik wybiera jedną barwę, przeciągnięcie kilka, a dwuklik wszystkie.	选择|单击选一个颜色，拖动选多个，双击全选。
+Próbnik|Maluje zaznaczone barwy. Możesz też wpisać kod #RRGGBB i nacisnąć Enter.	取色器|为所选颜色上色。也可输入 #RRGGBB 后按 Enter。
+Suwaki|Zmieniają odcień, nasycenie, jasność i kontrast zaznaczenia.	滑块|调整所选颜色的色相、饱和度、亮度和对比度。
+Gradient|Robi płynne przejście między pierwszą a ostatnią zaznaczoną barwą.	渐变|从所选的第一个颜色平滑过渡到最后一个。
+Strzałki|Gradient w wybranym kierunku; strzałka pokazuje, gdzie będzie jaśniej.	箭头|按指定方向渐变；箭头指向较亮的一侧。
+Cofnij i Ponów|Działają też jako Ctrl+Z i Ctrl+Y.	撤销和重做|也可用 Ctrl+Z 和 Ctrl+Y。
+Menu pod prawym przyciskiem	右键菜单
+Zaznacz barwy na pasku i kliknij je prawym przyciskiem myszy.	在色条上选中颜色，然后右键点击。
+Kopiuj i Wytnij|Zapamiętują zaznaczone barwy (Ctrl+C, Ctrl+X).	复制和剪切|记住所选颜色（Ctrl+C、Ctrl+X）。
+Wklej|Na jedną barwę wkleja od niej w prawo, na zakres rozciąga na całe zaznaczenie (Ctrl+V).	粘贴|选一个颜色时从它向右粘贴；选范围时拉伸填满（Ctrl+V）。
+Usuń|Zamienia zaznaczone barwy na czarne (Del).	删除|将所选颜色变为黑色（Del）。
+Kłódka|Chroni barwy, żeby losowanie ich nie zmieniało.	锁定|保护颜色，使随机生成不会改变它们。
+Zestawy kolorów	Hue 色组
+Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	色组是你自己的 hue 收藏架，例如“金属”或“冰系”。
+Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	添加|用按钮、从 hue 列表拖入，或右键点击。
+Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	添加空 hue|新建一个尚无编号的 hue，不会覆盖任何内容。
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	指定到 ID|将这个新 hue 存到你选的 hue 编号下。
+Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	色组内随机|随机显示色组中的一个 hue。
+Paperdoll&Art	Paperdoll&Art
+Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	预览穿戴装备的角色和单独的物品。
+Postać|Mężczyzna lub kobieta: człowiek, elf albo gargulec.	角色|男性或女性：人类、精灵或石像鬼。
+Skóra|Numer koloru ciała.	皮肤|肤色的 hue 编号。
+Oryginał|Przytrzymaj, żeby zobaczyć kolor sprzed zmian.	原始|按住可查看修改前的 hue。
+Normal / Partial hue|Barwi cały przedmiot albo tylko jego szare części. Ustawia się samo.	Normal / Partial hue|染整个物品或仅灰色部分。自动设置。
+Koloruj cały strój|Nakłada bieżący kolor na wszystko, co postać ma na sobie.	整套染色|将当前 hue 应用到角色的所有穿戴物。
+Podgląd w grze	游戏内预览
+Tak postać wygląda w ruchu podczas gry.	这是角色在游戏中活动时的样子。
+Akcja|Stanie, chodzenie, bieg i inne. Pole „Animuj” włącza ruch.	动作|站立、行走、奔跑等。勾选“动画”即可播放。
+FPS i Zoom|Szybkość animacji i powiększenie. Zoom działa też kółkiem myszy.	FPS 和缩放|动画速度和放大倍数。鼠标滚轮也可缩放。
+Kierunki|Osiem strzałek obraca postać, przycisk w środku zatrzymuje i wznawia.	方向|八个箭头转动角色；中间按钮暂停和继续。
+Podgląd stwora|Pokazuje kolor na stworze wybranym w zakładce „Ciało”.	生物预览|在“Body”页所选生物上显示 hue。
+Przedmioty	物品
+Wybierz, na czym chcesz sprawdzić kolor.	选择要试用 hue 的对象。
+Szukanie|Nazwa (np. robe) albo ID (0x1F03 lub 7939). Listę zawęzisz też warstwą.	搜索|名称（如 robe）或 ID（0x1F03 或 7939）。也可按层筛选。
+Losowy|Wybiera przypadkowy przedmiot.	随机|随机挑选一件物品。
+Dodaj do stroju|Zostawia przedmiot na postaci, więc możesz złożyć cały komplet.	加入装扮|让物品留在角色身上，以便搭配整套。
+Rozbierz|Zdejmuje wszystko.	脱光|移除全部装备。
+Stwory	生物
+Zakładka „Ciało” obok „Przedmiotów” pokazuje miniatury stworów.	“物品”旁的“Body”页显示生物缩略图。
+Szukanie|Wpisz numer body, np. 400 albo 0x190.	搜索|输入 body 编号，如 400 或 0x190。
+Klik|Pokazuje stwora w oknie „Podgląd w grze”.	点击|在“游戏内预览”面板中显示该生物。
+Powrót|Kliknij zakładkę „Przedmioty”, żeby wrócić do postaci.	返回|点击“物品”页回到角色。
+Układanie okien	排列面板
+Każdy panel możesz ustawić tam, gdzie Ci wygodnie.	每个面板都可以放到你顺手的位置。
+Przenoszenie|Złap zakładkę: upuść przy krawędzi (obok), na środku (zakładka) lub poza oknem.	移动|抓住标签页：拖到边缘（并排）、中间（合为标签）或窗口外。
+Rozmiar|Przeciągnij linię między panelami.	大小|拖动面板之间的分隔线。
+Zwijanie|Pociągnij górny lub dolny brzeg panelu; w puste miejsce wrzucisz inny.	收起|拖动面板的上或下边缘；空出处可放入另一面板。
+Menu Widok|Przywraca zamknięte panele i zapisuje układy pod własnymi nazwami.	视图菜单|重新打开已关闭的面板，并以自定名称保存布局。
+Skróty i bezpieczeństwo	快捷键与安全
+R|Losuj.	R|随机生成。
+Ctrl+S|Zapis do hues.mul. Najpierw powstaje kopia zapasowa obok pliku.	Ctrl+S|保存到 hues.mul。保存前会在文件旁创建备份。
+Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|撤销和重做。
+F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|本指南。README.exe 也可打开。
+Ustawienia|Leżą w folderze config obok programu.	设置|保存在程序旁的 config 文件夹中。
+W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	游戏中|只有使用相同 hues.mul 的玩家才能看到新 hue。
+Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	开发者|重新构建：powershell -ExecutionPolicy Bypass -File windows\\build.ps1
+ - jak używać	 - 使用方法
+Wstecz	上一步
+Dalej	下一步
+Zamknij	关闭
+Nowy zestaw	新建色组
+Usuń zestaw	删除色组
+Dodaj bieżący kolor	添加当前 hue
+Hue 0 to brak koloru - nie dodaje się go do zestawu.	Hue 0 表示无颜色 - 不能加入色组。
+Można też przeciągnąć kolor z listy „Kolory”	也可从“Hue”列表拖入 hue
+Dodaj pusty kolor	添加空 hue
+Tworzy w zestawie nowy kolor bez ID; numer hue nadasz mu później	在色组中新建无 ID 的 hue；编号稍后指定
+Przypisz do ID…	指定到 ID…
+Zaznacz nowy kolor w zestawie.	请在色组中选一个新 hue。
+Wpisuje nowy kolor pod wybrany numer hue	将新 hue 存到所选的 hue 编号下
+Losuj z zestawu	色组内随机
+Wybiera losowy kolor z zestawu	从色组中随机选一个 hue
+Usuń kolor z zestawu	从色组移除 hue
+Kopiuj barwy: 	复制颜色: 
+Dodaj 	将 
+ do zestawu:	 添加到色组:
+Nowy zestaw…	新建色组…
+Nie udało się zapisać zestawów.	无法保存色组。
+Nazwa zestawu	色组名称
+Usunąć zestaw \"	删除色组 \"
+\"? Kolory z numerami zostają na liście „Kolory”; nowe bez ID znikną razem z zestawem.	\" 吗？有编号的 hue 仍保留在“Hue”列表中；无 ID 的新 hue 会随色组删除。
+Kolor 	Hue 
+ jest w zestawie „	 在色组“
+Za dużo nowych kolorów - przypisz lub usuń któryś.	新 hue 过多 - 请指定或删除一个。
+Nowy kolor w zestawie. Zrób go w edytorze, potem „Przypisz do ID…”.	色组中已建新 hue。在编辑器中制作，然后“指定到 ID…”。
+Zaznacz kolor w zestawie.	请在色组中选一个 hue。
+Usunąć 	删除 
+? Nie ma jeszcze ID, więc zniknie całkiem.	吗？它还没有 ID，删除后无法找回。
+Zestaw jest pusty.	色组为空。
+Kolory	Hue
+Edytor	编辑器
+Ciało	Body
+Numer (np. 1153 lub 0x481) albo nazwa	编号（如 1153 或 0x481）或名称
+Tylko wolne	仅空闲
+Kopiuj	复制
+Ctrl+C	Ctrl+C
+Wklej	粘贴
+Ctrl+V - wkleja do wybranego slotu	Ctrl+V - 粘贴到所选槽位
+Przywróć	还原
+Wróć do wersji z pliku	恢复为文件中的版本
+0  brak koloru (podstawowy)	0  无 hue（原始）
+ (bez ID)  	 (无 ID)  
+Nazwa	名称
+Sposób losowania; obok wybierasz jego typ	随机方法；在旁边选择类型
+LOSUJ   (R)	随机生成   (R)
+Zablokowane kolory (prawy klik > Zablokuj) zostają	锁定的颜色（右键 > 锁定）保持不变
+Klik = kolor, przeciągnij = zakres, 2× klik = wszystko, prawy = menu (kopiuj, wklej, usuń…).\nLewa strona maluje ciemne miejsca, prawa jasne.	单击 = 选色，拖动 = 范围，双击 = 全部，右键 = 菜单（复制、粘贴、删除…）。\n左侧用于暗部，右侧用于亮部。
+Całość	全选
+Zaznacz całą paletę (Ctrl+A)	选择整个调色板（Ctrl+A）
+Płynne przejście między skrajnymi kolorami zaznaczenia	在选区两端颜色之间平滑过渡
+Odwróć	反转
+Zamienia kolejność zaznaczonych	颠倒所选颜色的顺序
+Wygładź	柔化
+Zmiękcza ostre przejścia	柔化生硬的边界
+Cofnij	撤销
+Ctrl+Z	Ctrl+Z
+Ponów	重做
+Ctrl+Y	Ctrl+Y
+Import…	导入…
+Z pliku .txt albo z dowolnego obrazka	从 .txt 文件或任意图片导入
+Eksport…	导出…
+Do .txt albo .png	导出为 .txt 或 .png
+Gradient na zaznaczonych barwach; strzałka pokazuje, w którą stronę robi się jaśniej	对所选颜色做渐变；箭头指示变亮方向
+W prawo →	向右 →
+← W lewo	← 向左
+← Na zewn. →	← 向外 →
+→ Do środka ←	→ 向内 ←
+Wpisz #RRGGBB i naciśnij Enter	输入 #RRGGBB 后按 Enter
+Kolor wpisz jako #RRGGBB.	请按 #RRGGBB 格式输入颜色。
+Odcień	色相
+Nasycenie	饱和度
+Jasność	亮度
+Kontrast	对比度
+Dwuklik = wróć na 0	双击 = 归零
+Mężczyzna	男性
+Kobieta	女性
+Oryginał	原始
+Przytrzymaj, żeby zobaczyć kolor sprzed zmian	按住查看修改前的 hue
+Ustawia się samo wg flagi przedmiotu w tiledata; zmiana dotyczy tylko podglądu	根据物品的 tiledata 标志自动设置；更改仅影响预览
+Koloruj cały strój	整套染色
+Człowiek	人类
+Elf	精灵
+Gargulec	石像鬼
+Postać na paperdollu i w grze: człowiek 400/401, elf 605/606, gargulec 666/667	Paperdoll 和游戏中的角色：人类 400/401，精灵 605/606，石像鬼 666/667
+Animuj	动画
+Klatki animacji na sekundę	动画每秒帧数
+Powiększenie animacji; działa też kółko myszy nad podglądem	动画缩放；在预览上滚动鼠标滚轮也可
+Pauza / play	暂停 / 播放
+Podgląd stwora	生物预览
+Pokazuje kolor na stworze wybranym w zakładce „Ciało”	在“Body”页所选生物上显示 hue
+Nazwa (np. robe, plate, sword) albo ID przedmiotu:\n0x1F03, 1F03 albo dziesiętnie 7939	名称（如 robe、plate、sword）或物品 ID：\n0x1F03、1F03 或十进制 7939
+Tylko noszone	仅可穿戴
+Losowy	随机
+Losowy przedmiot z listy	从列表中随机选一件物品
+Dodaj do stroju	加入装扮
+Ubiera przedmiot w bieżącym hue i zostawia go na postaci	以当前 hue 装备物品并保留在角色身上
+Rozbierz	脱光
+Strój: pusty	装扮：空
+(bez nazwy)	（无名称）
+Edytor czyta UOP bezpośrednio, więc nie musisz niczego konwertować do podglądu. 	编辑器直接读取 UOP，预览无需任何转换。 
+To narzędzie jest na wypadek, gdy inny program potrzebuje MUL (lub odwrotnie). 	此工具用于其他程序需要 MUL（或反之）的情况。 
+Wynik zapisuje się do wskazanego folderu, źródła zostają bez zmian.	输出到你选择的文件夹；源文件保持不变。
+Gumpy: UOP → MUL	Gump：UOP → MUL
+Gumpy: MUL → UOP	Gump：MUL → UOP
+Błąd: 	错误: 
+Folder na wynik (inny niż folder klienta)	输出文件夹（非客户端文件夹）
+Wybierz inny folder niż folder klienta.	请选择客户端文件夹以外的文件夹。
+Plik 	文件 
+ już jest w tym folderze. Nadpisać?	 已存在于此文件夹。要覆盖吗？
+W folderze klienta brakuje: 	客户端文件夹中缺少: 
+Pracuję…	处理中…
+Gotowe: 	完成: 
+ grafik w 	 个图像，用时 
+W folderze brakuje: 	文件夹中缺少: 
+Nie udało się wczytać klienta:\n	无法加载客户端:\n
+Klient: 	客户端: 
+ slotów hue	 个 hue 槽位
+Masz niezapisane zmiany w 	未保存的更改: 
+ hue. Porzucić je?	 个 hue。要放弃吗？
+Nowy kolor najpierw przypisz do ID (zakładka Zestawy kolorów).	请先将新 hue 指定到 ID（“Hue 色组”页）。
+Nie ma zmian do zapisania.	没有可保存的内容。
+Zapisać 	要将 
+ zmienionych hue (	 个已修改的 hue（
+) do:\n	）保存到:\n
+\n\nNajpierw powstanie kopia zapasowa obok pliku.	\n\n保存前会先在文件旁创建备份。
+Zapisano 	已保存 
+   |   kopia: 	   |   备份: 
+Zapis się nie udał (czy gra jest wyłączona?):\n	保存失败（游戏关闭了吗？）:\n
+brak koloru	无 hue
+Hue 0 to brak koloru - nie ma czego kopiować.	Hue 0 表示无颜色 - 没有可复制的内容。
+Hue 0  •  brak koloru	Hue 0  •  无 hue
+Nowy kolor 	新 hue 
+  •  bez ID	  •  无 ID
+  •  niezapisane	  •  未保存
+Ten kolor jest pusty - najpierw go wylosuj albo pomaluj, potem rób wariacje.	此 hue 为空 - 请先随机生成或上色，再做变体。
+Baza: #{0:X2}{1:X2}{2:X2} - zmienisz ją próbnikiem.	基色：#{0:X2}{1:X2}{2:X2} - 用取色器更改。
+  •  z zestawu „	  •  来自色组“
+  •  z całej listy (w zestawie za mało hue)	  •  来自整个列表（色组过小）
+Krzyżówka potrzebuje w zestawie co najmniej 2 hue (poza edytowanym, nie pustych).\n	混合需要色组中至少有 2 个非空 hue（不含正在编辑的）。\n
+Nie masz wybranego zestawu.	未选择色组。
+W zestawie „	色组“
+” pasuje: 	”中可用: 
+ Dopóki jest ich mniej, kolory są brane z całej listy.	 数量不足时，将从整个列表中取 hue。
+z zestawu	来自色组
+z listy	来自列表
+Za mało kolorów do krzyżówki.	可混合的 hue 不足。
+Krzyżówka 	混合 
+: hue 	：hue 
+Wróć do tego losowania	返回此次结果
+Zaznacz przeciągnięciem co najmniej 3 kolory, wtedy gradient połączy skrajne.	拖动选择至少 3 个颜色，渐变将连接两端。
+Najpierw skopiuj hue.	请先复制一个 hue。
+Paleta z obrazka lub z pliku .hue.txt	来自图片或 .hue.txt 文件的调色板
+Paleta|*.txt;*.png;*.bmp;*.jpg|Wszystkie|*.*	调色板|*.txt;*.png;*.bmp;*.jpg|所有文件|*.*
+Plik ma mniej niż 32 linie.	文件少于 32 行。
+Obrazek jest pusty.	图片为空。
+Import się nie udał:\n	导入失败:\n
+Paleta tekstowa|*.txt|Obrazek PNG|*.png	文本调色板|*.txt|PNG 图片|*.png
+Wyeksportowano 	已导出 
+Nie ma przedmiotu o takim ID (najwyższe: 0x	没有此 ID 的物品（最大: 0x
+{0}\n0x{1:X4} ({1})   anim {2}   warstwa {3}\n{4}	{0}\n0x{1:X4} ({1})   anim {2}   层 {3}\n{4}
+noszony	可穿戴
+nie do noszenia	不可穿戴
+, partial hue	，partial hue
+, normal	，normal
+Do stroju można dodać tylko przedmiot noszony.	只有可穿戴物品才能加入装扮。
+Strój: 	装扮: 
+Brak tej animacji dla body 	缺少此动画，body 
+Ten przedmiot nie jest noszony - zobacz grafikę obok.	此物品不可穿戴 - 请看旁边的 art。
+Brak animacji w tej akcji: 	此动作没有动画: 
+Opcje	选项
+Profile i folder klienta…	配置和客户端文件夹…
+Zapisz hues jako…	Hue 另存为…
+Zapis do innego pliku, oryginał bez zmian	保存到其他文件，原文件不变
+Rozpakuj lub spakuj art i gumpy	解包或打包 art 和 gump
+Zakończ	退出
+Widok	视图
+Pomoc	帮助
+Jak używać	使用方法
+Zapisz do hues.mul	保存到 hues.mul
+Ctrl+S. Przed zapisem powstaje kopia zapasowa.	Ctrl+S。保存前会创建备份。
+Układ okien	窗口布局
+Nowy układ…	新建布局…
+Zapisuje obecny układ pod nową nazwą	以新名称保存当前布局
+Resetuj układ	重置布局
+Usuń układ	删除布局
+Domyślny	默认
+Wymagane:\n	必需:\n
+•  artLegacyMUL.uop  (albo art.mul + artidx.mul)\n	•  artLegacyMUL.uop  （或 art.mul + artidx.mul）\n
+Paperdoll:\n	Paperdoll:\n
+•  gumpartLegacyMUL.uop  (albo Gumpart.mul + Gumpidx.mul)\n	•  gumpartLegacyMUL.uop  （或 Gumpart.mul + Gumpidx.mul）\n
+Animacje (jedno lub oba):\n	动画（其一或两者）:\n
+Zalecane, do poprawnego dopasowania grafik:\n	推荐（用于正确匹配图像）:\n
+ - wybierz profil	 - 选择配置
+Profile	配置
+Nowy profil	新建配置
+Usuń	删除
+Nazwa profilu	配置名称
+Folder z Ultima Online  (najedź, aby zobaczyć wymagane pliki)  ⓘ	Ultima Online 文件夹  （悬停查看必需文件）  ⓘ
+Wskaż folder…	浏览…
+Otwórz	打开
+Anuluj	取消
+Skóra postaci	皮肤
+Zapisz jako	另存为
+Zapisz	保存
+Nazwa pliku:	文件名:
+Nieprawidłowa nazwa pliku.	文件名无效。
+Nadpisać istniejący plik 	要覆盖现有文件吗 
+Nie ma takiego pliku.	没有这个文件。
+Wybierz folder	选择文件夹
+Nowy folder	新建文件夹
+Pulpit	桌面
+Dokumenty	文档
+Język	语言
+Język zmieni się po ponownym uruchomieniu programu.	重启程序后语言才会更改。
+Wskaż folder klienta.	请选择客户端文件夹。
+Takiego folderu nie ma.	该文件夹不存在。
+Brakuje: 	缺少: 
+✔ Folder wygląda dobrze.	✔ 文件夹正常。
+Wskaż folder klienta Ultima Online (z plikiem hues.mul)	选择 Ultima Online 客户端文件夹（含 hues.mul）
+Usunąć profil \"	删除配置 \"
+\"? Pliki gry zostają bez zmian.	\" 吗？游戏文件保持不变。
+Skopiowano barwę 	已复制颜色 
+Skopiowano barwy 	已复制颜色 
+Skopiowano barwy: 	已复制颜色: 
+Najpierw skopiuj barwy.	请先复制颜色。
+Zaznacz przeciągnięciem co najmniej 3 barwy.	拖动选择至少 3 个颜色。
+Barwa 	颜色 
+Barwy 	颜色 
+Wytnij	剪切
+Ctrl+X	Ctrl+X
+Wklej na zaznaczenie	粘贴到选区
+Wklej od tej barwy	从此颜色起粘贴
+Ctrl+V	Ctrl+V
+Usuń (czarny)	删除（黑色）
+Del	Del
+W prawo	向右
+W lewo	向左
+Na zewnątrz	向外
+Do środka	向内
+Odblokuj	解锁
+Zablokuj (kłódka)	锁定
+To nie jest plik UOP: 	不是 UOP 文件: 
+Nieobsługiwana kompresja UOP (	不支持的 UOP 压缩（
+Zaproszenie na mój Discord pojawi się wkrótce.	我的 Discord 邀请即将推出。
+Skopiowano link: 	链接已复制: 
+Kliknij, aby dołączyć	点击加入
+Sprawdź aktualizacje	检查更新
+Nie udało się sprawdzić aktualizacji:\n	无法检查更新:\n
+Masz najnowszą wersję: 	已是最新版本: 
+Jest nowa wersja: 	有新版本: 
+\n\nPobrać ją i uruchomić program ponownie?	\n\n要下载并重启程序吗？
+Nie udało się zaktualizować programu:\n	更新失败:\n
+Aktualizacje|Przy starcie program sprawdza, czy jest nowsza wersja, i pyta, czy ją pobrać. Ręcznie: menu Pomoc.	更新|启动时程序会检查新版本，下载前会询问。手动检查：“帮助”菜单。
+Pomijaj to okno przy starcie	启动时跳过此窗口
+Program otworzy od razu ostatnio używany profil. Wyłączysz to w menu Opcje.	程序将直接打开上次使用的配置。可在“选项”菜单中关闭。
+Pomijaj okno profilu przy starcie	启动时跳过配置窗口
+Po zaznaczeniu program otwiera od razu ostatnio używany profil	勾选后，程序直接打开上次使用的配置
+Pomijanie|Zaznacz „Pomijaj to okno przy starcie”, żeby od razu otwierał się ostatni profil. Wyłączysz to w menu Opcje.	跳过|勾选“启动时跳过此窗口”可直接打开上次的配置。可在“选项”菜单中关闭。
+Nic nie zapisano	未保存任何内容
+Tak	是
+Nie	否
+✔ Zapisano	✔ 已保存
+Zmienionych hue: 	已修改的 hue: 
+Kopia zapasowa: 	备份文件: 
+Otwórz folder	打开文件夹
+Gdzie zapisywać hues.mul	hues.mul 保存位置
+Tam, gdzie pliki Ultimy (domyślnie)	与 Ultima 文件放在一起（默认）
+W innym folderze:	其他文件夹:
+Wskaż folder, w którym ma powstawać hues.mul	选择保存 hues.mul 的文件夹
+Wskaż istniejący folder zapisu.	请选择现有的保存文件夹。
+Zapis|Wybierz, gdzie ma powstawać hues.mul: przy plikach gry (domyślnie) albo w innym folderze.	保存|选择 hues.mul 的位置：游戏文件旁（默认）或其他文件夹。
+Po zapisie|Okienko pokazuje, gdzie trafił plik, i pozwala otworzyć ten folder.	保存后|弹窗显示文件位置，并可打开该文件夹。
+Instrukcja|Ten przycisk w oknie profilu otwiera tę instrukcję. Logo w rogu prowadzi na Discorda.	用户指南|配置窗口中的此按钮可打开本指南。角落的徽标通往 Discord。
+Tylko wolne|Zaznacz pole, żeby zobaczyć tylko puste miejsca: czarne i bez nazwy.	仅空闲|勾选后只显示空槽位：黑色且未命名。
+Import i Eksport|Zapisują barwy wybranego hue do pliku i wczytują je z pliku .txt albo z obrazka.	导入和导出|将所选 hue 保存到文件，或从 .txt 文件、图片载入。
+Usuwanie|Nowy kolor bez numeru znika całkowicie. Zwykłe hue zostaje na liście kolorów.	移除|无编号的新 hue 会永久删除。有编号的 hue 仍保留在列表中。
+Eksportuj obraz|Zapisuje do JPG paperdoll, art albo podgląd w grze, w ustawionej akcji i kierunku.	导出图像|按当前动作和方向，将 paperdoll、art 或游戏内预览保存为 JPG。
+Eksportuj obraz…	导出图像…
+Zapisuje wybrany podgląd do pliku JPG	将所选预览保存为 JPG 文件
+Nie ma czego zapisać.	没有可保存的内容。
+Obraz JPG|*.jpg	JPG 图像|*.jpg
+Zapisano obraz: 	图像已保存: 
+Nie udało się zapisać obrazu:\n	无法保存图像:\n
+Instrukcja	用户指南
+DOŁĄCZ DO SERWERA!	加入我的服务器！
+Dołącz po nowe animacje ubrań oraz sprzętu do UO i więcej!	加入我的 Discord，获取更多 UO 可穿戴新动画！
+Przejdź do programu	进入程序
+Uszkodzony plik układu - wczytano domyślny.	布局文件损坏 - 已载入默认布局。
+Nie udało się zapisać układu.	无法保存布局。
+Wczytano układ: 	已载入布局: 
+Nazwa układu	布局名称
+Układ \"	布局 \"
+\" już istnieje. Nadpisać?	\" 已存在。要覆盖吗？
+Utworzono układ: 	已创建布局: 
+Przywrócono domyślne rozmieszczenie.	已恢复默认排列。
+Układu domyślnego nie można usunąć (użyj Resetuj).	无法删除默认布局（请用“重置”）。
+Usunąć układ \"	删除布局 \"

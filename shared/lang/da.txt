@@ -1,0 +1,544 @@
+Numer body (bodyvalue): dziesiętnie 400 albo szesnastkowo 0x190	Body-værdi: decimal 400 eller hex 0x190
+Brak animacji dla body 	Ingen animation til body 
+Dowolny	Alle
+Drewno	Træ
+Dwukolorowy	Tofarvet
+Kamień	Sten
+Klejnot	Ædelsten
+Kość	Knogle
+Krew	Blod
+Las	Skov
+Lód	Is
+Metal	Metal
+Morze	Hav
+Mrok	Skygge
+Neon	Neon
+Ogień	Ild
+Pastel	Pastel
+Popiół	Aske
+Rdza	Rust
+Skóra	Læder
+Światło	Lys
+Tęcza	Regnbue
+Tkanina	Stof
+Trucizna	Gift
+Złoto	Guld
+Harmonie	Harmonier
+Krzyżówka dwóch hue	Bland to hues
+Gradient	Gradient
+Od mojego koloru	Egen farve
+Połysk i opalizacja	Perle og glans
+Wariacja bieżącego	Variation af nuv.
+Dowolna	Enhver
+Dopełniające	Komplementær
+Rozbite dopełniające	Delt komplementær
+Sąsiednie	Analog
+Triada	Triade
+Cienie i światła	Skygger og højlys
+Paski	Striber
+Płynne mieszanie	Blød overgang
+Cienie w innym odcieniu	Tonede skygger
+Matowy	Mat
+Z połyskiem	Blank
+Dwa refleksy	To glimt
+Jeden refleks	Ét glimt
+Opalizacja	Iriserende
+Delikatna	Diskret
+Tylko jasność i kontrast	Kun lys og kontrast
+Tylko nasycenie	Kun mætning
+Tylko odcień	Kun farvetone
+Wyraźna	Kraftig
+Chód	Gå
+Chód z bronią	Gå (bevæbnet)
+Bieg	Løb
+Bieg z bronią	Løb (bevæbnet)
+Stoi	Stå
+Rozgląda się 1	Rastløs 1
+Rozgląda się 2	Rastløs 2
+Stoi (walka 1H)	Stå (krig, 1H)
+Stoi (walka 2H)	Stå (krig, 2H)
+Atak 1H cięcie	Angreb 1H hug
+Atak 1H pchnięcie	Angreb 1H stik
+Atak 1H z góry	Angreb 1H slag
+Atak 2H z góry	Angreb 2H slag
+Atak 2H cięcie	Angreb 2H hug
+Atak 2H pchnięcie	Angreb 2H stik
+Chód w trybie walki	Gå (war mode)
+Czar (kierunkowy)	Kast (rettet)
+Czar (obszarowy)	Kast (område)
+Strzał z łuku	Skyd med bue
+Strzał z kuszy	Skyd med armbrøst
+Trafiony	Bliv ramt
+Śmierć (w tył)	Død (bagover)
+Śmierć (w przód)	Død (forover)
+Konno - stęp	Til hest - skridt
+Konno - galop	Til hest - galop
+Konno - stoi	Til hest - stå
+Konno - atak	Til hest - angreb
+Konno - łuk	Til hest - bue
+Konno - kusza	Til hest - armbrøst
+Konno - cios	Til hest - slag
+Blok	Parade
+Cios pięścią	Knytnæveslag
+Ukłon	Buk
+Salut	Honnør
+Jedzenie	Spis
+Śmierć 1	Død 1
+Śmierć 2	Død 2
+Atak 1	Angreb 1
+Atak 2	Angreb 2
+Atak 3	Angreb 3
+Inne 1	Diverse 1
+Inne 2	Diverse 2
+Inne 3	Diverse 3
+Potknięcie	Snuble
+Uderzenie w ziemię	Slå i jorden
+Czar	Kast
+Trafiony 1	Bliv ramt 1
+Inne 4	Diverse 4
+Trafiony 2	Bliv ramt 2
+Trafiony 3	Bliv ramt 3
+Lot	Flyv
+Lądowanie	Land
+Śmierć w locie	Dø i luften
+Je	Spis
+Czujny	Årvågen
+Kładzie się	Læg dig
+Akcja 	Handling 
+Chód (walka)	Gå (krig)
+Stoi (walka)	Stå (krig)
+Postać: body 	Figur: body 
+Brak animacji dla tego body.	Ingen animation til denne body.
+Typ body 	Type af body 
+stwór z UOP	UOP-væsen
+H (potwór)	H (monster)
+L (zwierzę)	L (dyr)
+P (człowiek)	P (person)
+, akcji: 	, handlinger: 
+Wszystkie warstwy	Alle lag
+Broń 1H	Enhånds
+Broń 2H / tarcza	Tohånds / skjold
+Buty	Sko
+Spodnie	Bukser
+Koszula	Skjorte
+Hełm / czapka	Hjelm / hat
+Rękawice	Handsker
+Pierścień	Ring
+Szyja	Hals
+Włosy	Hår
+Pas	Talje
+Zbroja (tors)	Torso (rustning)
+Bransoleta	Armbånd
+Twarz	Ansigt
+Broda	Skæg
+Tunika	Midtertorso (tunika)
+Kolczyki	Øreringe
+Ramiona	Arme
+Płaszcz	Kappe
+Plecak	Rygsæk
+Szata / suknia	Ydre torso (robe)
+Spódnica	Ydre ben (skørt)
+Nogi (zbroja)	Indre ben (rustning)
+Wierzchowiec	Ridedyr
+Wszystkie panele zamknięte - otwórz je w menu Widok.	Alle paneler er lukket - åbn dem igen i menuen Vis.
+Przeciągnij tu panel	Træk et panel herhen
+Nieznany węzeł układu: 	Ukendt layoutknude: 
+Urwany zapis układu.	Det gemte layout er afkortet.
+Zła liczba w układzie.	Ugyldigt tal i layoutet.
+nowy 	ny 
+Nie udało się zapisać nowych kolorów.	Kunne ikke gemme de nye farver.
+Ten kolor ma już ID: 	Denne farve har allerede et ID: 
+Przypisz do ID hue (1-	Tildel til hue-ID (1-
+Podaj numer od 1 do 	Indtast et tal fra 1 til 
+ (albo 0x...).	 (eller 0x...).
+Hue 	Hue 
+) nie jest pusty. Nadpisać go?	) er ikke tom. Overskriv den?
+Przypisano do hue 	Tildelt til hue 
+. Zapisz do hues.mul (Ctrl+S), żeby trafił do gry.	. Gem til hues.mul (Ctrl+S) for at få den med i spillet.
+Do czego służy program	Hvad programmet gør
+UO Dye Tub pozwala tworzyć własne kolory (hue) do Ultimy Online i od razu zobaczyć, jak wyglądają w grze.	UO Dye Tub lader dig lave dine egne hues til Ultima Online og straks se, hvordan de ser ud i spillet.
+Krok 1|Wybierz przedmiot (zakładka „Przedmioty”) lub stwora (zakładka „Ciało”) po prawej.	Trin 1|Vælg en genstand (fanen Items) eller et væsen (fanen Body) til højre.
+Krok 2|Wybierz kolor z listy po lewej.	Trin 2|Vælg en hue på listen til venstre.
+Krok 3|Stwórz go w edytorze na środku: wylosuj albo pomaluj ręcznie.	Trin 3|Lav den i editoren i midten: tilfældig eller mal i hånden.
+Krok 4|Zobacz podgląd w oknach „Paperdoll&Art” oraz „Podgląd w grze”.	Trin 4|Tjek resultatet i panelerne “Paperdoll&Art” og “Visning i spillet”.
+Krok 5|Zapisz przyciskiem „Zapisz do hues.mul” albo klawiszami Ctrl+S.	Trin 5|Gem med knappen “Gem til hues.mul” eller Ctrl+S.
+Pierwsze uruchomienie	Første start
+Na początku program pyta, z którego klienta gry ma korzystać.	Ved start spørger programmet, hvilken spilklient der skal bruges.
+Profil|Dowolna nazwa i folder z Ultimą Online. Możesz mieć kilka profili.	Profil|Et valgfrit navn og din Ultima Online-mappe. Du kan have flere profiler.
+Folder|Po najechaniu myszą na jego opis zobaczysz, jakie pliki muszą w nim być.	Mappe|Hold musen over teksten for at se, hvilke filer den skal indeholde.
+Zmiana|Profil przełączysz później w menu Opcje.	Skift|Du kan skifte profil senere i menuen Indstillinger.
+Język|Wybierzesz go w oknie profilu.	Sprog|Vælg det i profilvinduet.
+Lista kolorów	Hue-liste
+Tu są wszystkie kolory z pliku hues.mul. Kliknij kolor, żeby go obejrzeć i edytować.	Alle hues fra hues.mul står her. Klik på en for at se og redigere den.
+Szukanie|Wpisz numer (1153 lub 0x481) albo część nazwy.	Søgning|Skriv et nummer (1153 eller 0x481) eller en del af navnet.
+Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Stjerne|Denne hue er ændret og endnu ikke gemt.
+Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Post 0|Ingen hue: genstanden i sit oprindelige udseende.
+Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Knapper|Kopiér og Sæt ind flytter en hel hue. Gendan henter versionen fra filen.
+Losowanie kolorów	Tilfældige hues
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Vælg en metode i den første liste og typen i den anden, og klik så TILFÆLDIG eller tryk R.
+Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Gradient|Færdige stilarter fra mørk til lys, fx Metal, Træ, Ild, Guld.
+Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Variation af nuv.|Omarbejder din hue: diskret, kraftigt eller kun én egenskab.
+Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	Egen farve|Vælg en farve med farvevælgeren og få skygger og højlys, der passer.
+Harmonie|Łączy kolory, które do siebie pasują, np. dopełniające albo sąsiednie.	Harmonier|Kombinerer farver, der passer sammen, fx komplementære eller analoge.
+Krzyżówka dwóch hue|Miesza dwa istniejące kolory, z bieżącego zestawu lub z całej listy.	Bland to hues|Blander to eksisterende hues, fra sættet eller hele listen.
+Połysk i opalizacja|Spokojne tło z jasnymi refleksami albo mieniące się przejścia.	Perle og glans|En rolig bund med klare glimt, eller skimrende overgange.
+Małe paski pod przyciskiem to poprzednie losowania. Kliknij, żeby do któregoś wrócić.	De små bjælker under knappen er tidligere forsøg. Klik på en for at vende tilbage.
+Malowanie ręczne	Maling i hånden
+Kolor składa się z 32 barw. Lewe barwy malują ciemne miejsca przedmiotu, prawe jasne.	En hue har 32 farver. De venstre maler genstandens mørke dele, de højre de lyse.
+Zaznaczanie|Klik wybiera jedną barwę, przeciągnięcie kilka, a dwuklik wszystkie.	Markering|Klik vælger én farve, træk vælger flere, dobbeltklik alle.
+Próbnik|Maluje zaznaczone barwy. Możesz też wpisać kod #RRGGBB i nacisnąć Enter.	Farvevælger|Maler de markerede farver. Du kan også skrive #RRGGBB og trykke Enter.
+Suwaki|Zmieniają odcień, nasycenie, jasność i kontrast zaznaczenia.	Skydere|Ændrer farvetone, mætning, lys og kontrast for markeringen.
+Gradient|Robi płynne przejście między pierwszą a ostatnią zaznaczoną barwą.	Gradient|Laver en blød overgang fra den første til den sidst markerede farve.
+Strzałki|Gradient w wybranym kierunku; strzałka pokazuje, gdzie będzie jaśniej.	Pile|En gradient i en valgt retning; pilen peger mod den lyse side.
+Cofnij i Ponów|Działają też jako Ctrl+Z i Ctrl+Y.	Fortryd og Gentag|Også på Ctrl+Z og Ctrl+Y.
+Menu pod prawym przyciskiem	Højrekliksmenu
+Zaznacz barwy na pasku i kliknij je prawym przyciskiem myszy.	Markér farver på bjælken og højreklik på dem.
+Kopiuj i Wytnij|Zapamiętują zaznaczone barwy (Ctrl+C, Ctrl+X).	Kopiér og Klip|Husker de markerede farver (Ctrl+C, Ctrl+X).
+Wklej|Na jedną barwę wkleja od niej w prawo, na zakres rozciąga na całe zaznaczenie (Ctrl+V).	Sæt ind|På én farve indsættes mod højre fra den; på et område strækkes den (Ctrl+V).
+Usuń|Zamienia zaznaczone barwy na czarne (Del).	Slet|Gør de markerede farver sorte (Del).
+Kłódka|Chroni barwy, żeby losowanie ich nie zmieniało.	Lås|Beskytter farver, så tilfældig generering ikke ændrer dem.
+Zestawy kolorów	Hue-sæt
+Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Et sæt er din egen hylde til hues, fx “metaller” eller “isfarver”.
+Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Tilføj|Med knappen, ved at trække fra hue-listen eller med et højreklik.
+Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Tilføj tom hue|Opretter en ny hue uden nummer, så intet bliver overskrevet.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	Tildel til ID|Gemmer den nye hue under det hue-nummer, du vælger.
+Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	Tilfældig fra sæt|Viser en tilfældig hue fra sættet.
+Paperdoll&Art	Paperdoll&Art
+Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Visning af figuren med udstyr og af genstanden alene.
+Postać|Mężczyzna lub kobieta: człowiek, elf albo gargulec.	Figur|Mand eller kvinde: menneske, elver eller gargoyle.
+Skóra|Numer koloru ciała.	Hud|Hudens hue-nummer.
+Oryginał|Przytrzymaj, żeby zobaczyć kolor sprzed zmian.	Original|Hold nede for at se huen, som den var før dine ændringer.
+Normal / Partial hue|Barwi cały przedmiot albo tylko jego szare części. Ustawia się samo.	Normal / Partial hue|Farver hele genstanden eller kun de grå dele. Sættes automatisk.
+Koloruj cały strój|Nakłada bieżący kolor na wszystko, co postać ma na sobie.	Farv hele udstyret|Sætter den nuværende hue på alt, figuren har på.
+Podgląd w grze	Visning i spillet
+Tak postać wygląda w ruchu podczas gry.	Sådan ser figuren ud i bevægelse i spillet.
+Akcja|Stanie, chodzenie, bieg i inne. Pole „Animuj” włącza ruch.	Handling|Stå, gå, løb og mere. Feltet “Animér” slår bevægelse til.
+FPS i Zoom|Szybkość animacji i powiększenie. Zoom działa też kółkiem myszy.	FPS og Zoom|Animationens hastighed og forstørrelse. Musehjulet zoomer også.
+Kierunki|Osiem strzałek obraca postać, przycisk w środku zatrzymuje i wznawia.	Retninger|Otte pile drejer figuren; knappen i midten sætter på pause og fortsætter.
+Podgląd stwora|Pokazuje kolor na stworze wybranym w zakładce „Ciało”.	Visning af væsen|Viser huen på det væsen, der er valgt på fanen Body.
+Przedmioty	Items
+Wybierz, na czym chcesz sprawdzić kolor.	Vælg, hvad du vil prøve huen på.
+Szukanie|Nazwa (np. robe) albo ID (0x1F03 lub 7939). Listę zawęzisz też warstwą.	Søgning|Navn (fx robe) eller ID (0x1F03 eller 7939). Du kan også filtrere efter lag.
+Losowy|Wybiera przypadkowy przedmiot.	Tilfældig|Vælger en tilfældig genstand.
+Dodaj do stroju|Zostawia przedmiot na postaci, więc możesz złożyć cały komplet.	Føj til udstyr|Beholder genstanden på figuren, så du kan bygge et helt sæt.
+Rozbierz|Zdejmuje wszystko.	Afklæd|Fjerner alt.
+Stwory	Væsener
+Zakładka „Ciało” obok „Przedmiotów” pokazuje miniatury stworów.	Fanen Body ved siden af Items viser miniaturer af væsener.
+Szukanie|Wpisz numer body, np. 400 albo 0x190.	Søgning|Skriv et body-nummer, fx 400 eller 0x190.
+Klik|Pokazuje stwora w oknie „Podgląd w grze”.	Klik|Viser væsenet i panelet “Visning i spillet”.
+Powrót|Kliknij zakładkę „Przedmioty”, żeby wrócić do postaci.	Tilbage|Klik på fanen Items for at vende tilbage til figuren.
+Układanie okien	Placering af paneler
+Każdy panel możesz ustawić tam, gdzie Ci wygodnie.	Sæt hvert panel, hvor det passer dig.
+Przenoszenie|Złap zakładkę: upuść przy krawędzi (obok), na środku (zakładka) lub poza oknem.	Flyt|Tag fat i en fane: slip den ved en kant (ved siden af), i midten (fane) eller udenfor vinduet.
+Rozmiar|Przeciągnij linię między panelami.	Størrelse|Træk i linjen mellem panelerne.
+Zwijanie|Pociągnij górny lub dolny brzeg panelu; w puste miejsce wrzucisz inny.	Sammenfold|Træk i et panels øvre eller nedre kant; slip et andet i den ledige plads.
+Menu Widok|Przywraca zamknięte panele i zapisuje układy pod własnymi nazwami.	Menuen Vis|Åbner lukkede paneler igen og gemmer layouts under egne navne.
+Skróty i bezpieczeństwo	Genveje og sikkerhed
+R|Losuj.	R|Tilfældig.
+Ctrl+S|Zapis do hues.mul. Najpierw powstaje kopia zapasowa obok pliku.	Ctrl+S|Gem til hues.mul. Der laves først en sikkerhedskopi ved siden af filen.
+Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Fortryd og gentag.
+F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Denne vejledning. README.exe åbner den også.
+Ustawienia|Leżą w folderze config obok programu.	Indstillinger|Gemmes i mappen config ved siden af programmet.
+W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	I spillet|Kun spillere med samme hues.mul kan se en ny hue.
+Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	For udviklere|Genbyg: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
+ - jak używać	 - sådan bruges det
+Wstecz	Tilbage
+Dalej	Næste
+Zamknij	Luk
+Nowy zestaw	Nyt sæt
+Usuń zestaw	Slet sæt
+Dodaj bieżący kolor	Tilføj nuværende hue
+Hue 0 to brak koloru - nie dodaje się go do zestawu.	Hue 0 betyder ingen farve - den føjes ikke til et sæt.
+Można też przeciągnąć kolor z listy „Kolory”	Du kan også trække en hue fra listen “Hues”
+Dodaj pusty kolor	Tilføj tom hue
+Tworzy w zestawie nowy kolor bez ID; numer hue nadasz mu później	Opretter en ny hue uden ID i sættet; giv den et nummer senere
+Przypisz do ID…	Tildel til ID…
+Zaznacz nowy kolor w zestawie.	Vælg en ny hue i sættet.
+Wpisuje nowy kolor pod wybrany numer hue	Gemmer den nye hue under et valgt hue-nummer
+Losuj z zestawu	Tilfældig fra sæt
+Wybiera losowy kolor z zestawu	Vælger en tilfældig hue fra sættet
+Usuń kolor z zestawu	Fjern hue fra sæt
+Kopiuj barwy: 	Kopiér farver: 
+Dodaj 	Føj 
+ do zestawu:	 til sæt:
+Nowy zestaw…	Nyt sæt…
+Nie udało się zapisać zestawów.	Kunne ikke gemme sættene.
+Nazwa zestawu	Sættets navn
+Usunąć zestaw \"	Slet sættet \"
+\"? Kolory z numerami zostają na liście „Kolory”; nowe bez ID znikną razem z zestawem.	\"? Hues med numre bliver på listen “Hues”; nye uden ID slettes sammen med sættet.
+Kolor 	Hue 
+ jest w zestawie „	 er i sættet “
+Za dużo nowych kolorów - przypisz lub usuń któryś.	For mange nye hues - tildel eller slet en.
+Nowy kolor w zestawie. Zrób go w edytorze, potem „Przypisz do ID…”.	Ny hue i sættet. Lav den i editoren, og vælg så “Tildel til ID…”.
+Zaznacz kolor w zestawie.	Vælg en hue i sættet.
+Usunąć 	Slet 
+? Nie ma jeszcze ID, więc zniknie całkiem.	? Den har intet ID endnu, så den forsvinder for altid.
+Zestaw jest pusty.	Sættet er tomt.
+Kolory	Hues
+Edytor	Editor
+Ciało	Body
+Numer (np. 1153 lub 0x481) albo nazwa	Nummer (fx 1153 eller 0x481) eller navn
+Tylko wolne	Kun ledige
+Kopiuj	Kopiér
+Ctrl+C	Ctrl+C
+Wklej	Sæt ind
+Ctrl+V - wkleja do wybranego slotu	Ctrl+V - indsætter i den valgte plads
+Przywróć	Gendan
+Wróć do wersji z pliku	Tilbage til versionen fra filen
+0  brak koloru (podstawowy)	0  ingen hue (original)
+ (bez ID)  	 (intet ID)  
+Nazwa	Navn
+Sposób losowania; obok wybierasz jego typ	Tilfældig metode; vælg typen ved siden af
+LOSUJ   (R)	TILFÆLDIG   (R)
+Zablokowane kolory (prawy klik > Zablokuj) zostają	Låste farver (højreklik > Lås) forbliver, som de er
+Klik = kolor, przeciągnij = zakres, 2× klik = wszystko, prawy = menu (kopiuj, wklej, usuń…).\nLewa strona maluje ciemne miejsca, prawa jasne.	Klik = farve, træk = område, dobbeltklik = alle, højreklik = menu (kopiér, sæt ind, slet…).\nVenstre side maler mørke områder, højre side de lyse.
+Całość	Alle
+Zaznacz całą paletę (Ctrl+A)	Markér hele paletten (Ctrl+A)
+Płynne przejście między skrajnymi kolorami zaznaczenia	Blød overgang mellem markeringens to ender
+Odwróć	Vend om
+Zamienia kolejność zaznaczonych	Vender rækkefølgen i markeringen
+Wygładź	Udjævn
+Zmiękcza ostre przejścia	Blødgør hårde kanter
+Cofnij	Fortryd
+Ctrl+Z	Ctrl+Z
+Ponów	Gentag
+Ctrl+Y	Ctrl+Y
+Import…	Import…
+Z pliku .txt albo z dowolnego obrazka	Fra en .txt-fil eller et vilkårligt billede
+Eksport…	Eksport…
+Do .txt albo .png	Til .txt eller .png
+Gradient na zaznaczonych barwach; strzałka pokazuje, w którą stronę robi się jaśniej	Gradient over de markerede farver; pilen viser, hvor det bliver lysere
+W prawo →	Højre →
+← W lewo	← Venstre
+← Na zewn. →	← Udad →
+→ Do środka ←	→ Indad ←
+Wpisz #RRGGBB i naciśnij Enter	Skriv #RRGGBB og tryk Enter
+Kolor wpisz jako #RRGGBB.	Indtast farven som #RRGGBB.
+Odcień	Farvetone
+Nasycenie	Mætning
+Jasność	Lysstyrke
+Kontrast	Kontrast
+Dwuklik = wróć na 0	Dobbeltklik = tilbage til 0
+Mężczyzna	Mand
+Kobieta	Kvinde
+Oryginał	Original
+Przytrzymaj, żeby zobaczyć kolor sprzed zmian	Hold nede for at se huen før dine ændringer
+Ustawia się samo wg flagi przedmiotu w tiledata; zmiana dotyczy tylko podglądu	Sættes automatisk efter genstandens tiledata-flag; ændring påvirker kun visningen
+Koloruj cały strój	Farv hele udstyret
+Człowiek	Menneske
+Elf	Elver
+Gargulec	Gargoyle
+Postać na paperdollu i w grze: człowiek 400/401, elf 605/606, gargulec 666/667	Figur på paperdoll og i spillet: menneske 400/401, elver 605/606, gargoyle 666/667
+Animuj	Animér
+Klatki animacji na sekundę	Animationsbilleder pr. sekund
+Powiększenie animacji; działa też kółko myszy nad podglądem	Zoom på animationen; musehjulet over visningen virker også
+Pauza / play	Pause / afspil
+Podgląd stwora	Visning af væsen
+Pokazuje kolor na stworze wybranym w zakładce „Ciało”	Viser huen på det væsen, der er valgt på fanen Body
+Nazwa (np. robe, plate, sword) albo ID przedmiotu:\n0x1F03, 1F03 albo dziesiętnie 7939	Navn (fx robe, plate, sword) eller item-ID:\n0x1F03, 1F03 eller decimalt 7939
+Tylko noszone	Kun wearables
+Losowy	Tilfældig
+Losowy przedmiot z listy	Tilfældig genstand fra listen
+Dodaj do stroju	Føj til udstyr
+Ubiera przedmiot w bieżącym hue i zostawia go na postaci	Tager genstanden på i nuværende hue og beholder den på figuren
+Rozbierz	Afklæd
+Strój: pusty	Udstyr: tomt
+(bez nazwy)	(intet navn)
+Edytor czyta UOP bezpośrednio, więc nie musisz niczego konwertować do podglądu. 	Editoren læser UOP direkte, så intet skal konverteres for at få vist det. 
+To narzędzie jest na wypadek, gdy inny program potrzebuje MUL (lub odwrotnie). 	Værktøjet er til, når et andet program skal bruge MUL (eller omvendt). 
+Wynik zapisuje się do wskazanego folderu, źródła zostają bez zmian.	Output gemmes i den valgte mappe; kildefilerne ændres ikke.
+Gumpy: UOP → MUL	Gumps: UOP → MUL
+Gumpy: MUL → UOP	Gumps: MUL → UOP
+Błąd: 	Fejl: 
+Folder na wynik (inny niż folder klienta)	Outputmappe (ikke klientmappen)
+Wybierz inny folder niż folder klienta.	Vælg en anden mappe end klientmappen.
+Plik 	Filen 
+ już jest w tym folderze. Nadpisać?	 findes allerede i denne mappe. Overskriv?
+W folderze klienta brakuje: 	Mangler i klientmappen: 
+Pracuję…	Arbejder…
+Gotowe: 	Færdig: 
+ grafik w 	 grafikker i 
+W folderze brakuje: 	Mangler i mappen: 
+Nie udało się wczytać klienta:\n	Kunne ikke indlæse klienten:\n
+Klient: 	Klient: 
+ slotów hue	 hue-pladser
+Masz niezapisane zmiany w 	Du har ændringer, der ikke er gemt, i 
+ hue. Porzucić je?	 hue(s). Kassér dem?
+Nowy kolor najpierw przypisz do ID (zakładka Zestawy kolorów).	Tildel først den nye hue til et ID (fanen Hue-sæt).
+Nie ma zmian do zapisania.	Der er intet at gemme.
+Zapisać 	Gem 
+ zmienionych hue (	 ændrede hue(s) (
+) do:\n	) til:\n
+\n\nNajpierw powstanie kopia zapasowa obok pliku.	\n\nDer laves først en sikkerhedskopi ved siden af filen.
+Zapisano 	Gemt 
+   |   kopia: 	   |   backup: 
+Zapis się nie udał (czy gra jest wyłączona?):\n	Kunne ikke gemme (er spillet lukket?):\n
+brak koloru	ingen hue
+Hue 0 to brak koloru - nie ma czego kopiować.	Hue 0 betyder ingen farve - der er intet at kopiere.
+Hue 0  •  brak koloru	Hue 0  •  ingen hue
+Nowy kolor 	Ny hue 
+  •  bez ID	  •  intet ID
+  •  niezapisane	  •  ikke gemt
+Ten kolor jest pusty - najpierw go wylosuj albo pomaluj, potem rób wariacje.	Denne hue er tom - lav en tilfældig eller mal den først, og lav så variationer.
+Baza: #{0:X2}{1:X2}{2:X2} - zmienisz ją próbnikiem.	Basis: #{0:X2}{1:X2}{2:X2} - skift den med farvevælgeren.
+  •  z zestawu „	  •  fra sættet “
+  •  z całej listy (w zestawie za mało hue)	  •  fra hele listen (sættet for lille)
+Krzyżówka potrzebuje w zestawie co najmniej 2 hue (poza edytowanym, nie pustych).\n	Blanding kræver mindst 2 ikke-tomme hues i sættet (ud over den redigerede).\n
+Nie masz wybranego zestawu.	Intet sæt er valgt.
+W zestawie „	I sættet “
+” pasuje: 	” kan bruges: 
+ Dopóki jest ich mniej, kolory są brane z całej listy.	 Indtil der er nok, hentes hues fra hele listen.
+z zestawu	fra sættet
+z listy	fra listen
+Za mało kolorów do krzyżówki.	Ikke nok hues at blande.
+Krzyżówka 	Blandet 
+: hue 	: hue 
+Wróć do tego losowania	Gå tilbage til dette forsøg
+Zaznacz przeciągnięciem co najmniej 3 kolory, wtedy gradient połączy skrajne.	Træk for at markere mindst 3 farver; gradienten forbinder så de to ender.
+Najpierw skopiuj hue.	Kopiér først en hue.
+Paleta z obrazka lub z pliku .hue.txt	Palette fra et billede eller en .hue.txt-fil
+Paleta|*.txt;*.png;*.bmp;*.jpg|Wszystkie|*.*	Palette|*.txt;*.png;*.bmp;*.jpg|Alle filer|*.*
+Plik ma mniej niż 32 linie.	Filen har færre end 32 linjer.
+Obrazek jest pusty.	Billedet er tomt.
+Import się nie udał:\n	Importen mislykkedes:\n
+Paleta tekstowa|*.txt|Obrazek PNG|*.png	Tekstpalette|*.txt|PNG-billede|*.png
+Wyeksportowano 	Eksporteret 
+Nie ma przedmiotu o takim ID (najwyższe: 0x	Ingen genstand med det ID (højeste: 0x
+{0}\n0x{1:X4} ({1})   anim {2}   warstwa {3}\n{4}	{0}\n0x{1:X4} ({1})   anim {2}   lag {3}\n{4}
+noszony	wearable
+nie do noszenia	ikke wearable
+, partial hue	, partial hue
+, normal	, normal
+Do stroju można dodać tylko przedmiot noszony.	Kun wearables kan føjes til udstyret.
+Strój: 	Udstyr: 
+Brak tej animacji dla body 	Denne animation mangler til body 
+Ten przedmiot nie jest noszony - zobacz grafikę obok.	Denne genstand er ikke wearable - se art ved siden af.
+Brak animacji w tej akcji: 	Ingen animation i denne handling: 
+Opcje	Indstillinger
+Profile i folder klienta…	Profiler og klientmappe…
+Zapisz hues jako…	Gem hues som…
+Zapis do innego pliku, oryginał bez zmian	Gem til en anden fil, originalen røres ikke
+Rozpakuj lub spakuj art i gumpy	Udpak eller pak art og gumps
+Zakończ	Afslut
+Widok	Vis
+Pomoc	Hjælp
+Jak używać	Vejledning
+Zapisz do hues.mul	Gem til hues.mul
+Ctrl+S. Przed zapisem powstaje kopia zapasowa.	Ctrl+S. Der laves backup, før der gemmes.
+Układ okien	Vindueslayout
+Nowy układ…	Nyt layout…
+Zapisuje obecny układ pod nową nazwą	Gemmer det nuværende layout under et nyt navn
+Resetuj układ	Nulstil layout
+Usuń układ	Slet layout
+Domyślny	Standard
+Wymagane:\n	Påkrævet:\n
+•  artLegacyMUL.uop  (albo art.mul + artidx.mul)\n	•  artLegacyMUL.uop  (eller art.mul + artidx.mul)\n
+Paperdoll:\n	Paperdoll:\n
+•  gumpartLegacyMUL.uop  (albo Gumpart.mul + Gumpidx.mul)\n	•  gumpartLegacyMUL.uop  (eller Gumpart.mul + Gumpidx.mul)\n
+Animacje (jedno lub oba):\n	Animationer (en eller begge):\n
+Zalecane, do poprawnego dopasowania grafik:\n	Anbefalet, for korrekt match af grafik:\n
+ - wybierz profil	 - vælg en profil
+Profile	Profiler
+Nowy profil	Ny profil
+Usuń	Slet
+Nazwa profilu	Profilnavn
+Folder z Ultima Online  (najedź, aby zobaczyć wymagane pliki)  ⓘ	Ultima Online-mappe  (hold musen over for krævede filer)  ⓘ
+Wskaż folder…	Gennemse…
+Otwórz	Åbn
+Anuluj	Annuller
+Skóra postaci	Hud
+Zapisz jako	Gem som
+Zapisz	Gem
+Nazwa pliku:	Filnavn:
+Nieprawidłowa nazwa pliku.	Ugyldigt filnavn.
+Nadpisać istniejący plik 	Overskriv den eksisterende fil 
+Nie ma takiego pliku.	Filen findes ikke.
+Wybierz folder	Vælg en mappe
+Nowy folder	Ny mappe
+Pulpit	Skrivebord
+Dokumenty	Dokumenter
+Język	Sprog
+Język zmieni się po ponownym uruchomieniu programu.	Sproget skiftes, når du genstarter programmet.
+Wskaż folder klienta.	Vælg klientmappen.
+Takiego folderu nie ma.	Mappen findes ikke.
+Brakuje: 	Mangler: 
+✔ Folder wygląda dobrze.	✔ Mappen ser rigtig ud.
+Wskaż folder klienta Ultima Online (z plikiem hues.mul)	Vælg Ultima Online-klientmappen (med hues.mul)
+Usunąć profil \"	Slet profilen \"
+\"? Pliki gry zostają bez zmian.	\"? Spillets filer røres ikke.
+Skopiowano barwę 	Kopierede farven 
+Skopiowano barwy 	Kopierede farverne 
+Skopiowano barwy: 	Farver kopieret: 
+Najpierw skopiuj barwy.	Kopiér nogle farver først.
+Zaznacz przeciągnięciem co najmniej 3 barwy.	Træk for at markere mindst 3 farver.
+Barwa 	Farve 
+Barwy 	Farver 
+Wytnij	Klip
+Ctrl+X	Ctrl+X
+Wklej na zaznaczenie	Sæt ind over markering
+Wklej od tej barwy	Sæt ind fra denne farve
+Ctrl+V	Ctrl+V
+Usuń (czarny)	Slet (sort)
+Del	Del
+W prawo	Højre
+W lewo	Venstre
+Na zewnątrz	Udad
+Do środka	Indad
+Odblokuj	Lås op
+Zablokuj (kłódka)	Lås
+To nie jest plik UOP: 	Ikke en UOP-fil: 
+Nieobsługiwana kompresja UOP (	UOP-komprimering understøttes ikke (
+Zaproszenie na mój Discord pojawi się wkrótce.	Invitationen til min Discord kommer snart.
+Skopiowano link: 	Link kopieret: 
+Kliknij, aby dołączyć	Klik for at være med
+Sprawdź aktualizacje	Søg efter opdateringer
+Nie udało się sprawdzić aktualizacji:\n	Kunne ikke søge efter opdateringer:\n
+Masz najnowszą wersję: 	Du har den nyeste version: 
+Jest nowa wersja: 	Der er en ny version: 
+\n\nPobrać ją i uruchomić program ponownie?	\n\nHent den og genstart programmet?
+Nie udało się zaktualizować programu:\n	Opdateringen mislykkedes:\n
+Aktualizacje|Przy starcie program sprawdza, czy jest nowsza wersja, i pyta, czy ją pobrać. Ręcznie: menu Pomoc.	Opdateringer|Ved start søger programmet efter en nyere version og spørger, før den hentes. Manuelt: menuen Hjælp.
+Pomijaj to okno przy starcie	Spring vinduet over ved start
+Program otworzy od razu ostatnio używany profil. Wyłączysz to w menu Opcje.	Programmet åbner straks den sidst brugte profil. Slå det fra i menuen Indstillinger.
+Pomijaj okno profilu przy starcie	Spring profilvinduet over ved start
+Po zaznaczeniu program otwiera od razu ostatnio używany profil	Når feltet er markeret, åbnes den sidst brugte profil med det samme
+Pomijanie|Zaznacz „Pomijaj to okno przy starcie”, żeby od razu otwierał się ostatni profil. Wyłączysz to w menu Opcje.	Spring over|Markér “Spring vinduet over ved start” for straks at åbne sidste profil. Slå fra i menuen Indstillinger.
+Nic nie zapisano	Intet blev gemt
+Tak	Ja
+Nie	Nej
+✔ Zapisano	✔ Gemt
+Zmienionych hue: 	Ændrede hues: 
+Kopia zapasowa: 	Sikkerhedskopi: 
+Otwórz folder	Åbn mappe
+Gdzie zapisywać hues.mul	Hvor skal hues.mul gemmes
+Tam, gdzie pliki Ultimy (domyślnie)	Sammen med Ultima-filerne (standard)
+W innym folderze:	I en anden mappe:
+Wskaż folder, w którym ma powstawać hues.mul	Vælg mappen, hvor hues.mul skal gemmes
+Wskaż istniejący folder zapisu.	Vælg en eksisterende mappe at gemme i.
+Zapis|Wybierz, gdzie ma powstawać hues.mul: przy plikach gry (domyślnie) albo w innym folderze.	Gemning|Vælg, hvor hues.mul gemmes: ved spillets filer (standard) eller i en anden mappe.
+Po zapisie|Okienko pokazuje, gdzie trafił plik, i pozwala otworzyć ten folder.	Efter gemning|Et vindue viser, hvor filen endte, og lader dig åbne mappen.
+Instrukcja|Ten przycisk w oknie profilu otwiera tę instrukcję. Logo w rogu prowadzi na Discorda.	Vejledning|Knappen i profilvinduet åbner denne vejledning. Logoet i hjørnet fører til Discord.
+Tylko wolne|Zaznacz pole, żeby zobaczyć tylko puste miejsca: czarne i bez nazwy.	Kun ledige|Sæt flueben for kun at se tomme pladser: sorte og uden navn.
+Import i Eksport|Zapisują barwy wybranego hue do pliku i wczytują je z pliku .txt albo z obrazka.	Import og Eksport|Gemmer den valgte hue i en fil og indlæser den fra en .txt-fil eller et billede.
+Usuwanie|Nowy kolor bez numeru znika całkowicie. Zwykłe hue zostaje na liście kolorów.	Fjernelse|En ny hue uden nummer slettes for altid. En nummereret hue bliver på hue-listen.
+Eksportuj obraz|Zapisuje do JPG paperdoll, art albo podgląd w grze, w ustawionej akcji i kierunku.	Eksportér billede|Gemmer paperdoll, art eller visningen i spillet som JPG, i aktuel handling og retning.
+Eksportuj obraz…	Eksportér billede…
+Zapisuje wybrany podgląd do pliku JPG	Gemmer den valgte visning som en JPG-fil
+Nie ma czego zapisać.	Der er intet at gemme.
+Obraz JPG|*.jpg	JPG-billede|*.jpg
+Zapisano obraz: 	Billede gemt: 
+Nie udało się zapisać obrazu:\n	Kunne ikke gemme billedet:\n
+Instrukcja	Vejledning
+DOŁĄCZ DO SERWERA!	KOM PÅ MIN SERVER!
+Dołącz po nowe animacje ubrań oraz sprzętu do UO i więcej!	Kom på min Discord for nye UO-animationer til udstyr og mere!
+Przejdź do programu	Gå til programmet
+Uszkodzony plik układu - wczytano domyślny.	Beskadiget layoutfil - standardlayoutet er indlæst.
+Nie udało się zapisać układu.	Kunne ikke gemme layoutet.
+Wczytano układ: 	Layout indlæst: 
+Nazwa układu	Layoutnavn
+Układ \"	Layoutet \"
+\" już istnieje. Nadpisać?	\" findes allerede. Overskriv?
+Utworzono układ: 	Layout oprettet: 
+Przywrócono domyślne rozmieszczenie.	Standardopstillingen er gendannet.
+Układu domyślnego nie można usunąć (użyj Resetuj).	Standardlayoutet kan ikke slettes (brug Nulstil).
+Usunąć układ \"	Slet layoutet \"

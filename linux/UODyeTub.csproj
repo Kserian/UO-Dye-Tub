@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>uo-dye-tub</AssemblyName>
+    <RootNamespace>HueEditor</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="..\shared\Bwt.cs;..\shared\Colors.cs;..\shared\Config.cs;..\shared\Convert.cs;..\shared\Data.cs;..\shared\Files.cs;..\shared\Guide.cs;..\shared\Lang.cs;..\shared\Render.cs;..\shared\Uo.cs;..\shared\Variations.cs;..\shared\Version.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\shared\lang\*.txt" LogicalName="lang.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\*.png" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\zh\*.png" LogicalName="zh.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\uk\*.png" LogicalName="uk.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\ru\*.png" LogicalName="ru.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\pt\*.png" LogicalName="pt.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\ja\*.png" LogicalName="ja.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\it\*.png" LogicalName="it.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\fr\*.png" LogicalName="fr.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\es\*.png" LogicalName="es.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\en\*.png" LogicalName="en.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\de\*.png" LogicalName="de.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\help\da\*.png" LogicalName="da.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\shared\app.ico" LogicalName="app.ico" />
+    <EmbeddedResource Include="..\shared\welcome.png" LogicalName="welcome.png" />
+    <EmbeddedResource Include="..\shared\discord.png" LogicalName="discord.png" />
+    <EmbeddedResource Include="..\shared\anims.png" LogicalName="anims.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.3.*" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.3.*" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.*" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="11.3.*" />
+    <PackageReference Include="Avalonia.Headless" Version="11.3.*" />
+    <PackageReference Include="Avalonia.Skia" Version="11.3.*" />
+  </ItemGroup>
+</Project>

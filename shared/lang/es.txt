@@ -1,0 +1,544 @@
+Numer body (bodyvalue): dziesiętnie 400 albo szesnastkowo 0x190	Valor de body: decimal 400 o hex 0x190
+Brak animacji dla body 	No hay animación para el body 
+Dowolny	Cualquiera
+Drewno	Madera
+Dwukolorowy	Bicolor
+Kamień	Piedra
+Klejnot	Gema
+Kość	Hueso
+Krew	Sangre
+Las	Bosque
+Lód	Hielo
+Metal	Metal
+Morze	Mar
+Mrok	Sombra
+Neon	Neón
+Ogień	Fuego
+Pastel	Pastel
+Popiół	Ceniza
+Rdza	Óxido
+Skóra	Cuero
+Światło	Luz
+Tęcza	Arcoíris
+Tkanina	Tela
+Trucizna	Veneno
+Złoto	Oro
+Harmonie	Armonías
+Krzyżówka dwóch hue	Mezclar dos hues
+Gradient	Degradado
+Od mojego koloru	Color propio
+Połysk i opalizacja	Perla y brillo
+Wariacja bieżącego	Variar el actual
+Dowolna	Cualquiera
+Dopełniające	Complementarios
+Rozbite dopełniające	Compl. divididos
+Sąsiednie	Análogos
+Triada	Tríada
+Cienie i światła	Sombras y luces
+Paski	Rayas
+Płynne mieszanie	Mezcla suave
+Cienie w innym odcieniu	Sombras teñidas
+Matowy	Mate
+Z połyskiem	Brillante
+Dwa refleksy	Dos destellos
+Jeden refleks	Un destello
+Opalizacja	Iridiscencia
+Delikatna	Sutil
+Tylko jasność i kontrast	Solo brillo y contraste
+Tylko nasycenie	Solo saturación
+Tylko odcień	Solo tono
+Wyraźna	Fuerte
+Chód	Caminar
+Chód z bronią	Caminar (armado)
+Bieg	Correr
+Bieg z bronią	Correr (armado)
+Stoi	Quieto
+Rozgląda się 1	Inquieto 1
+Rozgląda się 2	Inquieto 2
+Stoi (walka 1H)	Quieto (guerra, 1M)
+Stoi (walka 2H)	Quieto (guerra, 2M)
+Atak 1H cięcie	Ataque 1M tajo
+Atak 1H pchnięcie	Ataque 1M estocada
+Atak 1H z góry	Ataque 1M golpe
+Atak 2H z góry	Ataque 2M golpe
+Atak 2H cięcie	Ataque 2M tajo
+Atak 2H pchnięcie	Ataque 2M estocada
+Chód w trybie walki	Caminar (modo guerra)
+Czar (kierunkowy)	Hechizo (dirigido)
+Czar (obszarowy)	Hechizo (de área)
+Strzał z łuku	Disparo de arco
+Strzał z kuszy	Disparo de ballesta
+Trafiony	Recibir golpe
+Śmierć (w tył)	Morir (hacia atrás)
+Śmierć (w przód)	Morir (hacia delante)
+Konno - stęp	Montado - caminar
+Konno - galop	Montado - correr
+Konno - stoi	Montado - quieto
+Konno - atak	Montado - ataque
+Konno - łuk	Montado - arco
+Konno - kusza	Montado - ballesta
+Konno - cios	Montado - golpe
+Blok	Bloquear
+Cios pięścią	Puñetazo
+Ukłon	Reverencia
+Salut	Saludo
+Jedzenie	Comer
+Śmierć 1	Morir 1
+Śmierć 2	Morir 2
+Atak 1	Ataque 1
+Atak 2	Ataque 2
+Atak 3	Ataque 3
+Inne 1	Varios 1
+Inne 2	Varios 2
+Inne 3	Varios 3
+Potknięcie	Tropiezo
+Uderzenie w ziemię	Golpear el suelo
+Czar	Hechizo
+Trafiony 1	Recibir golpe 1
+Inne 4	Varios 4
+Trafiony 2	Recibir golpe 2
+Trafiony 3	Recibir golpe 3
+Lot	Volar
+Lądowanie	Aterrizar
+Śmierć w locie	Morir en vuelo
+Je	Comer
+Czujny	Alerta
+Kładzie się	Echarse
+Akcja 	Acción 
+Chód (walka)	Caminar (guerra)
+Stoi (walka)	Quieto (guerra)
+Postać: body 	Personaje: body 
+Brak animacji dla tego body.	No hay animación para este body.
+Typ body 	Tipo de body 
+stwór z UOP	criatura UOP
+H (potwór)	H (monstruo)
+L (zwierzę)	L (animal)
+P (człowiek)	P (persona)
+, akcji: 	, acciones: 
+Wszystkie warstwy	Todas las capas
+Broń 1H	Arma 1 mano
+Broń 2H / tarcza	2 manos / escudo
+Buty	Zapatos
+Spodnie	Pantalones
+Koszula	Camisa
+Hełm / czapka	Casco / sombrero
+Rękawice	Guantes
+Pierścień	Anillo
+Szyja	Cuello
+Włosy	Cabello
+Pas	Cintura
+Zbroja (tors)	Torso (armadura)
+Bransoleta	Brazalete
+Twarz	Cara
+Broda	Vello facial
+Tunika	Torso medio (túnica)
+Kolczyki	Pendientes
+Ramiona	Brazos
+Płaszcz	Capa
+Plecak	Mochila
+Szata / suknia	Torso ext. (toga)
+Spódnica	Piernas ext. (falda)
+Nogi (zbroja)	Piernas int. (armadura)
+Wierzchowiec	Montura
+Wszystkie panele zamknięte - otwórz je w menu Widok.	Todos los paneles están cerrados: ábrelos desde el menú Ver.
+Przeciągnij tu panel	Arrastra un panel aquí
+Nieznany węzeł układu: 	Nodo de diseño desconocido: 
+Urwany zapis układu.	El diseño guardado está incompleto.
+Zła liczba w układzie.	Número erróneo en el diseño.
+nowy 	nuevo 
+Nie udało się zapisać nowych kolorów.	No se pudieron guardar los colores nuevos.
+Ten kolor ma już ID: 	Este color ya tiene un ID: 
+Przypisz do ID hue (1-	Asignar a ID de hue (1-
+Podaj numer od 1 do 	Escribe un número del 1 al 
+ (albo 0x...).	 (o 0x...).
+Hue 	Hue 
+) nie jest pusty. Nadpisać go?	) no está vacío. ¿Sobrescribirlo?
+Przypisano do hue 	Asignado al hue 
+. Zapisz do hues.mul (Ctrl+S), żeby trafił do gry.	. Guarda en hues.mul (Ctrl+S) para que llegue al juego.
+Do czego służy program	Qué hace el programa
+UO Dye Tub pozwala tworzyć własne kolory (hue) do Ultimy Online i od razu zobaczyć, jak wyglądają w grze.	UO Dye Tub te permite crear tus propios hues para Ultima Online y ver al instante cómo quedan en el juego.
+Krok 1|Wybierz przedmiot (zakładka „Przedmioty”) lub stwora (zakładka „Ciało”) po prawej.	Paso 1|Elige un objeto (pestaña Objetos) o una criatura (pestaña Body) a la derecha.
+Krok 2|Wybierz kolor z listy po lewej.	Paso 2|Elige un hue de la lista de la izquierda.
+Krok 3|Stwórz go w edytorze na środku: wylosuj albo pomaluj ręcznie.	Paso 3|Créalo en el editor del centro: al azar o pintando a mano.
+Krok 4|Zobacz podgląd w oknach „Paperdoll&Art” oraz „Podgląd w grze”.	Paso 4|Mira la vista previa en los paneles “Paperdoll&Art” y “Vista en juego”.
+Krok 5|Zapisz przyciskiem „Zapisz do hues.mul” albo klawiszami Ctrl+S.	Paso 5|Guarda con el botón “Guardar en hues.mul” o con Ctrl+S.
+Pierwsze uruchomienie	Primer inicio
+Na początku program pyta, z którego klienta gry ma korzystać.	Al arrancar, el programa pregunta qué cliente del juego usar.
+Profil|Dowolna nazwa i folder z Ultimą Online. Możesz mieć kilka profili.	Perfil|Un nombre cualquiera y tu carpeta de Ultima Online. Puedes tener varios perfiles.
+Folder|Po najechaniu myszą na jego opis zobaczysz, jakie pliki muszą w nim być.	Carpeta|Pasa el ratón sobre su etiqueta para ver qué archivos debe contener.
+Zmiana|Profil przełączysz później w menu Opcje.	Cambiar|Puedes cambiar de perfil más tarde en el menú Opciones.
+Język|Wybierzesz go w oknie profilu.	Idioma|Se elige en la ventana de perfiles.
+Lista kolorów	Lista de hues
+Tu są wszystkie kolory z pliku hues.mul. Kliknij kolor, żeby go obejrzeć i edytować.	Aquí están todos los hues de hues.mul. Haz clic en uno para verlo y editarlo.
+Szukanie|Wpisz numer (1153 lub 0x481) albo część nazwy.	Buscar|Escribe un número (1153 o 0x481) o parte de un nombre.
+Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Asterisco|Este hue se ha modificado y aún no está guardado.
+Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Entrada 0|Sin hue: el objeto con su aspecto original.
+Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Botones|Copiar y Pegar trasladan un hue entero. Restaurar recupera la versión del archivo.
+Losowanie kolorów	Hues al azar
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Elige un método en la primera lista y su tipo en la segunda; luego pulsa GENERAR o la tecla R.
+Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Degradado|Estilos listos de oscuro a claro, como Metal, Madera, Fuego u Oro.
+Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Variar el actual|Retoca el hue que tienes: poco, mucho o solo una propiedad.
+Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	Color propio|Elige un color con el selector y obtén sombras y luces a juego.
+Harmonie|Łączy kolory, które do siebie pasują, np. dopełniające albo sąsiednie.	Armonías|Combina colores que van bien juntos, p. ej. complementarios o análogos.
+Krzyżówka dwóch hue|Miesza dwa istniejące kolory, z bieżącego zestawu lub z całej listy.	Mezclar dos hues|Funde dos hues existentes, del set actual o de toda la lista.
+Połysk i opalizacja|Spokojne tło z jasnymi refleksami albo mieniące się przejścia.	Perla y brillo|Una base suave con destellos claros, o transiciones tornasoladas.
+Małe paski pod przyciskiem to poprzednie losowania. Kliknij, żeby do któregoś wrócić.	Las barritas bajo el botón son resultados anteriores. Haz clic en una para recuperarla.
+Malowanie ręczne	Pintar a mano
+Kolor składa się z 32 barw. Lewe barwy malują ciemne miejsca przedmiotu, prawe jasne.	Un hue tiene 32 colores. Los de la izquierda pintan las partes oscuras del objeto; los de la derecha, las claras.
+Zaznaczanie|Klik wybiera jedną barwę, przeciągnięcie kilka, a dwuklik wszystkie.	Selección|Clic elige un color, arrastrar varios, doble clic todos.
+Próbnik|Maluje zaznaczone barwy. Możesz też wpisać kod #RRGGBB i nacisnąć Enter.	Selector|Pinta los colores seleccionados. También puedes escribir #RRGGBB y pulsar Enter.
+Suwaki|Zmieniają odcień, nasycenie, jasność i kontrast zaznaczenia.	Deslizadores|Cambian tono, saturación, brillo y contraste de la selección.
+Gradient|Robi płynne przejście między pierwszą a ostatnią zaznaczoną barwą.	Degradado|Crea una transición suave del primer al último color seleccionado.
+Strzałki|Gradient w wybranym kierunku; strzałka pokazuje, gdzie będzie jaśniej.	Flechas|Degradado en la dirección elegida; la flecha apunta al lado más claro.
+Cofnij i Ponów|Działają też jako Ctrl+Z i Ctrl+Y.	Deshacer y Rehacer|También con Ctrl+Z y Ctrl+Y.
+Menu pod prawym przyciskiem	Menú del clic derecho
+Zaznacz barwy na pasku i kliknij je prawym przyciskiem myszy.	Selecciona colores en la barra y haz clic derecho sobre ellos.
+Kopiuj i Wytnij|Zapamiętują zaznaczone barwy (Ctrl+C, Ctrl+X).	Copiar y Cortar|Guardan los colores seleccionados (Ctrl+C, Ctrl+X).
+Wklej|Na jedną barwę wkleja od niej w prawo, na zakres rozciąga na całe zaznaczenie (Ctrl+V).	Pegar|Sobre un color pega desde él hacia la derecha; sobre un rango se estira para llenarlo (Ctrl+V).
+Usuń|Zamienia zaznaczone barwy na czarne (Del).	Eliminar|Pone en negro los colores seleccionados (Del).
+Kłódka|Chroni barwy, żeby losowanie ich nie zmieniało.	Bloquear|Protege los colores para que la generación al azar no los cambie.
+Zestawy kolorów	Sets de hues
+Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Un set es tu propia estantería de hues, p. ej. “metales” o “helados”.
+Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Añadir|Con el botón, arrastrando desde la lista de hues o con clic derecho.
+Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Añadir hue vacío|Crea un hue nuevo aún sin número, así no se sobrescribe nada.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	Asignar a ID|Guarda ese hue nuevo en el número de hue que elijas.
+Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	Al azar del set|Muestra un hue al azar del set.
+Paperdoll&Art	Paperdoll&Art
+Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Vista previa del personaje equipado y del objeto solo.
+Postać|Mężczyzna lub kobieta: człowiek, elf albo gargulec.	Personaje|Hombre o mujer: humano, elfo o gárgola.
+Skóra|Numer koloru ciała.	Piel|Número de hue de la piel.
+Oryginał|Przytrzymaj, żeby zobaczyć kolor sprzed zmian.	Original|Mantén pulsado para ver el hue como era antes de tus cambios.
+Normal / Partial hue|Barwi cały przedmiot albo tylko jego szare części. Ustawia się samo.	Normal / Partial hue|Tiñe todo el objeto o solo sus partes grises. Se ajusta solo.
+Koloruj cały strój|Nakłada bieżący kolor na wszystko, co postać ma na sobie.	Teñir todo el atuendo|Aplica el hue actual a todo lo que lleva el personaje.
+Podgląd w grze	Vista en juego
+Tak postać wygląda w ruchu podczas gry.	Así se ve el personaje en movimiento dentro del juego.
+Akcja|Stanie, chodzenie, bieg i inne. Pole „Animuj” włącza ruch.	Acción|Quieto, caminar, correr y más. La casilla “Animar” activa el movimiento.
+FPS i Zoom|Szybkość animacji i powiększenie. Zoom działa też kółkiem myszy.	FPS y Zoom|Velocidad de la animación y ampliación. La rueda del ratón también hace zoom.
+Kierunki|Osiem strzałek obraca postać, przycisk w środku zatrzymuje i wznawia.	Direcciones|Ocho flechas giran al personaje; el botón central pausa y reanuda.
+Podgląd stwora|Pokazuje kolor na stworze wybranym w zakładce „Ciało”.	Vista de criatura|Muestra el hue en la criatura elegida en la pestaña Body.
+Przedmioty	Objetos
+Wybierz, na czym chcesz sprawdzić kolor.	Elige en qué quieres probar el hue.
+Szukanie|Nazwa (np. robe) albo ID (0x1F03 lub 7939). Listę zawęzisz też warstwą.	Buscar|Nombre (p. ej. robe) o ID (0x1F03 o 7939). También puedes filtrar por capa.
+Losowy|Wybiera przypadkowy przedmiot.	Al azar|Elige un objeto al azar.
+Dodaj do stroju|Zostawia przedmiot na postaci, więc możesz złożyć cały komplet.	Añadir al atuendo|Deja el objeto en el personaje para que montes un conjunto completo.
+Rozbierz|Zdejmuje wszystko.	Desvestir|Quita todo.
+Stwory	Criaturas
+Zakładka „Ciało” obok „Przedmiotów” pokazuje miniatury stworów.	La pestaña Body, junto a Objetos, muestra miniaturas de criaturas.
+Szukanie|Wpisz numer body, np. 400 albo 0x190.	Buscar|Escribe un número de body, p. ej. 400 o 0x190.
+Klik|Pokazuje stwora w oknie „Podgląd w grze”.	Clic|Muestra la criatura en el panel “Vista en juego”.
+Powrót|Kliknij zakładkę „Przedmioty”, żeby wrócić do postaci.	Volver|Haz clic en la pestaña Objetos para volver al personaje.
+Układanie okien	Organizar los paneles
+Każdy panel możesz ustawić tam, gdzie Ci wygodnie.	Coloca cada panel donde más te convenga.
+Przenoszenie|Złap zakładkę: upuść przy krawędzi (obok), na środku (zakładka) lub poza oknem.	Mover|Agarra una pestaña: suéltala en un borde (al lado), en el centro (pestaña) o fuera de la ventana.
+Rozmiar|Przeciągnij linię między panelami.	Tamaño|Arrastra la línea entre paneles.
+Zwijanie|Pociągnij górny lub dolny brzeg panelu; w puste miejsce wrzucisz inny.	Plegar|Arrastra el borde superior o inferior de un panel; suelta otro en el hueco libre.
+Menu Widok|Przywraca zamknięte panele i zapisuje układy pod własnymi nazwami.	Menú Ver|Reabre los paneles cerrados y guarda diseños con los nombres que quieras.
+Skróty i bezpieczeństwo	Atajos y seguridad
+R|Losuj.	R|Generar al azar.
+Ctrl+S|Zapis do hues.mul. Najpierw powstaje kopia zapasowa obok pliku.	Ctrl+S|Guardar en hues.mul. Antes se crea una copia de seguridad junto al archivo.
+Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Deshacer y rehacer.
+F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Esta guía. También la abre README.exe.
+Ustawienia|Leżą w folderze config obok programu.	Ajustes|Se guardan en la carpeta config junto al programa.
+W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	En el juego|Solo verán un hue nuevo los jugadores con el mismo hues.mul.
+Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	Para desarrolladores|Recompilar: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
+ - jak używać	 - cómo se usa
+Wstecz	Atrás
+Dalej	Siguiente
+Zamknij	Cerrar
+Nowy zestaw	Nuevo set
+Usuń zestaw	Eliminar set
+Dodaj bieżący kolor	Añadir hue actual
+Hue 0 to brak koloru - nie dodaje się go do zestawu.	El hue 0 significa sin color: no se añade a un set.
+Można też przeciągnąć kolor z listy „Kolory”	También puedes arrastrar un hue desde la lista “Hues”
+Dodaj pusty kolor	Añadir hue vacío
+Tworzy w zestawie nowy kolor bez ID; numer hue nadasz mu później	Crea en el set un hue nuevo sin ID; ponle número más tarde
+Przypisz do ID…	Asignar a ID…
+Zaznacz nowy kolor w zestawie.	Selecciona un hue nuevo en el set.
+Wpisuje nowy kolor pod wybrany numer hue	Guarda el hue nuevo en el número de hue elegido
+Losuj z zestawu	Al azar del set
+Wybiera losowy kolor z zestawu	Elige un hue al azar del set
+Usuń kolor z zestawu	Quitar hue del set
+Kopiuj barwy: 	Copiar colores: 
+Dodaj 	Añadir 
+ do zestawu:	 al set:
+Nowy zestaw…	Nuevo set…
+Nie udało się zapisać zestawów.	No se pudieron guardar los sets.
+Nazwa zestawu	Nombre del set
+Usunąć zestaw \"	¿Eliminar el set \"
+\"? Kolory z numerami zostają na liście „Kolory”; nowe bez ID znikną razem z zestawem.	\"? Los hues con número siguen en la lista “Hues”; los nuevos sin ID se borran con el set.
+Kolor 	Hue 
+ jest w zestawie „	 está en el set “
+Za dużo nowych kolorów - przypisz lub usuń któryś.	Demasiados hues nuevos: asigna o elimina alguno.
+Nowy kolor w zestawie. Zrób go w edytorze, potem „Przypisz do ID…”.	Hue nuevo en el set. Créalo en el editor y luego “Asignar a ID…”.
+Zaznacz kolor w zestawie.	Selecciona un hue en el set.
+Usunąć 	¿Eliminar 
+? Nie ma jeszcze ID, więc zniknie całkiem.	? Aún no tiene ID, así que se perderá para siempre.
+Zestaw jest pusty.	El set está vacío.
+Kolory	Hues
+Edytor	Editor
+Ciało	Body
+Numer (np. 1153 lub 0x481) albo nazwa	Número (p. ej. 1153 o 0x481) o nombre
+Tylko wolne	Solo libres
+Kopiuj	Copiar
+Ctrl+C	Ctrl+C
+Wklej	Pegar
+Ctrl+V - wkleja do wybranego slotu	Ctrl+V - pega en la casilla seleccionada
+Przywróć	Restaurar
+Wróć do wersji z pliku	Volver a la versión del archivo
+0  brak koloru (podstawowy)	0  sin hue (original)
+ (bez ID)  	 (sin ID)  
+Nazwa	Nombre
+Sposób losowania; obok wybierasz jego typ	Método al azar; elige su tipo al lado
+LOSUJ   (R)	GENERAR   (R)
+Zablokowane kolory (prawy klik > Zablokuj) zostają	Los colores bloqueados (clic derecho > Bloquear) no cambian
+Klik = kolor, przeciągnij = zakres, 2× klik = wszystko, prawy = menu (kopiuj, wklej, usuń…).\nLewa strona maluje ciemne miejsca, prawa jasne.	Clic = color, arrastrar = rango, doble clic = todo, clic derecho = menú (copiar, pegar, borrar…).\nLa izquierda pinta las zonas oscuras; la derecha, las claras.
+Całość	Todo
+Zaznacz całą paletę (Ctrl+A)	Seleccionar toda la paleta (Ctrl+A)
+Płynne przejście między skrajnymi kolorami zaznaczenia	Transición suave entre los dos extremos de la selección
+Odwróć	Invertir
+Zamienia kolejność zaznaczonych	Invierte el orden de la selección
+Wygładź	Suavizar
+Zmiękcza ostre przejścia	Suaviza los bordes duros
+Cofnij	Deshacer
+Ctrl+Z	Ctrl+Z
+Ponów	Rehacer
+Ctrl+Y	Ctrl+Y
+Import…	Importar…
+Z pliku .txt albo z dowolnego obrazka	Desde un archivo .txt o cualquier imagen
+Eksport…	Exportar…
+Do .txt albo .png	A .txt o .png
+Gradient na zaznaczonych barwach; strzałka pokazuje, w którą stronę robi się jaśniej	Degradado en los colores elegidos; la flecha indica hacia dónde aclara
+W prawo →	Derecha →
+← W lewo	← Izquierda
+← Na zewn. →	← Afuera →
+→ Do środka ←	→ Adentro ←
+Wpisz #RRGGBB i naciśnij Enter	Escribe #RRGGBB y pulsa Enter
+Kolor wpisz jako #RRGGBB.	Escribe el color como #RRGGBB.
+Odcień	Tono
+Nasycenie	Saturación
+Jasność	Brillo
+Kontrast	Contraste
+Dwuklik = wróć na 0	Doble clic = volver a 0
+Mężczyzna	Hombre
+Kobieta	Mujer
+Oryginał	Original
+Przytrzymaj, żeby zobaczyć kolor sprzed zmian	Mantén pulsado para ver el hue antes de tus cambios
+Ustawia się samo wg flagi przedmiotu w tiledata; zmiana dotyczy tylko podglądu	Se ajusta según el flag de tiledata del objeto; cambiarlo solo afecta a la vista previa
+Koloruj cały strój	Teñir todo el atuendo
+Człowiek	Humano
+Elf	Elfo
+Gargulec	Gárgola
+Postać na paperdollu i w grze: człowiek 400/401, elf 605/606, gargulec 666/667	Personaje en paperdoll y en juego: humano 400/401, elfo 605/606, gárgola 666/667
+Animuj	Animar
+Klatki animacji na sekundę	Fotogramas de animación por segundo
+Powiększenie animacji; działa też kółko myszy nad podglądem	Zoom de la animación; la rueda del ratón sobre la vista también sirve
+Pauza / play	Pausa / play
+Podgląd stwora	Vista de criatura
+Pokazuje kolor na stworze wybranym w zakładce „Ciało”	Muestra el hue en la criatura elegida en la pestaña Body
+Nazwa (np. robe, plate, sword) albo ID przedmiotu:\n0x1F03, 1F03 albo dziesiętnie 7939	Nombre (p. ej. robe, plate, sword) o ID de objeto:\n0x1F03, 1F03 o decimal 7939
+Tylko noszone	Solo equipables
+Losowy	Al azar
+Losowy przedmiot z listy	Objeto al azar de la lista
+Dodaj do stroju	Añadir al atuendo
+Ubiera przedmiot w bieżącym hue i zostawia go na postaci	Equipa el objeto con el hue actual y lo deja en el personaje
+Rozbierz	Desvestir
+Strój: pusty	Atuendo: vacío
+(bez nazwy)	(sin nombre)
+Edytor czyta UOP bezpośrednio, więc nie musisz niczego konwertować do podglądu. 	El editor lee UOP directamente, así que no hace falta convertir nada para las vistas previas. 
+To narzędzie jest na wypadek, gdy inny program potrzebuje MUL (lub odwrotnie). 	Esta herramienta es para cuando otro programa necesita MUL (o al revés). 
+Wynik zapisuje się do wskazanego folderu, źródła zostają bez zmian.	El resultado va a la carpeta que elijas; los archivos originales no se tocan.
+Gumpy: UOP → MUL	Gumps: UOP → MUL
+Gumpy: MUL → UOP	Gumps: MUL → UOP
+Błąd: 	Error: 
+Folder na wynik (inny niż folder klienta)	Carpeta de salida (no la del cliente)
+Wybierz inny folder niż folder klienta.	Elige una carpeta distinta de la del cliente.
+Plik 	El archivo 
+ już jest w tym folderze. Nadpisać?	 ya existe en esta carpeta. ¿Sobrescribir?
+W folderze klienta brakuje: 	Falta en la carpeta del cliente: 
+Pracuję…	Procesando…
+Gotowe: 	Hecho: 
+ grafik w 	 gráficos en 
+W folderze brakuje: 	Falta en la carpeta: 
+Nie udało się wczytać klienta:\n	No se pudo cargar el cliente:\n
+Klient: 	Cliente: 
+ slotów hue	 espacios de hue
+Masz niezapisane zmiany w 	Tienes cambios sin guardar en 
+ hue. Porzucić je?	 hue(s). ¿Descartarlos?
+Nowy kolor najpierw przypisz do ID (zakładka Zestawy kolorów).	Primero asigna el hue nuevo a un ID (pestaña Sets de hues).
+Nie ma zmian do zapisania.	No hay nada que guardar.
+Zapisać 	Guardar 
+ zmienionych hue (	 hue(s) modificados (
+) do:\n	) en:\n
+\n\nNajpierw powstanie kopia zapasowa obok pliku.	\n\nAntes se creará una copia de seguridad junto al archivo.
+Zapisano 	Guardado 
+   |   kopia: 	   |   copia: 
+Zapis się nie udał (czy gra jest wyłączona?):\n	Error al guardar (¿está cerrado el juego?):\n
+brak koloru	sin hue
+Hue 0 to brak koloru - nie ma czego kopiować.	El hue 0 significa sin color: no hay nada que copiar.
+Hue 0  •  brak koloru	Hue 0  •  sin hue
+Nowy kolor 	Hue nuevo 
+  •  bez ID	  •  sin ID
+  •  niezapisane	  •  sin guardar
+Ten kolor jest pusty - najpierw go wylosuj albo pomaluj, potem rób wariacje.	Este hue está vacío: genéralo o píntalo primero y luego haz variaciones.
+Baza: #{0:X2}{1:X2}{2:X2} - zmienisz ją próbnikiem.	Base: #{0:X2}{1:X2}{2:X2} - cámbiala con el selector.
+  •  z zestawu „	  •  del set “
+  •  z całej listy (w zestawie za mało hue)	  •  de toda la lista (set muy pequeño)
+Krzyżówka potrzebuje w zestawie co najmniej 2 hue (poza edytowanym, nie pustych).\n	Para mezclar hacen falta al menos 2 hues no vacíos en el set (aparte del editado).\n
+Nie masz wybranego zestawu.	No hay ningún set seleccionado.
+W zestawie „	En el set “
+” pasuje: 	” válidos: 
+ Dopóki jest ich mniej, kolory są brane z całej listy.	 Mientras no haya suficientes, los hues salen de toda la lista.
+z zestawu	del set
+z listy	de la lista
+Za mało kolorów do krzyżówki.	No hay hues suficientes para mezclar.
+Krzyżówka 	Mezcla 
+: hue 	: hue 
+Wróć do tego losowania	Volver a este resultado
+Zaznacz przeciągnięciem co najmniej 3 kolory, wtedy gradient połączy skrajne.	Arrastra para elegir al menos 3 colores; el degradado unirá los dos extremos.
+Najpierw skopiuj hue.	Primero copia un hue.
+Paleta z obrazka lub z pliku .hue.txt	Paleta desde una imagen o un archivo .hue.txt
+Paleta|*.txt;*.png;*.bmp;*.jpg|Wszystkie|*.*	Paleta|*.txt;*.png;*.bmp;*.jpg|Todos|*.*
+Plik ma mniej niż 32 linie.	El archivo tiene menos de 32 líneas.
+Obrazek jest pusty.	La imagen está vacía.
+Import się nie udał:\n	Error al importar:\n
+Paleta tekstowa|*.txt|Obrazek PNG|*.png	Paleta de texto|*.txt|Imagen PNG|*.png
+Wyeksportowano 	Exportado 
+Nie ma przedmiotu o takim ID (najwyższe: 0x	No hay objeto con ese ID (máximo: 0x
+{0}\n0x{1:X4} ({1})   anim {2}   warstwa {3}\n{4}	{0}\n0x{1:X4} ({1})   anim {2}   capa {3}\n{4}
+noszony	equipable
+nie do noszenia	no equipable
+, partial hue	, partial hue
+, normal	, normal
+Do stroju można dodać tylko przedmiot noszony.	Solo se pueden añadir al atuendo objetos equipables.
+Strój: 	Atuendo: 
+Brak tej animacji dla body 	Falta esta animación para el body 
+Ten przedmiot nie jest noszony - zobacz grafikę obok.	Este objeto no es equipable: mira el art de al lado.
+Brak animacji w tej akcji: 	No hay animación en esta acción: 
+Opcje	Opciones
+Profile i folder klienta…	Perfiles y carpeta del cliente…
+Zapisz hues jako…	Guardar hues como…
+Zapis do innego pliku, oryginał bez zmian	Guarda en otro archivo, sin tocar el original
+Rozpakuj lub spakuj art i gumpy	Extraer o empaquetar art y gumps
+Zakończ	Salir
+Widok	Ver
+Pomoc	Ayuda
+Jak używać	Cómo se usa
+Zapisz do hues.mul	Guardar en hues.mul
+Ctrl+S. Przed zapisem powstaje kopia zapasowa.	Ctrl+S. Antes de guardar se crea una copia de seguridad.
+Układ okien	Diseño de ventana
+Nowy układ…	Nuevo diseño…
+Zapisuje obecny układ pod nową nazwą	Guarda el diseño actual con un nombre nuevo
+Resetuj układ	Restablecer diseño
+Usuń układ	Eliminar diseño
+Domyślny	Predeterminado
+Wymagane:\n	Necesarios:\n
+•  artLegacyMUL.uop  (albo art.mul + artidx.mul)\n	•  artLegacyMUL.uop  (o art.mul + artidx.mul)\n
+Paperdoll:\n	Paperdoll:\n
+•  gumpartLegacyMUL.uop  (albo Gumpart.mul + Gumpidx.mul)\n	•  gumpartLegacyMUL.uop  (o Gumpart.mul + Gumpidx.mul)\n
+Animacje (jedno lub oba):\n	Animaciones (una o ambas):\n
+Zalecane, do poprawnego dopasowania grafik:\n	Recomendados, para que los gráficos coincidan bien:\n
+ - wybierz profil	 - elige un perfil
+Profile	Perfiles
+Nowy profil	Nuevo perfil
+Usuń	Eliminar
+Nazwa profilu	Nombre del perfil
+Folder z Ultima Online  (najedź, aby zobaczyć wymagane pliki)  ⓘ	Carpeta de Ultima Online  (pasa el ratón para ver los archivos necesarios)  ⓘ
+Wskaż folder…	Examinar…
+Otwórz	Abrir
+Anuluj	Cancelar
+Skóra postaci	Piel
+Zapisz jako	Guardar como
+Zapisz	Guardar
+Nazwa pliku:	Nombre de archivo:
+Nieprawidłowa nazwa pliku.	Nombre de archivo no válido.
+Nadpisać istniejący plik 	¿Sobrescribir el archivo existente 
+Nie ma takiego pliku.	Ese archivo no existe.
+Wybierz folder	Elige una carpeta
+Nowy folder	Nueva carpeta
+Pulpit	Escritorio
+Dokumenty	Documentos
+Język	Idioma
+Język zmieni się po ponownym uruchomieniu programu.	El idioma cambiará al reiniciar el programa.
+Wskaż folder klienta.	Elige la carpeta del cliente.
+Takiego folderu nie ma.	Esa carpeta no existe.
+Brakuje: 	Falta: 
+✔ Folder wygląda dobrze.	✔ La carpeta es correcta.
+Wskaż folder klienta Ultima Online (z plikiem hues.mul)	Elige la carpeta del cliente de Ultima Online (con hues.mul)
+Usunąć profil \"	¿Eliminar el perfil \"
+\"? Pliki gry zostają bez zmian.	\"? Los archivos del juego no se tocan.
+Skopiowano barwę 	Color copiado 
+Skopiowano barwy 	Colores copiados 
+Skopiowano barwy: 	Colores copiados: 
+Najpierw skopiuj barwy.	Primero copia algunos colores.
+Zaznacz przeciągnięciem co najmniej 3 barwy.	Arrastra para elegir al menos 3 colores.
+Barwa 	Color 
+Barwy 	Colores 
+Wytnij	Cortar
+Ctrl+X	Ctrl+X
+Wklej na zaznaczenie	Pegar sobre la selección
+Wklej od tej barwy	Pegar desde este color
+Ctrl+V	Ctrl+V
+Usuń (czarny)	Eliminar (negro)
+Del	Del
+W prawo	Derecha
+W lewo	Izquierda
+Na zewnątrz	Hacia fuera
+Do środka	Hacia dentro
+Odblokuj	Desbloquear
+Zablokuj (kłódka)	Bloquear
+To nie jest plik UOP: 	No es un archivo UOP: 
+Nieobsługiwana kompresja UOP (	Compresión UOP no compatible (
+Zaproszenie na mój Discord pojawi się wkrótce.	Mi invitación de Discord llegará pronto.
+Skopiowano link: 	Enlace copiado: 
+Kliknij, aby dołączyć	Clic para unirte
+Sprawdź aktualizacje	Buscar actualizaciones
+Nie udało się sprawdzić aktualizacji:\n	No se pudo buscar actualizaciones:\n
+Masz najnowszą wersję: 	Tienes la última versión: 
+Jest nowa wersja: 	Hay una versión nueva disponible: 
+\n\nPobrać ją i uruchomić program ponownie?	\n\n¿Descargarla y reiniciar el programa?
+Nie udało się zaktualizować programu:\n	Error al actualizar:\n
+Aktualizacje|Przy starcie program sprawdza, czy jest nowsza wersja, i pyta, czy ją pobrać. Ręcznie: menu Pomoc.	Actualizaciones|Al arrancar, el programa busca una versión nueva y pregunta antes de descargarla. A mano: menú Ayuda.
+Pomijaj to okno przy starcie	Omitir esta ventana al inicio
+Program otworzy od razu ostatnio używany profil. Wyłączysz to w menu Opcje.	El programa abrirá directamente el último perfil usado. Desactívalo en el menú Opciones.
+Pomijaj okno profilu przy starcie	Omitir la ventana de perfiles al inicio
+Po zaznaczeniu program otwiera od razu ostatnio używany profil	Si se marca, el programa abre directamente el último perfil usado
+Pomijanie|Zaznacz „Pomijaj to okno przy starcie”, żeby od razu otwierał się ostatni profil. Wyłączysz to w menu Opcje.	Omitir|Marca “Omitir esta ventana al inicio” para abrir directamente el último perfil. Desactívalo en el menú Opciones.
+Nic nie zapisano	No se guardó nada
+Tak	Sí
+Nie	No
+✔ Zapisano	✔ Guardado
+Zmienionych hue: 	Hues modificados: 
+Kopia zapasowa: 	Copia de seguridad: 
+Otwórz folder	Abrir carpeta
+Gdzie zapisywać hues.mul	Dónde guardar hues.mul
+Tam, gdzie pliki Ultimy (domyślnie)	Con los archivos de Ultima (por defecto)
+W innym folderze:	En otra carpeta:
+Wskaż folder, w którym ma powstawać hues.mul	Elige la carpeta donde se guardará hues.mul
+Wskaż istniejący folder zapisu.	Elige una carpeta existente donde guardar.
+Zapis|Wybierz, gdzie ma powstawać hues.mul: przy plikach gry (domyślnie) albo w innym folderze.	Guardado|Elige dónde va hues.mul: junto a los archivos del juego (por defecto) o en otra carpeta.
+Po zapisie|Okienko pokazuje, gdzie trafił plik, i pozwala otworzyć ten folder.	Tras guardar|Una ventana muestra dónde quedó el archivo y permite abrir esa carpeta.
+Instrukcja|Ten przycisk w oknie profilu otwiera tę instrukcję. Logo w rogu prowadzi na Discorda.	Guía de uso|Este botón de la ventana de perfiles abre esta guía. El logo de la esquina lleva a Discord.
+Tylko wolne|Zaznacz pole, żeby zobaczyć tylko puste miejsca: czarne i bez nazwy.	Solo libres|Marca la casilla para ver solo espacios vacíos: negros y sin nombre.
+Import i Eksport|Zapisują barwy wybranego hue do pliku i wczytują je z pliku .txt albo z obrazka.	Importar y Exportar|Guarda el hue seleccionado en un archivo y lo carga desde un .txt o una imagen.
+Usuwanie|Nowy kolor bez numeru znika całkowicie. Zwykłe hue zostaje na liście kolorów.	Eliminar|Un hue nuevo sin número se borra para siempre. Uno con número sigue en la lista de hues.
+Eksportuj obraz|Zapisuje do JPG paperdoll, art albo podgląd w grze, w ustawionej akcji i kierunku.	Exportar imagen|Guarda en JPG el paperdoll, el art o la vista en juego, con la acción y dirección actuales.
+Eksportuj obraz…	Exportar imagen…
+Zapisuje wybrany podgląd do pliku JPG	Guarda la vista elegida en un archivo JPG
+Nie ma czego zapisać.	No hay nada que guardar.
+Obraz JPG|*.jpg	Imagen JPG|*.jpg
+Zapisano obraz: 	Imagen guardada: 
+Nie udało się zapisać obrazu:\n	No se pudo guardar la imagen:\n
+Instrukcja	Guía de uso
+DOŁĄCZ DO SERWERA!	¡ÚNETE A MI SERVER!
+Dołącz po nowe animacje ubrań oraz sprzętu do UO i więcej!	¡Únete a mi Discord para más animaciones UO equipables y más!
+Przejdź do programu	Ir al programa
+Uszkodzony plik układu - wczytano domyślny.	Archivo de diseño dañado: se cargó el predeterminado.
+Nie udało się zapisać układu.	No se pudo guardar el diseño.
+Wczytano układ: 	Diseño cargado: 
+Nazwa układu	Nombre del diseño
+Układ \"	El diseño \"
+\" już istnieje. Nadpisać?	\" ya existe. ¿Sobrescribir?
+Utworzono układ: 	Diseño creado: 
+Przywrócono domyślne rozmieszczenie.	Disposición predeterminada restaurada.
+Układu domyślnego nie można usunąć (użyj Resetuj).	El diseño predeterminado no se puede eliminar (usa Restablecer).
+Usunąć układ \"	¿Eliminar el diseño \"

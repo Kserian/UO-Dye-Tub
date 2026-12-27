@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UO Dye Tub</title>
+<link rel="icon" href="favicon.ico">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:radial-gradient(900px 600px at 85% 40%,rgba(122,75,208,.28),transparent 70%),radial-gradient(700px 500px at 100% 90%,rgba(31,168,190,.22),transparent 70%),#17171b;color:#e6e6e9;font:17px/1.65 system-ui,"Segoe UI",sans-serif}
+body::before{content:"";height:4px;background:linear-gradient(90deg,#c8102e,#e8771f,#d9c322,#2fb457,#1a9fd6,#5b50d6,#c23fc0)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 6vw}
+nav img{width:150px;height:auto;display:block}
+nav div{display:flex;gap:22px;align-items:center}
+a{color:#9db4ff}
+nav a{color:#d5d5db;text-decoration:none}
+nav a:hover{color:#fff}
+main{flex:1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;padding:32px 6vw 56px}
+h1{margin:0 0 18px;font-size:clamp(42px,6vw,68px);line-height:1.05}
+p{margin:0 0 22px}
+.lead{font-size:20px;color:#c6c6ce}
+.help{display:inline-block;margin-bottom:28px;color:#e6e6e9;font-weight:600;text-decoration:none}
+.buttons{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.button{display:flex;gap:10px;justify-content:space-between;align-items:baseline;width:100%;max-width:320px;padding:13px 22px;border-radius:999px;border:2px solid #4a4a55;background:#2a2a31;color:#fff;text-decoration:none;font-weight:600}
+.button small{font-weight:400;color:#b9b9c2}
+.button:hover,.button:focus-visible{border-color:#a3a3b4}
+.button.yours{order:-1;border-color:transparent;background:linear-gradient(100deg,#2f7fd0,#6a4fd0,#b23fb0)}
+.button.yours small{color:#eef}
+.shot{width:100%;height:auto;border-radius:12px;border:1px solid #3a3a44;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+footer{padding:20px 6vw;font-size:13px;color:#8d8d97;text-align:center}
+footer p{margin:4px 0}
+button{background:none;border:1px solid #4a4a55;border-radius:999px;color:#d5d5db;font:inherit;font-size:15px;cursor:pointer;padding:3px 14px}
+@media (max-width:860px){main{grid-template-columns:1fr;gap:32px}nav img{width:120px}}
+</style>
+</head>
+<body>
+<nav>
+<img src="logo.png" alt="UO Dye Tub by Levy">
+<div>
+<a href="https://github.com/Kserian/UO-Dye-Tub">GitHub</a>
+<a href="https://discord.gg/kcmfmftDA2">Discord</a>
+<button id="switch" type="button">Polski</button>
+</div>
+</nav>
+<main>
+<section>
+<h1>UO Dye Tub</h1>
+<p class="lead" data-pl="Edytor hue do Ultimy Online. Twórz własne kolory i sprawdzaj je na paperdollu, na grafice przedmiotu i na animowanych postaciach, zanim zapiszesz je do hues.mul.">A hue editor for Ultima Online. Make your own hues and see them on a paperdoll, on item art and on animated characters before writing them to hues.mul.</p>
+<a class="help" href="https://github.com/Kserian/UO-Dye-Tub#download" data-pl="Potrzebujesz pomocy z instalacją? →">Need help to install? →</a>
+<div class="buttons">
+<a class="button" id="windows" href="https://github.com/Kserian/UO-Dye-Tub/releases/latest/download/UO-Dye-Tub.zip"><span data-pl="Pobierz na Windows">Download for Windows</span><small>.zip</small></a>
+<a class="button" id="linux" href="https://github.com/Kserian/UO-Dye-Tub/releases/latest/download/UO-Dye-Tub-linux-x64.tar.gz"><span data-pl="Pobierz na Linuxa">Download for Linux</span><small>.tar.gz, x64</small></a>
+</div>
+</section>
+<img class="shot" src="screen.png" alt="UO Dye Tub window">
+</main>
+<footer>
+<p data-pl="Projekt nie rozpowszechnia żadnych chronionych zasobów gry. Potrzebujesz własnej, legalnie uzyskanej kopii klienta Ultimy Online.">This project does not distribute any copyrighted game assets. You need your own legally obtained copy of the Ultima Online client.</p>
+<p>Ultima Online is a trademark of Electronic Arts Inc. UO Dye Tub by Levy.</p>
+</footer>
+<script>
+var texts = Array.prototype.slice.call(document.querySelectorAll("[data-pl]"));
+var english = texts.map(function (e) { return e.textContent; });
+var button = document.getElementById("switch");
+var polish = false;
+function show(value) {
+  polish = value;
+  texts.forEach(function (e, i) { e.textContent = polish ? e.getAttribute("data-pl") : english[i]; });
+  document.documentElement.lang = polish ? "pl" : "en";
+  button.textContent = polish ? "English" : "Polski";
+}
+button.addEventListener("click", function () { show(!polish); });
+show((navigator.language || "").toLowerCase().indexOf("pl") === 0);
+var agent = navigator.userAgent;
+var system = /Windows/.test(agent) ? "windows" : /Linux|X11/.test(agent) && !/Android/.test(agent) ? "linux" : null;
+if (system) document.getElementById(system).classList.add("yours");
+</script>
+</body>
+</html>

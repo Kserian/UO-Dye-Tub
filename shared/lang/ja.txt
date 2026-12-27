@@ -1,0 +1,544 @@
+Numer body (bodyvalue): dziesiętnie 400 albo szesnastkowo 0x190	Body値：10進数 400 または16進数 0x190
+Brak animacji dla body 	アニメーションのないbody: 
+Dowolny	指定なし
+Drewno	木
+Dwukolorowy	ツートン
+Kamień	石
+Klejnot	宝石
+Kość	骨
+Krew	血
+Las	森
+Lód	氷
+Metal	金属
+Morze	海
+Mrok	影
+Neon	ネオン
+Ogień	炎
+Pastel	パステル
+Popiół	灰
+Rdza	錆
+Skóra	革
+Światło	光
+Tęcza	虹
+Tkanina	布
+Trucizna	毒
+Złoto	金
+Harmonie	配色ハーモニー
+Krzyżówka dwóch hue	2色ミックス
+Gradient	グラデーション
+Od mojego koloru	指定色から
+Połysk i opalizacja	真珠と光沢
+Wariacja bieżącego	現在の色の変化
+Dowolna	指定なし
+Dopełniające	補色
+Rozbite dopełniające	分裂補色
+Sąsiednie	類似色
+Triada	トライアド
+Cienie i światła	影とハイライト
+Paski	ストライプ
+Płynne mieszanie	なめらかに混合
+Cienie w innym odcieniu	影に色味
+Matowy	マット
+Z połyskiem	光沢
+Dwa refleksy	反射2つ
+Jeden refleks	反射1つ
+Opalizacja	虹色光沢
+Delikatna	控えめ
+Tylko jasność i kontrast	明るさとコントラストのみ
+Tylko nasycenie	彩度のみ
+Tylko odcień	色相のみ
+Wyraźna	強め
+Chód	歩く
+Chód z bronią	歩く（武装）
+Bieg	走る
+Bieg z bronią	走る（武装）
+Stoi	立ち
+Rozgląda się 1	しぐさ 1
+Rozgląda się 2	しぐさ 2
+Stoi (walka 1H)	立ち（戦闘・片手）
+Stoi (walka 2H)	立ち（戦闘・両手）
+Atak 1H cięcie	片手攻撃・斬り
+Atak 1H pchnięcie	片手攻撃・突き
+Atak 1H z góry	片手攻撃・打撃
+Atak 2H z góry	両手攻撃・打撃
+Atak 2H cięcie	両手攻撃・斬り
+Atak 2H pchnięcie	両手攻撃・突き
+Chód w trybie walki	歩く（戦闘）
+Czar (kierunkowy)	詠唱（対象指定）
+Czar (obszarowy)	詠唱（範囲）
+Strzał z łuku	弓を射る
+Strzał z kuszy	クロスボウを射る
+Trafiony	被弾
+Śmierć (w tył)	死亡（後ろ倒れ）
+Śmierć (w przód)	死亡（前倒れ）
+Konno - stęp	騎乗 - 歩く
+Konno - galop	騎乗 - 走る
+Konno - stoi	騎乗 - 立ち
+Konno - atak	騎乗 - 攻撃
+Konno - łuk	騎乗 - 弓
+Konno - kusza	騎乗 - クロスボウ
+Konno - cios	騎乗 - 打撃
+Blok	ブロック
+Cios pięścią	パンチ
+Ukłon	お辞儀
+Salut	敬礼
+Jedzenie	食べる
+Śmierć 1	死亡 1
+Śmierć 2	死亡 2
+Atak 1	攻撃 1
+Atak 2	攻撃 2
+Atak 3	攻撃 3
+Inne 1	その他 1
+Inne 2	その他 2
+Inne 3	その他 3
+Potknięcie	よろめき
+Uderzenie w ziemię	地面叩き
+Czar	詠唱
+Trafiony 1	被弾 1
+Inne 4	その他 4
+Trafiony 2	被弾 2
+Trafiony 3	被弾 3
+Lot	飛行
+Lądowanie	着地
+Śmierć w locie	飛行中に死亡
+Je	食べる
+Czujny	警戒
+Kładzie się	伏せる
+Akcja 	アクション 
+Chód (walka)	歩く（戦闘）
+Stoi (walka)	立ち（戦闘）
+Postać: body 	キャラクター：body 
+Brak animacji dla tego body.	このbodyのアニメーションはありません。
+Typ body 	bodyの種類 
+stwór z UOP	UOPのクリーチャー
+H (potwór)	H（モンスター）
+L (zwierzę)	L（動物）
+P (człowiek)	P（人型）
+, akcji: 	、アクション数: 
+Wszystkie warstwy	全レイヤー
+Broń 1H	片手武器
+Broń 2H / tarcza	両手武器／盾
+Buty	靴
+Spodnie	ズボン
+Koszula	シャツ
+Hełm / czapka	兜／帽子
+Rękawice	手袋
+Pierścień	指輪
+Szyja	首
+Włosy	髪
+Pas	腰
+Zbroja (tors)	胴（鎧）
+Bransoleta	腕輪
+Twarz	顔
+Broda	ひげ
+Tunika	胴中（チュニック）
+Kolczyki	イヤリング
+Ramiona	腕
+Płaszcz	クローク
+Plecak	バックパック
+Szata / suknia	胴外（ローブ）
+Spódnica	脚外（スカート）
+Nogi (zbroja)	脚内（鎧）
+Wierzchowiec	騎乗動物
+Wszystkie panele zamknięte - otwórz je w menu Widok.	全パネルが閉じています。表示メニューから開けます。
+Przeciągnij tu panel	ここにパネルをドラッグ
+Nieznany węzeł układu: 	不明なレイアウトノード: 
+Urwany zapis układu.	保存されたレイアウトが途切れています。
+Zła liczba w układzie.	レイアウトに不正な数値があります。
+nowy 	新規 
+Nie udało się zapisać nowych kolorów.	新しい色を保存できませんでした。
+Ten kolor ma już ID: 	この色には既にIDがあります: 
+Przypisz do ID hue (1-	hue IDに割り当て (1-
+Podaj numer od 1 do 	番号を入力してください：1～ 
+ (albo 0x...).	 （または 0x...）。
+Hue 	Hue 
+) nie jest pusty. Nadpisać go?	）は空ではありません。上書きしますか？
+Przypisano do hue 	割り当て先 hue 
+. Zapisz do hues.mul (Ctrl+S), żeby trafił do gry.	。ゲームに反映するには hues.mul に保存してください（Ctrl+S）。
+Do czego służy program	このプログラムでできること
+UO Dye Tub pozwala tworzyć własne kolory (hue) do Ultimy Online i od razu zobaczyć, jak wyglądają w grze.	UO Dye Tubでは、Ultima Online用のオリジナルhueを作り、ゲーム内での見た目をすぐに確認できます。
+Krok 1|Wybierz przedmiot (zakładka „Przedmioty”) lub stwora (zakładka „Ciało”) po prawej.	手順 1|右側でアイテム（アイテムタブ）かクリーチャー（Bodyタブ）を選びます。
+Krok 2|Wybierz kolor z listy po lewej.	手順 2|左の一覧からhueを選びます。
+Krok 3|Stwórz go w edytorze na środku: wylosuj albo pomaluj ręcznie.	手順 3|中央のエディターで作成します。ランダム生成か手塗りができます。
+Krok 4|Zobacz podgląd w oknach „Paperdoll&Art” oraz „Podgląd w grze”.	手順 4|「Paperdoll&Art」と「ゲーム内プレビュー」で確認します。
+Krok 5|Zapisz przyciskiem „Zapisz do hues.mul” albo klawiszami Ctrl+S.	手順 5|「hues.mulに保存」ボタンか Ctrl+S で保存します。
+Pierwsze uruchomienie	初回起動
+Na początku program pyta, z którego klienta gry ma korzystać.	起動時に、使用するゲームクライアントを選びます。
+Profil|Dowolna nazwa i folder z Ultimą Online. Możesz mieć kilka profili.	プロファイル|任意の名前とUltima Onlineのフォルダーです。複数作れます。
+Folder|Po najechaniu myszą na jego opis zobaczysz, jakie pliki muszą w nim być.	フォルダー|ラベルにマウスを合わせると、必要なファイルが表示されます。
+Zmiana|Profil przełączysz później w menu Opcje.	切り替え|プロファイルは後からオプションメニューで変更できます。
+Język|Wybierzesz go w oknie profilu.	言語|プロファイル画面で選びます。
+Lista kolorów	Hueリスト
+Tu są wszystkie kolory z pliku hues.mul. Kliknij kolor, żeby go obejrzeć i edytować.	hues.mulの全hueがここにあります。クリックすると表示・編集できます。
+Szukanie|Wpisz numer (1153 lub 0x481) albo część nazwy.	検索|番号（1153 または 0x481）か名前の一部を入力します。
+Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	アスタリスク|変更されたが未保存のhueです。
+Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	エントリー 0|hueなし。アイテム本来の見た目です。
+Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	ボタン|コピーと貼り付けはhue全体を移します。復元はファイルの状態に戻します。
+Losowanie kolorów	ランダムhue
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	1つ目のリストで方式、2つ目でタイプを選び、「ランダム生成」を押すかRキーを押します。
+Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	グラデーション|金属、木、炎、金など、暗から明への既製スタイルです。
+Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	現在の色の変化|今のhueを控えめに、大胆に、または1要素だけ作り直します。
+Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	指定色から|ピッカーで色を選ぶと、合う影とハイライトが作られます。
+Harmonie|Łączy kolory, które do siebie pasują, np. dopełniające albo sąsiednie.	配色ハーモニー|補色や類似色など、相性の良い色を組み合わせます。
+Krzyżówka dwóch hue|Miesza dwa istniejące kolory, z bieżącego zestawu lub z całej listy.	2色ミックス|現在のセットか全リストから、既存のhueを2つ混ぜます。
+Połysk i opalizacja|Spokojne tło z jasnymi refleksami albo mieniące się przejścia.	真珠と光沢|落ち着いた下地に明るい反射、またはきらめく色の移り変わりです。
+Małe paski pod przyciskiem to poprzednie losowania. Kliknij, żeby do któregoś wrócić.	ボタン下の小さなバーは過去の生成結果です。クリックするとその色に戻ります。
+Malowanie ręczne	手塗り
+Kolor składa się z 32 barw. Lewe barwy malują ciemne miejsca przedmiotu, prawe jasne.	hueは32色で構成されます。左側はアイテムの暗い部分、右側は明るい部分に使われます。
+Zaznaczanie|Klik wybiera jedną barwę, przeciągnięcie kilka, a dwuklik wszystkie.	選択|クリックで1色、ドラッグで複数、ダブルクリックで全色を選びます。
+Próbnik|Maluje zaznaczone barwy. Możesz też wpisać kod #RRGGBB i nacisnąć Enter.	ピッカー|選択した色を塗ります。#RRGGBB を入力してEnterでも指定できます。
+Suwaki|Zmieniają odcień, nasycenie, jasność i kontrast zaznaczenia.	スライダー|選択範囲の色相、彩度、明るさ、コントラストを変えます。
+Gradient|Robi płynne przejście między pierwszą a ostatnią zaznaczoną barwą.	グラデーション|選択した最初の色から最後の色へ、なめらかにつなぎます。
+Strzałki|Gradient w wybranym kierunku; strzałka pokazuje, gdzie będzie jaśniej.	矢印|指定方向のグラデーションです。矢印の先が明るくなります。
+Cofnij i Ponów|Działają też jako Ctrl+Z i Ctrl+Y.	元に戻す／やり直し|Ctrl+Z と Ctrl+Y でもできます。
+Menu pod prawym przyciskiem	右クリックメニュー
+Zaznacz barwy na pasku i kliknij je prawym przyciskiem myszy.	バー上で色を選択し、右クリックします。
+Kopiuj i Wytnij|Zapamiętują zaznaczone barwy (Ctrl+C, Ctrl+X).	コピーと切り取り|選択した色を記憶します（Ctrl+C、Ctrl+X）。
+Wklej|Na jedną barwę wkleja od niej w prawo, na zakres rozciąga na całe zaznaczenie (Ctrl+V).	貼り付け|1色選択ならそこから右へ、範囲選択なら範囲に合わせて伸縮します（Ctrl+V）。
+Usuń|Zamienia zaznaczone barwy na czarne (Del).	削除|選択した色を黒にします（Del）。
+Kłódka|Chroni barwy, żeby losowanie ich nie zmieniało.	ロック|ランダム生成で色が変わらないように保護します。
+Zestawy kolorów	Hueセット
+Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	セットは「金属系」や「氷系」のように、hueを整理する自分用の棚です。
+Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	追加|ボタン、hueリストからのドラッグ、または右クリックで追加します。
+Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	空のhueを追加|番号のない新規hueを作ります。何も上書きされません。
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	IDに割り当て|新規hueを指定したhue番号に保存します。
+Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	セットからランダム|セット内のhueをランダムに表示します。
+Paperdoll&Art	Paperdoll&Art
+Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	装備したキャラクターと、アイテム単体のプレビューです。
+Postać|Mężczyzna lub kobieta: człowiek, elf albo gargulec.	キャラクター|男性または女性の、人間・エルフ・ガーゴイルです。
+Skóra|Numer koloru ciała.	肌|肌のhue番号です。
+Oryginał|Przytrzymaj, żeby zobaczyć kolor sprzed zmian.	元の色|押している間、変更前のhueを表示します。
+Normal / Partial hue|Barwi cały przedmiot albo tylko jego szare części. Ustawia się samo.	Normal / Partial hue|アイテム全体か灰色部分のみを染めます。自動で設定されます。
+Koloruj cały strój|Nakłada bieżący kolor na wszystko, co postać ma na sobie.	全身を染める|現在のhueを装備すべてに適用します。
+Podgląd w grze	ゲーム内プレビュー
+Tak postać wygląda w ruchu podczas gry.	ゲーム内でキャラクターが動く様子を確認できます。
+Akcja|Stanie, chodzenie, bieg i inne. Pole „Animuj” włącza ruch.	アクション|立ち、歩き、走りなど。「アニメ」をオンにすると動きます。
+FPS i Zoom|Szybkość animacji i powiększenie. Zoom działa też kółkiem myszy.	FPSとズーム|アニメ速度と拡大率です。マウスホイールでもズームできます。
+Kierunki|Osiem strzałek obraca postać, przycisk w środku zatrzymuje i wznawia.	向き|8方向の矢印で向きを変え、中央のボタンで停止・再開します。
+Podgląd stwora|Pokazuje kolor na stworze wybranym w zakładce „Ciało”.	クリーチャー表示|Bodyタブで選んだクリーチャーにhueを適用して表示します。
+Przedmioty	アイテム
+Wybierz, na czym chcesz sprawdzić kolor.	hueを試すアイテムを選びます。
+Szukanie|Nazwa (np. robe) albo ID (0x1F03 lub 7939). Listę zawęzisz też warstwą.	検索|名前（例: robe）かID（0x1F03 または 7939）。レイヤーでも絞り込めます。
+Losowy|Wybiera przypadkowy przedmiot.	ランダム|アイテムを無作為に選びます。
+Dodaj do stroju|Zostawia przedmiot na postaci, więc możesz złożyć cały komplet.	装備に追加|アイテムを装備したままにして、一式をそろえられます。
+Rozbierz|Zdejmuje wszystko.	全部外す|すべて取り外します。
+Stwory	クリーチャー
+Zakładka „Ciało” obok „Przedmiotów” pokazuje miniatury stworów.	アイテムの隣のBodyタブには、クリーチャーのサムネイルが並びます。
+Szukanie|Wpisz numer body, np. 400 albo 0x190.	検索|body番号を入力します（例: 400 または 0x190）。
+Klik|Pokazuje stwora w oknie „Podgląd w grze”.	クリック|「ゲーム内プレビュー」にクリーチャーを表示します。
+Powrót|Kliknij zakładkę „Przedmioty”, żeby wrócić do postaci.	戻る|アイテムタブをクリックするとキャラクターに戻ります。
+Układanie okien	パネルの配置
+Każdy panel możesz ustawić tam, gdzie Ci wygodnie.	各パネルは好きな場所に配置できます。
+Przenoszenie|Złap zakładkę: upuść przy krawędzi (obok), na środku (zakładka) lub poza oknem.	移動|タブをつかみ、端（横に並べる）、中央（タブ化）、ウィンドウ外にドロップします。
+Rozmiar|Przeciągnij linię między panelami.	サイズ|パネル間の境界線をドラッグします。
+Zwijanie|Pociągnij górny lub dolny brzeg panelu; w puste miejsce wrzucisz inny.	折りたたみ|パネルの上端か下端をドラッグし、空いた所に別のパネルを置けます。
+Menu Widok|Przywraca zamknięte panele i zapisuje układy pod własnymi nazwami.	表示メニュー|閉じたパネルを開き直し、レイアウトに名前を付けて保存します。
+Skróty i bezpieczeństwo	ショートカットと安全対策
+R|Losuj.	R|ランダム生成。
+Ctrl+S|Zapis do hues.mul. Najpierw powstaje kopia zapasowa obok pliku.	Ctrl+S|hues.mulに保存します。先にファイルの隣にバックアップが作られます。
+Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|元に戻す／やり直し。
+F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|このガイド。README.exe でも開けます。
+Ustawienia|Leżą w folderze config obok programu.	設定|プログラムの隣の config フォルダーに保存されます。
+W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	ゲーム内|新しいhueは、同じhues.mulを持つプレイヤーにだけ見えます。
+Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	開発者向け|再ビルド: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
+ - jak używać	 - 使い方
+Wstecz	戻る
+Dalej	次へ
+Zamknij	閉じる
+Nowy zestaw	新規セット
+Usuń zestaw	セット削除
+Dodaj bieżący kolor	現在のhueを追加
+Hue 0 to brak koloru - nie dodaje się go do zestawu.	Hue 0 は色なしのため、セットに追加できません。
+Można też przeciągnąć kolor z listy „Kolory”	「Hue」リストからhueをドラッグすることもできます
+Dodaj pusty kolor	空のhueを追加
+Tworzy w zestawie nowy kolor bez ID; numer hue nadasz mu później	セットにIDのない新規hueを作ります。番号は後で付けます
+Przypisz do ID…	IDに割り当て…
+Zaznacz nowy kolor w zestawie.	セット内の新規hueを選択してください。
+Wpisuje nowy kolor pod wybrany numer hue	新規hueを指定したhue番号に保存します
+Losuj z zestawu	セットからランダム
+Wybiera losowy kolor z zestawu	セットからhueをランダムに選びます
+Usuń kolor z zestawu	セットから削除
+Kopiuj barwy: 	色をコピー: 
+Dodaj 	追加: 
+ do zestawu:	 → セット:
+Nowy zestaw…	新規セット…
+Nie udało się zapisać zestawów.	セットを保存できませんでした。
+Nazwa zestawu	セット名
+Usunąć zestaw \"	次のセットを削除しますか: \"
+\"? Kolory z numerami zostają na liście „Kolory”; nowe bez ID znikną razem z zestawem.	\"？ 番号付きのhueは「Hue」リストに残り、IDのない新規hueはセットと一緒に削除されます。
+Kolor 	Hue 
+ jest w zestawie „	 は次のセットにあります “
+Za dużo nowych kolorów - przypisz lub usuń któryś.	新規hueが多すぎます。割り当てるか削除してください。
+Nowy kolor w zestawie. Zrób go w edytorze, potem „Przypisz do ID…”.	セットに新規hueを追加しました。エディターで作成し、「IDに割り当て…」してください。
+Zaznacz kolor w zestawie.	セット内のhueを選択してください。
+Usunąć 	削除しますか: 
+? Nie ma jeszcze ID, więc zniknie całkiem.	？ まだIDがないため、完全に失われます。
+Zestaw jest pusty.	セットは空です。
+Kolory	Hue
+Edytor	エディター
+Ciało	Body
+Numer (np. 1153 lub 0x481) albo nazwa	番号（例: 1153 や 0x481）または名前
+Tylko wolne	空きのみ
+Kopiuj	コピー
+Ctrl+C	Ctrl+C
+Wklej	貼り付け
+Ctrl+V - wkleja do wybranego slotu	Ctrl+V - 選択中のスロットに貼り付け
+Przywróć	復元
+Wróć do wersji z pliku	ファイルの状態に戻す
+0  brak koloru (podstawowy)	0  hueなし（元の色）
+ (bez ID)  	 （IDなし）  
+Nazwa	名前
+Sposób losowania; obok wybierasz jego typ	ランダム方式。タイプは隣で選択
+LOSUJ   (R)	ランダム生成   (R)
+Zablokowane kolory (prawy klik > Zablokuj) zostają	ロックした色（右クリック > ロック）は変わりません
+Klik = kolor, przeciągnij = zakres, 2× klik = wszystko, prawy = menu (kopiuj, wklej, usuń…).\nLewa strona maluje ciemne miejsca, prawa jasne.	クリック＝1色、ドラッグ＝範囲、ダブルクリック＝全色、右クリック＝メニュー（コピー、貼り付け、削除…）。\n左側は暗い部分、右側は明るい部分の色です。
+Całość	全選択
+Zaznacz całą paletę (Ctrl+A)	パレット全体を選択 (Ctrl+A)
+Płynne przejście między skrajnymi kolorami zaznaczenia	選択範囲の両端の色をなめらかにつなぐ
+Odwróć	反転
+Zamienia kolejność zaznaczonych	選択範囲の順序を逆にします
+Wygładź	ぼかし
+Zmiękcza ostre przejścia	硬い境目をやわらげます
+Cofnij	元に戻す
+Ctrl+Z	Ctrl+Z
+Ponów	やり直し
+Ctrl+Y	Ctrl+Y
+Import…	読込…
+Z pliku .txt albo z dowolnego obrazka	.txtファイルか任意の画像から
+Eksport…	書出…
+Do .txt albo .png	.txtか.pngへ
+Gradient na zaznaczonych barwach; strzałka pokazuje, w którą stronę robi się jaśniej	選択した色にグラデーション。矢印の方向に明るくなります
+W prawo →	右 →
+← W lewo	← 左
+← Na zewn. →	← 外側 →
+→ Do środka ←	→ 内側 ←
+Wpisz #RRGGBB i naciśnij Enter	#RRGGBB を入力してEnter
+Kolor wpisz jako #RRGGBB.	色は #RRGGBB の形式で入力してください。
+Odcień	色相
+Nasycenie	彩度
+Jasność	明るさ
+Kontrast	コントラスト
+Dwuklik = wróć na 0	ダブルクリックで0に戻す
+Mężczyzna	男性
+Kobieta	女性
+Oryginał	元の色
+Przytrzymaj, żeby zobaczyć kolor sprzed zmian	押している間、変更前のhueを表示
+Ustawia się samo wg flagi przedmiotu w tiledata; zmiana dotyczy tylko podglądu	アイテムのtiledataフラグで自動設定。変更はプレビューのみに反映されます
+Koloruj cały strój	全身を染める
+Człowiek	人間
+Elf	エルフ
+Gargulec	ガーゴイル
+Postać na paperdollu i w grze: człowiek 400/401, elf 605/606, gargulec 666/667	ペーパードールとゲーム内のキャラ: 人間 400/401、エルフ 605/606、ガーゴイル 666/667
+Animuj	アニメ
+Klatki animacji na sekundę	アニメーションの毎秒フレーム数
+Powiększenie animacji; działa też kółko myszy nad podglądem	アニメの拡大率。プレビュー上のマウスホイールでも変更可
+Pauza / play	停止／再生
+Podgląd stwora	クリーチャー表示
+Pokazuje kolor na stworze wybranym w zakładce „Ciało”	Bodyタブで選んだクリーチャーにhueを表示します
+Nazwa (np. robe, plate, sword) albo ID przedmiotu:\n0x1F03, 1F03 albo dziesiętnie 7939	名前（例: robe, plate, sword）またはアイテムID:\n0x1F03、1F03、または10進数の 7939
+Tylko noszone	装備品のみ
+Losowy	ランダム
+Losowy przedmiot z listy	リストからランダムに選びます
+Dodaj do stroju	装備に追加
+Ubiera przedmiot w bieżącym hue i zostawia go na postaci	現在のhueでアイテムを装備し、そのまま残します
+Rozbierz	全部外す
+Strój: pusty	装備: なし
+(bez nazwy)	（名前なし）
+Edytor czyta UOP bezpośrednio, więc nie musisz niczego konwertować do podglądu. 	エディターはUOPを直接読むため、プレビュー用の変換は不要です。 
+To narzędzie jest na wypadek, gdy inny program potrzebuje MUL (lub odwrotnie). 	このツールは、他のプログラムがMULを必要とする場合（またはその逆）に使います。 
+Wynik zapisuje się do wskazanego folderu, źródła zostają bez zmian.	出力は指定フォルダーに保存され、元のファイルは変更されません。
+Gumpy: UOP → MUL	Gump: UOP → MUL
+Gumpy: MUL → UOP	Gump: MUL → UOP
+Błąd: 	エラー: 
+Folder na wynik (inny niż folder klienta)	出力フォルダー（クライアント以外）
+Wybierz inny folder niż folder klienta.	クライアントフォルダー以外を選んでください。
+Plik 	ファイル 
+ już jest w tym folderze. Nadpisać?	 はこのフォルダーに既にあります。上書きしますか？
+W folderze klienta brakuje: 	クライアントフォルダーにありません: 
+Pracuję…	処理中…
+Gotowe: 	完了: 
+ grafik w 	 個の画像 / 
+W folderze brakuje: 	フォルダーにありません: 
+Nie udało się wczytać klienta:\n	クライアントを読み込めませんでした:\n
+Klient: 	クライアント: 
+ slotów hue	 個のhueスロット
+Masz niezapisane zmiany w 	未保存の変更があります: 
+ hue. Porzucić je?	 個のhue。破棄しますか？
+Nowy kolor najpierw przypisz do ID (zakładka Zestawy kolorów).	先に新規hueをIDに割り当ててください（Hueセットタブ）。
+Nie ma zmian do zapisania.	保存する変更はありません。
+Zapisać 	保存しますか: 
+ zmienionych hue (	 個の変更されたhue (
+) do:\n	)  保存先:\n
+\n\nNajpierw powstanie kopia zapasowa obok pliku.	\n\n先にファイルの隣にバックアップが作られます。
+Zapisano 	保存しました 
+   |   kopia: 	   |   バックアップ: 
+Zapis się nie udał (czy gra jest wyłączona?):\n	保存に失敗しました（ゲームは終了していますか？）:\n
+brak koloru	hueなし
+Hue 0 to brak koloru - nie ma czego kopiować.	Hue 0 は色なしのため、コピーするものがありません。
+Hue 0  •  brak koloru	Hue 0  •  hueなし
+Nowy kolor 	新規hue 
+  •  bez ID	  •  IDなし
+  •  niezapisane	  •  未保存
+Ten kolor jest pusty - najpierw go wylosuj albo pomaluj, potem rób wariacje.	このhueは空です。先にランダム生成か手塗りをしてから、変化を作ってください。
+Baza: #{0:X2}{1:X2}{2:X2} - zmienisz ją próbnikiem.	ベース: #{0:X2}{1:X2}{2:X2} - ピッカーで変更できます。
+  •  z zestawu „	  •  セット “
+  •  z całej listy (w zestawie za mało hue)	  •  全リストから（セット内が不足）
+Krzyżówka potrzebuje w zestawie co najmniej 2 hue (poza edytowanym, nie pustych).\n	ミックスには、セット内に空でないhueが2つ以上必要です（編集中のものを除く）。\n
+Nie masz wybranego zestawu.	セットが選択されていません。
+W zestawie „	セット “
+” pasuje: 	” で使用可能: 
+ Dopóki jest ich mniej, kolory są brane z całej listy.	 数がそろうまでは全リストから選びます。
+z zestawu	セットから
+z listy	リストから
+Za mało kolorów do krzyżówki.	ミックスするhueが足りません。
+Krzyżówka 	ミックス 
+: hue 	: hue 
+Wróć do tego losowania	この生成結果に戻る
+Zaznacz przeciągnięciem co najmniej 3 kolory, wtedy gradient połączy skrajne.	ドラッグで3色以上選ぶと、両端の色をグラデーションでつなぎます。
+Najpierw skopiuj hue.	先にhueをコピーしてください。
+Paleta z obrazka lub z pliku .hue.txt	画像か.hue.txtファイルのパレット
+Paleta|*.txt;*.png;*.bmp;*.jpg|Wszystkie|*.*	パレット|*.txt;*.png;*.bmp;*.jpg|すべてのファイル|*.*
+Plik ma mniej niż 32 linie.	ファイルが32行未満です。
+Obrazek jest pusty.	画像が空です。
+Import się nie udał:\n	読み込みに失敗しました:\n
+Paleta tekstowa|*.txt|Obrazek PNG|*.png	テキストパレット|*.txt|PNG画像|*.png
+Wyeksportowano 	書き出しました 
+Nie ma przedmiotu o takim ID (najwyższe: 0x	そのIDのアイテムはありません（最大: 0x
+{0}\n0x{1:X4} ({1})   anim {2}   warstwa {3}\n{4}	{0}\n0x{1:X4} ({1})   anim {2}   レイヤー {3}\n{4}
+noszony	装備可
+nie do noszenia	装備不可
+, partial hue	、partial hue
+, normal	、normal
+Do stroju można dodać tylko przedmiot noszony.	装備に追加できるのは装備品だけです。
+Strój: 	装備: 
+Brak tej animacji dla body 	このアニメーションがないbody: 
+Ten przedmiot nie jest noszony - zobacz grafikę obok.	このアイテムは装備できません。横のアート画像をご覧ください。
+Brak animacji w tej akcji: 	このアクションのアニメはありません: 
+Opcje	オプション
+Profile i folder klienta…	プロファイルとクライアント…
+Zapisz hues jako…	Hueを別名で保存…
+Zapis do innego pliku, oryginał bez zmian	別ファイルに保存し、元は変更しません
+Rozpakuj lub spakuj art i gumpy	アートとGumpの展開／圧縮
+Zakończ	終了
+Widok	表示
+Pomoc	ヘルプ
+Jak używać	使い方
+Zapisz do hues.mul	hues.mulに保存
+Ctrl+S. Przed zapisem powstaje kopia zapasowa.	Ctrl+S。保存前にバックアップを作成します。
+Układ okien	ウィンドウ配置
+Nowy układ…	新規レイアウト…
+Zapisuje obecny układ pod nową nazwą	現在のレイアウトを新しい名前で保存します
+Resetuj układ	配置をリセット
+Usuń układ	レイアウト削除
+Domyślny	デフォルト
+Wymagane:\n	必須:\n
+•  artLegacyMUL.uop  (albo art.mul + artidx.mul)\n	•  artLegacyMUL.uop  （または art.mul + artidx.mul）\n
+Paperdoll:\n	ペーパードール:\n
+•  gumpartLegacyMUL.uop  (albo Gumpart.mul + Gumpidx.mul)\n	•  gumpartLegacyMUL.uop  （または Gumpart.mul + Gumpidx.mul）\n
+Animacje (jedno lub oba):\n	アニメーション（片方または両方）:\n
+Zalecane, do poprawnego dopasowania grafik:\n	推奨（画像を正しく対応させるため）:\n
+ - wybierz profil	 - プロファイルを選択
+Profile	プロファイル
+Nowy profil	新規プロファイル
+Usuń	削除
+Nazwa profilu	プロファイル名
+Folder z Ultima Online  (najedź, aby zobaczyć wymagane pliki)  ⓘ	Ultima Onlineフォルダー  （マウスを合わせると必要ファイルを表示）  ⓘ
+Wskaż folder…	参照…
+Otwórz	開く
+Anuluj	キャンセル
+Skóra postaci	肌
+Zapisz jako	名前を付けて保存
+Zapisz	保存
+Nazwa pliku:	ファイル名:
+Nieprawidłowa nazwa pliku.	ファイル名が正しくありません。
+Nadpisać istniejący plik 	既存のファイルを上書きしますか: 
+Nie ma takiego pliku.	そのファイルはありません。
+Wybierz folder	フォルダーを選択
+Nowy folder	新しいフォルダー
+Pulpit	デスクトップ
+Dokumenty	ドキュメント
+Język	言語
+Język zmieni się po ponownym uruchomieniu programu.	言語はプログラムの再起動後に切り替わります。
+Wskaż folder klienta.	クライアントフォルダーを選んでください。
+Takiego folderu nie ma.	そのフォルダーは存在しません。
+Brakuje: 	不足: 
+✔ Folder wygląda dobrze.	✔ フォルダーは正常です。
+Wskaż folder klienta Ultima Online (z plikiem hues.mul)	Ultima Onlineクライアントのフォルダー（hues.mulがある場所）を選択
+Usunąć profil \"	次のプロファイルを削除しますか: \"
+\"? Pliki gry zostają bez zmian.	\"？ ゲームのファイルは変更されません。
+Skopiowano barwę 	コピーした色 
+Skopiowano barwy 	コピーした色 
+Skopiowano barwy: 	コピーした色: 
+Najpierw skopiuj barwy.	先に色をコピーしてください。
+Zaznacz przeciągnięciem co najmniej 3 barwy.	ドラッグで3色以上選んでください。
+Barwa 	色 
+Barwy 	色 
+Wytnij	切り取り
+Ctrl+X	Ctrl+X
+Wklej na zaznaczenie	選択範囲に貼り付け
+Wklej od tej barwy	この色から貼り付け
+Ctrl+V	Ctrl+V
+Usuń (czarny)	削除（黒）
+Del	Del
+W prawo	右
+W lewo	左
+Na zewnątrz	外側
+Do środka	内側
+Odblokuj	ロック解除
+Zablokuj (kłódka)	ロック
+To nie jest plik UOP: 	UOPファイルではありません: 
+Nieobsługiwana kompresja UOP (	未対応のUOP圧縮形式です (
+Zaproszenie na mój Discord pojawi się wkrótce.	Discordの招待は近日公開です。
+Skopiowano link: 	リンクをコピーしました: 
+Kliknij, aby dołączyć	クリックして参加
+Sprawdź aktualizacje	更新を確認
+Nie udało się sprawdzić aktualizacji:\n	更新を確認できませんでした:\n
+Masz najnowszą wersję: 	最新版です: 
+Jest nowa wersja: 	新しいバージョンがあります: 
+\n\nPobrać ją i uruchomić program ponownie?	\n\nダウンロードしてプログラムを再起動しますか？
+Nie udało się zaktualizować programu:\n	更新に失敗しました:\n
+Aktualizacje|Przy starcie program sprawdza, czy jest nowsza wersja, i pyta, czy ją pobrać. Ręcznie: menu Pomoc.	更新|起動時に新しいバージョンを確認し、ダウンロード前に確認します。手動はヘルプメニューから。
+Pomijaj to okno przy starcie	次回からこの画面を省略
+Program otworzy od razu ostatnio używany profil. Wyłączysz to w menu Opcje.	最後に使ったプロファイルをすぐに開きます。オプションメニューで解除できます。
+Pomijaj okno profilu przy starcie	起動時のプロファイル画面を省略
+Po zaznaczeniu program otwiera od razu ostatnio używany profil	オンにすると、最後に使ったプロファイルをすぐに開きます
+Pomijanie|Zaznacz „Pomijaj to okno przy starcie”, żeby od razu otwierał się ostatni profil. Wyłączysz to w menu Opcje.	省略|「次回からこの画面を省略」をオンにすると、最後のプロファイルがすぐ開きます。オプションメニューで解除できます。
+Nic nie zapisano	何も保存していません
+Tak	はい
+Nie	いいえ
+✔ Zapisano	✔ 保存完了
+Zmienionych hue: 	変更されたhue: 
+Kopia zapasowa: 	バックアップ: 
+Otwórz folder	フォルダーを開く
+Gdzie zapisywać hues.mul	hues.mulの保存先
+Tam, gdzie pliki Ultimy (domyślnie)	Ultimaのファイルと同じ場所（既定）
+W innym folderze:	別のフォルダー:
+Wskaż folder, w którym ma powstawać hues.mul	hues.mulの保存先フォルダーを選択
+Wskaż istniejący folder zapisu.	保存先には既存のフォルダーを選んでください。
+Zapis|Wybierz, gdzie ma powstawać hues.mul: przy plikach gry (domyślnie) albo w innym folderze.	保存先|hues.mulの保存先を、ゲームファイルと同じ場所（既定）か別フォルダーから選びます。
+Po zapisie|Okienko pokazuje, gdzie trafił plik, i pozwala otworzyć ten folder.	保存後|ファイルの保存先が表示され、そのフォルダーを開けます。
+Instrukcja|Ten przycisk w oknie profilu otwiera tę instrukcję. Logo w rogu prowadzi na Discorda.	ガイド|プロファイル画面のこのボタンでガイドを開きます。隅のロゴはDiscordへのリンクです。
+Tylko wolne|Zaznacz pole, żeby zobaczyć tylko puste miejsca: czarne i bez nazwy.	空きのみ|オンにすると、空きスロット（黒で名前なし）だけを表示します。
+Import i Eksport|Zapisują barwy wybranego hue do pliku i wczytują je z pliku .txt albo z obrazka.	読込と書出|選択中のhueをファイルに保存し、.txtや画像から読み込みます。
+Usuwanie|Nowy kolor bez numeru znika całkowicie. Zwykłe hue zostaje na liście kolorów.	削除|番号のない新規hueは完全に削除されます。番号付きhueはhueリストに残ります。
+Eksportuj obraz|Zapisuje do JPG paperdoll, art albo podgląd w grze, w ustawionej akcji i kierunku.	画像出力|ペーパードール、アート、ゲーム内表示を、現在のアクションと向きでJPGに保存します。
+Eksportuj obraz…	画像出力…
+Zapisuje wybrany podgląd do pliku JPG	選んだプレビューをJPGファイルに保存します
+Nie ma czego zapisać.	保存するものがありません。
+Obraz JPG|*.jpg	JPG画像|*.jpg
+Zapisano obraz: 	画像を保存しました: 
+Nie udało się zapisać obrazu:\n	画像を保存できませんでした:\n
+Instrukcja	ガイド
+DOŁĄCZ DO SERWERA!	サーバーに参加！
+Dołącz po nowe animacje ubrań oraz sprzętu do UO i więcej!	新しい装備可能なUOアニメなどは、私のDiscordで！
+Przejdź do programu	プログラムへ進む
+Uszkodzony plik układu - wczytano domyślny.	レイアウトファイルが破損しているため、既定を読み込みました。
+Nie udało się zapisać układu.	レイアウトを保存できませんでした。
+Wczytano układ: 	レイアウトを読み込みました: 
+Nazwa układu	レイアウト名
+Układ \"	レイアウト \"
+\" już istnieje. Nadpisać?	\" は既に存在します。上書きしますか？
+Utworzono układ: 	レイアウトを作成しました: 
+Przywrócono domyślne rozmieszczenie.	既定の配置に戻しました。
+Układu domyślnego nie można usunąć (użyj Resetuj).	デフォルトのレイアウトは削除できません（リセットを使ってください）。
+Usunąć układ \"	次のレイアウトを削除しますか: \"
