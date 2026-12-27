@@ -197,7 +197,7 @@ namespace HueEditor
                 for (int c = 0; c < 32; c++) h.Colors[c] = (ushort)(BitConverter.ToUInt16(d, p + c * 2) & 0x7FFF);
                 h.TableStart = BitConverter.ToUInt16(d, p + 64);
                 h.TableEnd = BitConverter.ToUInt16(d, p + 66);
-                h.Name = Encoding.Default.GetString(d, p + 68, 20);
+                h.Name = Files.Ansi.GetString(d, p + 68, 20);
                 int z = h.Name.IndexOf('\0');
                 if (z >= 0) h.Name = h.Name.Substring(0, z);
                 f.Hues[i] = h;
@@ -236,7 +236,7 @@ namespace HueEditor
                 Buffer.BlockCopy(BitConverter.GetBytes(h.Colors[0]), 0, d, p + 64, 2);
                 Buffer.BlockCopy(BitConverter.GetBytes(h.Colors[31]), 0, d, p + 66, 2);
                 var name = new byte[20];
-                var nb = Encoding.Default.GetBytes(h.Name);
+                var nb = Files.Ansi.GetBytes(h.Name);
                 Array.Copy(nb, name, Math.Min(nb.Length, 20));
                 Buffer.BlockCopy(name, 0, d, p + 68, 20);
             }
@@ -281,15 +281,15 @@ namespace HueEditor
         readonly Dictionary<int, Sprite> gumpCache = new Dictionary<int, Sprite>();
         readonly Dictionary<long, Sprite[]> animCache = new Dictionary<long, Sprite[]>();
 
-        string P(string n) { return Path.Combine(Dir, n); }
+        string P(string n) { return Files.Find(Dir, n); }
         bool Ex(string n) { return File.Exists(P(n)); }
 
         public static string Missing(string dir)
         {
             var m = new List<string>();
             foreach (var n in new[] { "hues.mul", "tiledata.mul" })
-                if (!File.Exists(Path.Combine(dir, n))) m.Add(n);
-            if (!File.Exists(Path.Combine(dir, "artLegacyMUL.uop")) && !(File.Exists(Path.Combine(dir, "art.mul")) && File.Exists(Path.Combine(dir, "artidx.mul")))) m.Add("art.mul / artLegacyMUL.uop");
+                if (!File.Exists(Files.Find(dir, n))) m.Add(n);
+            if (!File.Exists(Files.Find(dir, "artLegacyMUL.uop")) && !(File.Exists(Files.Find(dir, "art.mul")) && File.Exists(Files.Find(dir, "artidx.mul")))) m.Add("art.mul / artLegacyMUL.uop");
             return m.Count == 0 ? null : string.Join(", ", m.ToArray());
         }
 
@@ -433,7 +433,7 @@ namespace HueEditor
                 t.Layer = d[p + 1];
                 t.Anim = BitConverter.ToUInt16(d, p + 6);
                 t.Height = d[p + 12];
-                string n = Encoding.Default.GetString(d, p + 13, 20);
+                string n = Files.Ansi.GetString(d, p + 13, 20);
                 int z = n.IndexOf('\0');
                 t.Name = z >= 0 ? n.Substring(0, z) : n;
                 Items[i] = t;

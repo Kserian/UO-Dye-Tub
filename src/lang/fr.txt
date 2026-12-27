@@ -1,0 +1,544 @@
+Numer body (bodyvalue): dziesiętnie 400 albo szesnastkowo 0x190	Valeur body : 400 en décimal ou 0x190 en hexa
+Brak animacji dla body 	Aucune animation pour le body 
+Dowolny	Tous
+Drewno	Bois
+Dwukolorowy	Bicolore
+Kamień	Pierre
+Klejnot	Gemme
+Kość	Os
+Krew	Sang
+Las	Forêt
+Lód	Glace
+Metal	Métal
+Morze	Mer
+Mrok	Ombre
+Neon	Néon
+Ogień	Feu
+Pastel	Pastel
+Popiół	Cendre
+Rdza	Rouille
+Skóra	Cuir
+Światło	Lumière
+Tęcza	Arc-en-ciel
+Tkanina	Tissu
+Trucizna	Poison
+Złoto	Or
+Harmonie	Harmonies
+Krzyżówka dwóch hue	Mélange de 2 hues
+Gradient	Dégradé
+Od mojego koloru	Ma couleur
+Połysk i opalizacja	Nacre et brillance
+Wariacja bieżącego	Variation actuelle
+Dowolna	Toutes
+Dopełniające	Complémentaires
+Rozbite dopełniające	Complémentaires divisées
+Sąsiednie	Analogues
+Triada	Triade
+Cienie i światła	Ombres et reflets
+Paski	Rayures
+Płynne mieszanie	Fondu doux
+Cienie w innym odcieniu	Ombres teintées
+Matowy	Mat
+Z połyskiem	Brillant
+Dwa refleksy	Deux reflets
+Jeden refleks	Un reflet
+Opalizacja	Irisation
+Delikatna	Subtile
+Tylko jasność i kontrast	Luminosité et contraste seuls
+Tylko nasycenie	Saturation seule
+Tylko odcień	Teinte seule
+Wyraźna	Forte
+Chód	Marche
+Chód z bronią	Marche (armé)
+Bieg	Course
+Bieg z bronią	Course (armé)
+Stoi	Debout
+Rozgląda się 1	Gigote 1
+Rozgląda się 2	Gigote 2
+Stoi (walka 1H)	Debout (guerre, 1M)
+Stoi (walka 2H)	Debout (guerre, 2M)
+Atak 1H cięcie	Attaque 1M taille
+Atak 1H pchnięcie	Attaque 1M estoc
+Atak 1H z góry	Attaque 1M choc
+Atak 2H z góry	Attaque 2M choc
+Atak 2H cięcie	Attaque 2M taille
+Atak 2H pchnięcie	Attaque 2M estoc
+Chód w trybie walki	Marche (mode guerre)
+Czar (kierunkowy)	Sort (ciblé)
+Czar (obszarowy)	Sort (de zone)
+Strzał z łuku	Tir à l'arc
+Strzał z kuszy	Tir à l'arbalète
+Trafiony	Touché
+Śmierć (w tył)	Mort (en arrière)
+Śmierć (w przód)	Mort (en avant)
+Konno - stęp	Monté - au pas
+Konno - galop	Monté - au galop
+Konno - stoi	Monté - à l'arrêt
+Konno - atak	Monté - attaque
+Konno - łuk	Monté - arc
+Konno - kusza	Monté - arbalète
+Konno - cios	Monté - coup
+Blok	Parade
+Cios pięścią	Coup de poing
+Ukłon	Révérence
+Salut	Salut
+Jedzenie	Manger
+Śmierć 1	Mort 1
+Śmierć 2	Mort 2
+Atak 1	Attaque 1
+Atak 2	Attaque 2
+Atak 3	Attaque 3
+Inne 1	Divers 1
+Inne 2	Divers 2
+Inne 3	Divers 3
+Potknięcie	Trébuche
+Uderzenie w ziemię	Frappe au sol
+Czar	Sort
+Trafiony 1	Touché 1
+Inne 4	Divers 4
+Trafiony 2	Touché 2
+Trafiony 3	Touché 3
+Lot	Vol
+Lądowanie	Atterrissage
+Śmierć w locie	Mort en vol
+Je	Mange
+Czujny	Alerte
+Kładzie się	Se couche
+Akcja 	Action 
+Chód (walka)	Marche (guerre)
+Stoi (walka)	Debout (guerre)
+Postać: body 	Personnage : body 
+Brak animacji dla tego body.	Aucune animation pour ce body.
+Typ body 	Type de body 
+stwór z UOP	créature UOP
+H (potwór)	H (monstre)
+L (zwierzę)	L (animal)
+P (człowiek)	P (humain)
+, akcji: 	, actions : 
+Wszystkie warstwy	Toutes les couches
+Broń 1H	Arme à 1 main
+Broń 2H / tarcza	Arme 2M / bouclier
+Buty	Chaussures
+Spodnie	Pantalon
+Koszula	Chemise
+Hełm / czapka	Casque / chapeau
+Rękawice	Gants
+Pierścień	Anneau
+Szyja	Cou
+Włosy	Cheveux
+Pas	Taille
+Zbroja (tors)	Torse (armure)
+Bransoleta	Bracelet
+Twarz	Visage
+Broda	Barbe
+Tunika	Torse (tunique)
+Kolczyki	Boucles d'oreilles
+Ramiona	Bras
+Płaszcz	Cape
+Plecak	Sac à dos
+Szata / suknia	Robe (torse)
+Spódnica	Jupe
+Nogi (zbroja)	Jambes (armure)
+Wierzchowiec	Monture
+Wszystkie panele zamknięte - otwórz je w menu Widok.	Tous les panneaux sont fermés - rouvrez-les depuis le menu Affichage.
+Przeciągnij tu panel	Glissez un panneau ici
+Nieznany węzeł układu: 	Nœud de disposition inconnu : 
+Urwany zapis układu.	La disposition enregistrée est tronquée.
+Zła liczba w układzie.	Nombre incorrect dans la disposition.
+nowy 	nouvelle 
+Nie udało się zapisać nowych kolorów.	Impossible d'enregistrer les nouvelles couleurs.
+Ten kolor ma już ID: 	Cette couleur a déjà un ID : 
+Przypisz do ID hue (1-	Assigner à l'ID de hue (1-
+Podaj numer od 1 do 	Entrez un nombre de 1 à 
+ (albo 0x...).	 (ou 0x...).
+Hue 	Hue 
+) nie jest pusty. Nadpisać go?	) n'est pas vide. L'écraser ?
+Przypisano do hue 	Assignée à la hue 
+. Zapisz do hues.mul (Ctrl+S), żeby trafił do gry.	. Enregistrez dans hues.mul (Ctrl+S) pour l'avoir en jeu.
+Do czego służy program	À quoi sert le programme
+UO Dye Tub pozwala tworzyć własne kolory (hue) do Ultimy Online i od razu zobaczyć, jak wyglądają w grze.	UO Dye Tub permet de créer vos propres hues pour Ultima Online et de voir aussitôt leur rendu en jeu.
+Krok 1|Wybierz przedmiot (zakładka „Przedmioty”) lub stwora (zakładka „Ciało”) po prawej.	Étape 1|Choisissez un objet (onglet Objets) ou une créature (onglet Body) à droite.
+Krok 2|Wybierz kolor z listy po lewej.	Étape 2|Choisissez une hue dans la liste à gauche.
+Krok 3|Stwórz go w edytorze na środku: wylosuj albo pomaluj ręcznie.	Étape 3|Créez-la dans l'éditeur au milieu : au hasard ou à la main.
+Krok 4|Zobacz podgląd w oknach „Paperdoll&Art” oraz „Podgląd w grze”.	Étape 4|Vérifiez l'aperçu dans les panneaux “Paperdoll&Art” et “Aperçu en jeu”.
+Krok 5|Zapisz przyciskiem „Zapisz do hues.mul” albo klawiszami Ctrl+S.	Étape 5|Enregistrez avec le bouton “Enregistrer hues.mul” ou Ctrl+S.
+Pierwsze uruchomienie	Premier lancement
+Na początku program pyta, z którego klienta gry ma korzystać.	Au démarrage, le programme demande quel client du jeu utiliser.
+Profil|Dowolna nazwa i folder z Ultimą Online. Możesz mieć kilka profili.	Profil|Un nom au choix et votre dossier Ultima Online. Plusieurs profils sont possibles.
+Folder|Po najechaniu myszą na jego opis zobaczysz, jakie pliki muszą w nim być.	Dossier|Survolez son libellé pour voir les fichiers qu'il doit contenir.
+Zmiana|Profil przełączysz później w menu Opcje.	Changer|Vous pouvez changer de profil plus tard dans le menu Options.
+Język|Wybierzesz go w oknie profilu.	Langue|Choisissez-la dans la fenêtre des profils.
+Lista kolorów	Liste des hues
+Tu są wszystkie kolory z pliku hues.mul. Kliknij kolor, żeby go obejrzeć i edytować.	Toutes les hues de hues.mul sont ici. Cliquez sur l'une d'elles pour la voir et la modifier.
+Szukanie|Wpisz numer (1153 lub 0x481) albo część nazwy.	Recherche|Tapez un numéro (1153 ou 0x481) ou une partie du nom.
+Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Astérisque|Cette hue a été modifiée et n'est pas encore enregistrée.
+Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Entrée 0|Aucune hue : l'objet avec son apparence d'origine.
+Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Boutons|Copier et Coller déplacent une hue entière. Restaurer reprend la version du fichier.
+Losowanie kolorów	Hues aléatoires
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Choisissez une méthode dans la première liste et son type dans la seconde, puis cliquez sur GÉNÉRER ou appuyez sur R.
+Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Dégradé|Des styles prêts, du sombre au clair : Métal, Bois, Feu, Or.
+Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Variation actuelle|Retravaille votre hue : subtilement, fortement ou une seule propriété.
+Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	Ma couleur|Choisissez une couleur à la pipette et obtenez les ombres et reflets assortis.
+Harmonie|Łączy kolory, które do siebie pasują, np. dopełniające albo sąsiednie.	Harmonies|Associe des couleurs qui vont ensemble, p. ex. complémentaires ou analogues.
+Krzyżówka dwóch hue|Miesza dwa istniejące kolory, z bieżącego zestawu lub z całej listy.	Mélange de 2 hues|Fusionne deux hues existantes, du set actuel ou de toute la liste.
+Połysk i opalizacja|Spokojne tło z jasnymi refleksami albo mieniące się przejścia.	Nacre et brillance|Une base calme avec des reflets vifs, ou des transitions chatoyantes.
+Małe paski pod przyciskiem to poprzednie losowania. Kliknij, żeby do któregoś wrócić.	Les petites barres sous le bouton sont les tirages précédents. Cliquez pour en reprendre un.
+Malowanie ręczne	Peindre à la main
+Kolor składa się z 32 barw. Lewe barwy malują ciemne miejsca przedmiotu, prawe jasne.	Une hue a 32 couleurs. Celles de gauche peignent les zones sombres d'un objet, celles de droite les claires.
+Zaznaczanie|Klik wybiera jedną barwę, przeciągnięcie kilka, a dwuklik wszystkie.	Sélection|Un clic sélectionne une couleur, glisser en prend plusieurs, double-clic toutes.
+Próbnik|Maluje zaznaczone barwy. Możesz też wpisać kod #RRGGBB i nacisnąć Enter.	Pipette|Peint les couleurs sélectionnées. Vous pouvez aussi taper #RRGGBB puis Entrée.
+Suwaki|Zmieniają odcień, nasycenie, jasność i kontrast zaznaczenia.	Curseurs|Modifient teinte, saturation, luminosité et contraste de la sélection.
+Gradient|Robi płynne przejście między pierwszą a ostatnią zaznaczoną barwą.	Dégradé|Crée une transition douce de la première à la dernière couleur sélectionnée.
+Strzałki|Gradient w wybranym kierunku; strzałka pokazuje, gdzie będzie jaśniej.	Flèches|Un dégradé dans la direction choisie ; la flèche indique le côté le plus clair.
+Cofnij i Ponów|Działają też jako Ctrl+Z i Ctrl+Y.	Annuler et Rétablir|Aussi avec Ctrl+Z et Ctrl+Y.
+Menu pod prawym przyciskiem	Menu du clic droit
+Zaznacz barwy na pasku i kliknij je prawym przyciskiem myszy.	Sélectionnez des couleurs sur la barre et faites un clic droit dessus.
+Kopiuj i Wytnij|Zapamiętują zaznaczone barwy (Ctrl+C, Ctrl+X).	Copier et Couper|Mémorisent les couleurs sélectionnées (Ctrl+C, Ctrl+X).
+Wklej|Na jedną barwę wkleja od niej w prawo, na zakres rozciąga na całe zaznaczenie (Ctrl+V).	Coller|Sur une couleur, colle vers la droite ; sur une plage, s'étire pour la remplir (Ctrl+V).
+Usuń|Zamienia zaznaczone barwy na czarne (Del).	Supprimer|Met les couleurs sélectionnées en noir (Del).
+Kłódka|Chroni barwy, żeby losowanie ich nie zmieniało.	Verrou|Protège des couleurs pour que la génération aléatoire ne les change pas.
+Zestawy kolorów	Sets de hues
+Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Un set est votre propre étagère de hues, p. ex. “métaux” ou “glaciales”.
+Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Ajouter|Avec le bouton, en glissant depuis la liste des hues ou par un clic droit.
+Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Ajouter une hue vide|Crée une nouvelle hue sans numéro, rien n'est donc écrasé.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	Assigner à un ID|Range cette nouvelle hue sous le numéro de votre choix.
+Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	Au hasard du set|Affiche une hue du set prise au hasard.
+Paperdoll&Art	Paperdoll&Art
+Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Aperçu du personnage équipé et de l'objet seul.
+Postać|Mężczyzna lub kobieta: człowiek, elf albo gargulec.	Personnage|Homme ou femme : humain, elfe ou gargouille.
+Skóra|Numer koloru ciała.	Peau|Numéro de hue de la peau.
+Oryginał|Przytrzymaj, żeby zobaczyć kolor sprzed zmian.	Original|Maintenez pour voir la hue telle qu'elle était avant vos changements.
+Normal / Partial hue|Barwi cały przedmiot albo tylko jego szare części. Ustawia się samo.	Normal / Partial hue|Teint tout l'objet ou seulement ses parties grises. Réglé automatiquement.
+Koloruj cały strój|Nakłada bieżący kolor na wszystko, co postać ma na sobie.	Teindre toute la tenue|Applique la hue actuelle à tout ce que porte le personnage.
+Podgląd w grze	Aperçu en jeu
+Tak postać wygląda w ruchu podczas gry.	Voici le rendu du personnage en mouvement dans le jeu.
+Akcja|Stanie, chodzenie, bieg i inne. Pole „Animuj” włącza ruch.	Action|Debout, marche, course, etc. La case “Animer” active le mouvement.
+FPS i Zoom|Szybkość animacji i powiększenie. Zoom działa też kółkiem myszy.	FPS et Zoom|Vitesse d'animation et grossissement. La molette zoome aussi.
+Kierunki|Osiem strzałek obraca postać, przycisk w środku zatrzymuje i wznawia.	Directions|Huit flèches tournent le personnage ; le bouton central met en pause et reprend.
+Podgląd stwora|Pokazuje kolor na stworze wybranym w zakładce „Ciało”.	Aperçu créature|Montre la hue sur la créature choisie dans l'onglet Body.
+Przedmioty	Objets
+Wybierz, na czym chcesz sprawdzić kolor.	Choisissez sur quoi essayer la hue.
+Szukanie|Nazwa (np. robe) albo ID (0x1F03 lub 7939). Listę zawęzisz też warstwą.	Recherche|Nom (p. ex. robe) ou ID (0x1F03 ou 7939). Filtrage par couche possible.
+Losowy|Wybiera przypadkowy przedmiot.	Au hasard|Choisit un objet au hasard.
+Dodaj do stroju|Zostawia przedmiot na postaci, więc możesz złożyć cały komplet.	Ajouter à la tenue|Garde l'objet sur le personnage pour composer un ensemble complet.
+Rozbierz|Zdejmuje wszystko.	Déshabiller|Retire tout.
+Stwory	Créatures
+Zakładka „Ciało” obok „Przedmiotów” pokazuje miniatury stworów.	L'onglet Body, à côté d'Objets, affiche les miniatures des créatures.
+Szukanie|Wpisz numer body, np. 400 albo 0x190.	Recherche|Tapez un numéro de body, p. ex. 400 ou 0x190.
+Klik|Pokazuje stwora w oknie „Podgląd w grze”.	Clic|Affiche la créature dans le panneau “Aperçu en jeu”.
+Powrót|Kliknij zakładkę „Przedmioty”, żeby wrócić do postaci.	Retour|Cliquez sur l'onglet Objets pour revenir au personnage.
+Układanie okien	Disposer les panneaux
+Każdy panel możesz ustawić tam, gdzie Ci wygodnie.	Placez chaque panneau où cela vous convient.
+Przenoszenie|Złap zakładkę: upuść przy krawędzi (obok), na środku (zakładka) lub poza oknem.	Déplacer|Saisissez un onglet : lâchez-le au bord (à côté), au centre (onglet) ou hors fenêtre.
+Rozmiar|Przeciągnij linię między panelami.	Taille|Faites glisser la ligne entre les panneaux.
+Zwijanie|Pociągnij górny lub dolny brzeg panelu; w puste miejsce wrzucisz inny.	Réduire|Tirez le bord haut ou bas d'un panneau ; déposez-en un autre dans l'espace libre.
+Menu Widok|Przywraca zamknięte panele i zapisuje układy pod własnymi nazwami.	Menu Affichage|Rouvre les panneaux fermés et enregistre vos dispositions sous un nom.
+Skróty i bezpieczeństwo	Raccourcis et sécurité
+R|Losuj.	R|Générer au hasard.
+Ctrl+S|Zapis do hues.mul. Najpierw powstaje kopia zapasowa obok pliku.	Ctrl+S|Enregistre dans hues.mul. Une copie de sauvegarde est d'abord créée à côté du fichier.
+Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Annuler et rétablir.
+F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Ce guide. README.exe l'ouvre aussi.
+Ustawienia|Leżą w folderze config obok programu.	Réglages|Conservés dans le dossier config à côté du programme.
+W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	En jeu|Seuls les joueurs ayant le même hues.mul verront une nouvelle hue.
+Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File src\\build.ps1	Développeurs|Recompiler : powershell -ExecutionPolicy Bypass -File src\\build.ps1
+ - jak używać	 - mode d'emploi
+Wstecz	Retour
+Dalej	Suivant
+Zamknij	Fermer
+Nowy zestaw	Nouveau set
+Usuń zestaw	Supprimer set
+Dodaj bieżący kolor	Ajouter la hue
+Hue 0 to brak koloru - nie dodaje się go do zestawu.	La hue 0 signifie sans couleur - elle n'est pas ajoutée à un set.
+Można też przeciągnąć kolor z listy „Kolory”	Vous pouvez aussi glisser une hue depuis la liste “Hues”
+Dodaj pusty kolor	Ajouter hue vide
+Tworzy w zestawie nowy kolor bez ID; numer hue nadasz mu później	Crée dans le set une nouvelle hue sans ID ; donnez-lui un numéro plus tard
+Przypisz do ID…	Assigner à l'ID…
+Zaznacz nowy kolor w zestawie.	Sélectionnez une nouvelle hue dans le set.
+Wpisuje nowy kolor pod wybrany numer hue	Range la nouvelle hue sous le numéro choisi
+Losuj z zestawu	Au hasard du set
+Wybiera losowy kolor z zestawu	Choisit une hue du set au hasard
+Usuń kolor z zestawu	Retirer du set
+Kopiuj barwy: 	Copier les couleurs : 
+Dodaj 	Ajouter 
+ do zestawu:	 au set :
+Nowy zestaw…	Nouveau set…
+Nie udało się zapisać zestawów.	Impossible d'enregistrer les sets.
+Nazwa zestawu	Nom du set
+Usunąć zestaw \"	Supprimer le set \"
+\"? Kolory z numerami zostają na liście „Kolory”; nowe bez ID znikną razem z zestawem.	\" ? Les hues numérotées restent dans la liste “Hues” ; les nouvelles sans ID sont supprimées avec le set.
+Kolor 	Hue 
+ jest w zestawie „	 est dans le set “
+Za dużo nowych kolorów - przypisz lub usuń któryś.	Trop de nouvelles hues - assignez-en ou supprimez-en une.
+Nowy kolor w zestawie. Zrób go w edytorze, potem „Przypisz do ID…”.	Nouvelle hue dans le set. Créez-la dans l'éditeur, puis “Assigner à l'ID…”.
+Zaznacz kolor w zestawie.	Sélectionnez une hue dans le set.
+Usunąć 	Supprimer 
+? Nie ma jeszcze ID, więc zniknie całkiem.	? Sans ID pour l'instant, elle sera perdue définitivement.
+Zestaw jest pusty.	Le set est vide.
+Kolory	Hues
+Edytor	Éditeur
+Ciało	Body
+Numer (np. 1153 lub 0x481) albo nazwa	Numéro (p. ex. 1153 ou 0x481) ou nom
+Tylko wolne	Libres seules
+Kopiuj	Copier
+Ctrl+C	Ctrl+C
+Wklej	Coller
+Ctrl+V - wkleja do wybranego slotu	Ctrl+V - colle dans l'emplacement sélectionné
+Przywróć	Restaurer
+Wróć do wersji z pliku	Revenir à la version du fichier
+0  brak koloru (podstawowy)	0  sans hue (original)
+ (bez ID)  	 (sans ID)  
+Nazwa	Nom
+Sposób losowania; obok wybierasz jego typ	Méthode aléatoire ; choisissez son type à côté
+LOSUJ   (R)	GÉNÉRER   (R)
+Zablokowane kolory (prawy klik > Zablokuj) zostają	Les couleurs verrouillées (clic droit > Verrouiller) ne changent pas
+Klik = kolor, przeciągnij = zakres, 2× klik = wszystko, prawy = menu (kopiuj, wklej, usuń…).\nLewa strona maluje ciemne miejsca, prawa jasne.	Clic = couleur, glisser = plage, double-clic = tout, clic droit = menu (copier, coller, supprimer…).\nLa gauche peint les zones sombres, la droite les claires.
+Całość	Tout
+Zaznacz całą paletę (Ctrl+A)	Sélectionner toute la palette (Ctrl+A)
+Płynne przejście między skrajnymi kolorami zaznaczenia	Transition douce entre les deux extrémités de la sélection
+Odwróć	Inverser
+Zamienia kolejność zaznaczonych	Inverse l'ordre de la sélection
+Wygładź	Lisser
+Zmiękcza ostre przejścia	Adoucit les bords durs
+Cofnij	Annuler
+Ctrl+Z	Ctrl+Z
+Ponów	Rétablir
+Ctrl+Y	Ctrl+Y
+Import…	Importer…
+Z pliku .txt albo z dowolnego obrazka	Depuis un fichier .txt ou une image
+Eksport…	Exporter…
+Do .txt albo .png	Vers .txt ou .png
+Gradient na zaznaczonych barwach; strzałka pokazuje, w którą stronę robi się jaśniej	Dégradé sur les couleurs sélectionnées ; la flèche indique où cela s'éclaircit
+W prawo →	Droite →
+← W lewo	← Gauche
+← Na zewn. →	← Vers ext. →
+→ Do środka ←	→ Vers int. ←
+Wpisz #RRGGBB i naciśnij Enter	Tapez #RRGGBB puis Entrée
+Kolor wpisz jako #RRGGBB.	Entrez la couleur au format #RRGGBB.
+Odcień	Teinte
+Nasycenie	Saturation
+Jasność	Luminosité
+Kontrast	Contraste
+Dwuklik = wróć na 0	Double-clic = revenir à 0
+Mężczyzna	Homme
+Kobieta	Femme
+Oryginał	Original
+Przytrzymaj, żeby zobaczyć kolor sprzed zmian	Maintenez pour voir la hue avant vos changements
+Ustawia się samo wg flagi przedmiotu w tiledata; zmiana dotyczy tylko podglądu	Réglé d'après le flag tiledata de l'objet ; le changer n'affecte que l'aperçu
+Koloruj cały strój	Teindre la tenue
+Człowiek	Humain
+Elf	Elfe
+Gargulec	Gargouille
+Postać na paperdollu i w grze: człowiek 400/401, elf 605/606, gargulec 666/667	Personnage sur le paperdoll et en jeu : humain 400/401, elfe 605/606, gargouille 666/667
+Animuj	Animer
+Klatki animacji na sekundę	Images d'animation par seconde
+Powiększenie animacji; działa też kółko myszy nad podglądem	Zoom de l'animation ; la molette sur l'aperçu fonctionne aussi
+Pauza / play	Pause / lecture
+Podgląd stwora	Aperçu créature
+Pokazuje kolor na stworze wybranym w zakładce „Ciało”	Montre la hue sur la créature choisie dans l'onglet Body
+Nazwa (np. robe, plate, sword) albo ID przedmiotu:\n0x1F03, 1F03 albo dziesiętnie 7939	Nom (p. ex. robe, plate, sword) ou ID d'objet :\n0x1F03, 1F03 ou 7939 en décimal
+Tylko noszone	Portables seuls
+Losowy	Au hasard
+Losowy przedmiot z listy	Objet de la liste pris au hasard
+Dodaj do stroju	Ajouter à la tenue
+Ubiera przedmiot w bieżącym hue i zostawia go na postaci	Équipe l'objet dans la hue actuelle et le garde sur le personnage
+Rozbierz	Déshabiller
+Strój: pusty	Tenue : vide
+(bez nazwy)	(sans nom)
+Edytor czyta UOP bezpośrednio, więc nie musisz niczego konwertować do podglądu. 	L'éditeur lit directement l'UOP, rien à convertir pour les aperçus. 
+To narzędzie jest na wypadek, gdy inny program potrzebuje MUL (lub odwrotnie). 	Cet outil sert quand un autre programme a besoin de MUL (ou l'inverse). 
+Wynik zapisuje się do wskazanego folderu, źródła zostają bez zmian.	La sortie va dans le dossier choisi ; les fichiers source restent intacts.
+Gumpy: UOP → MUL	Gumps : UOP → MUL
+Gumpy: MUL → UOP	Gumps : MUL → UOP
+Błąd: 	Erreur : 
+Folder na wynik (inny niż folder klienta)	Dossier de sortie (pas le dossier du client)
+Wybierz inny folder niż folder klienta.	Choisissez un autre dossier que celui du client.
+Plik 	Le fichier 
+ już jest w tym folderze. Nadpisać?	 existe déjà dans ce dossier. L'écraser ?
+W folderze klienta brakuje: 	Manquant dans le dossier du client : 
+Pracuję…	En cours…
+Gotowe: 	Terminé : 
+ grafik w 	 graphismes dans 
+W folderze brakuje: 	Manquant dans le dossier : 
+Nie udało się wczytać klienta:\n	Impossible de charger le client :\n
+Klient: 	Client : 
+ slotów hue	 emplacements de hue
+Masz niezapisane zmiany w 	Modifications non enregistrées sur 
+ hue. Porzucić je?	 hue(s). Les abandonner ?
+Nowy kolor najpierw przypisz do ID (zakładka Zestawy kolorów).	Assignez d'abord la nouvelle hue à un ID (onglet Sets de hues).
+Nie ma zmian do zapisania.	Il n'y a rien à enregistrer.
+Zapisać 	Enregistrer 
+ zmienionych hue (	 hue(s) modifiée(s) (
+) do:\n	) dans :\n
+\n\nNajpierw powstanie kopia zapasowa obok pliku.	\n\nUne copie de sauvegarde sera d'abord créée à côté du fichier.
+Zapisano 	Enregistré : 
+   |   kopia: 	   |   sauvegarde : 
+Zapis się nie udał (czy gra jest wyłączona?):\n	Échec de l'enregistrement (le jeu est-il fermé ?) :\n
+brak koloru	sans hue
+Hue 0 to brak koloru - nie ma czego kopiować.	La hue 0 signifie sans couleur - il n'y a rien à copier.
+Hue 0  •  brak koloru	Hue 0  •  sans hue
+Nowy kolor 	Nouvelle hue 
+  •  bez ID	  •  sans ID
+  •  niezapisane	  •  non enregistrée
+Ten kolor jest pusty - najpierw go wylosuj albo pomaluj, potem rób wariacje.	Cette hue est vide - générez-la ou peignez-la d'abord, puis faites des variations.
+Baza: #{0:X2}{1:X2}{2:X2} - zmienisz ją próbnikiem.	Base : #{0:X2}{1:X2}{2:X2} - changez-la à la pipette.
+  •  z zestawu „	  •  du set “
+  •  z całej listy (w zestawie za mało hue)	  •  de toute la liste (set trop petit)
+Krzyżówka potrzebuje w zestawie co najmniej 2 hue (poza edytowanym, nie pustych).\n	Le mélange exige au moins 2 hues non vides dans le set (hors celle en cours d'édition).\n
+Nie masz wybranego zestawu.	Aucun set n'est sélectionné.
+W zestawie „	Dans le set “
+” pasuje: 	” utilisables : 
+ Dopóki jest ich mniej, kolory są brane z całej listy.	 Tant qu'il n'y en a pas assez, les hues viennent de toute la liste.
+z zestawu	du set
+z listy	de la liste
+Za mało kolorów do krzyżówki.	Pas assez de hues à mélanger.
+Krzyżówka 	Mélange 
+: hue 	: hue 
+Wróć do tego losowania	Revenir à ce tirage
+Zaznacz przeciągnięciem co najmniej 3 kolory, wtedy gradient połączy skrajne.	Glissez pour sélectionner au moins 3 couleurs ; le dégradé reliera les deux extrémités.
+Najpierw skopiuj hue.	Copiez d'abord une hue.
+Paleta z obrazka lub z pliku .hue.txt	Palette depuis une image ou un fichier .hue.txt
+Paleta|*.txt;*.png;*.bmp;*.jpg|Wszystkie|*.*	Palette|*.txt;*.png;*.bmp;*.jpg|Tous les fichiers|*.*
+Plik ma mniej niż 32 linie.	Le fichier a moins de 32 lignes.
+Obrazek jest pusty.	L'image est vide.
+Import się nie udał:\n	Échec de l'importation :\n
+Paleta tekstowa|*.txt|Obrazek PNG|*.png	Palette texte|*.txt|Image PNG|*.png
+Wyeksportowano 	Exporté : 
+Nie ma przedmiotu o takim ID (najwyższe: 0x	Aucun objet avec cet ID (maximum : 0x
+{0}\n0x{1:X4} ({1})   anim {2}   warstwa {3}\n{4}	{0}\n0x{1:X4} ({1})   anim {2}   couche {3}\n{4}
+noszony	portable
+nie do noszenia	non portable
+, partial hue	, partial hue
+, normal	, normal
+Do stroju można dodać tylko przedmiot noszony.	Seuls les objets portables peuvent être ajoutés à la tenue.
+Strój: 	Tenue : 
+Brak tej animacji dla body 	Cette animation manque pour le body 
+Ten przedmiot nie jest noszony - zobacz grafikę obok.	Cet objet n'est pas portable - voyez son art à côté.
+Brak animacji w tej akcji: 	Aucune animation pour cette action : 
+Opcje	Options
+Profile i folder klienta…	Profils et dossier du client…
+Zapisz hues jako…	Enregistrer les hues sous…
+Zapis do innego pliku, oryginał bez zmian	Enregistre dans un autre fichier, l'original reste intact
+Rozpakuj lub spakuj art i gumpy	Décompresser ou compresser art et gumps
+Zakończ	Quitter
+Widok	Affichage
+Pomoc	Aide
+Jak używać	Mode d'emploi
+Zapisz do hues.mul	Enregistrer hues.mul
+Ctrl+S. Przed zapisem powstaje kopia zapasowa.	Ctrl+S. Une sauvegarde est créée avant l'enregistrement.
+Układ okien	Disposition
+Nowy układ…	Nouvelle disposition…
+Zapisuje obecny układ pod nową nazwą	Enregistre la disposition actuelle sous un nouveau nom
+Resetuj układ	Réinitialiser
+Usuń układ	Supprimer disposition
+Domyślny	Par défaut
+Wymagane:\n	Requis :\n
+•  artLegacyMUL.uop  (albo art.mul + artidx.mul)\n	•  artLegacyMUL.uop  (ou art.mul + artidx.mul)\n
+Paperdoll:\n	Paperdoll :\n
+•  gumpartLegacyMUL.uop  (albo Gumpart.mul + Gumpidx.mul)\n	•  gumpartLegacyMUL.uop  (ou Gumpart.mul + Gumpidx.mul)\n
+Animacje (jedno lub oba):\n	Animations (une ou les deux) :\n
+Zalecane, do poprawnego dopasowania grafik:\n	Recommandé, pour une bonne correspondance des graphismes :\n
+ - wybierz profil	 - choisissez un profil
+Profile	Profils
+Nowy profil	Nouveau profil
+Usuń	Supprimer
+Nazwa profilu	Nom du profil
+Folder z Ultima Online  (najedź, aby zobaczyć wymagane pliki)  ⓘ	Dossier Ultima Online  (survolez pour voir les fichiers requis)  ⓘ
+Wskaż folder…	Parcourir…
+Otwórz	Ouvrir
+Anuluj	Annuler
+Skóra postaci	Peau
+Zapisz jako	Enregistrer sous
+Zapisz	Enregistrer
+Nazwa pliku:	Nom du fichier :
+Nieprawidłowa nazwa pliku.	Nom de fichier non valide.
+Nadpisać istniejący plik 	Écraser le fichier existant 
+Nie ma takiego pliku.	Ce fichier n'existe pas.
+Wybierz folder	Choisissez un dossier
+Nowy folder	Nouveau dossier
+Pulpit	Bureau
+Dokumenty	Documents
+Język	Langue
+Język zmieni się po ponownym uruchomieniu programu.	La langue changera après le redémarrage du programme.
+Wskaż folder klienta.	Choisissez le dossier du client.
+Takiego folderu nie ma.	Ce dossier n'existe pas.
+Brakuje: 	Manquant : 
+✔ Folder wygląda dobrze.	✔ Le dossier semble correct.
+Wskaż folder klienta Ultima Online (z plikiem hues.mul)	Choisissez le dossier du client Ultima Online (avec hues.mul)
+Usunąć profil \"	Supprimer le profil \"
+\"? Pliki gry zostają bez zmian.	\" ? Les fichiers du jeu restent intacts.
+Skopiowano barwę 	Couleur copiée 
+Skopiowano barwy 	Couleurs copiées 
+Skopiowano barwy: 	Couleurs copiées : 
+Najpierw skopiuj barwy.	Copiez d'abord des couleurs.
+Zaznacz przeciągnięciem co najmniej 3 barwy.	Glissez pour sélectionner au moins 3 couleurs.
+Barwa 	Couleur 
+Barwy 	Couleurs 
+Wytnij	Couper
+Ctrl+X	Ctrl+X
+Wklej na zaznaczenie	Coller sur la sélection
+Wklej od tej barwy	Coller à partir d'ici
+Ctrl+V	Ctrl+V
+Usuń (czarny)	Supprimer (noir)
+Del	Del
+W prawo	Droite
+W lewo	Gauche
+Na zewnątrz	Vers l'extérieur
+Do środka	Vers l'intérieur
+Odblokuj	Déverrouiller
+Zablokuj (kłódka)	Verrouiller
+To nie jest plik UOP: 	Ce n'est pas un fichier UOP : 
+Nieobsługiwana kompresja UOP (	Compression UOP non prise en charge (
+Zaproszenie na mój Discord pojawi się wkrótce.	Mon invitation Discord arrive bientôt.
+Skopiowano link: 	Lien copié : 
+Kliknij, aby dołączyć	Cliquez pour rejoindre
+Sprawdź aktualizacje	Vérifier les mises à jour
+Nie udało się sprawdzić aktualizacji:\n	Impossible de vérifier les mises à jour :\n
+Masz najnowszą wersję: 	Vous avez la dernière version : 
+Jest nowa wersja: 	Une nouvelle version est disponible : 
+\n\nPobrać ją i uruchomić program ponownie?	\n\nLa télécharger et redémarrer le programme ?
+Nie udało się zaktualizować programu:\n	Échec de la mise à jour :\n
+Aktualizacje|Przy starcie program sprawdza, czy jest nowsza wersja, i pyta, czy ją pobrać. Ręcznie: menu Pomoc.	Mises à jour|Au démarrage, le programme cherche une version plus récente et demande avant de la télécharger. À la main : menu Aide.
+Pomijaj to okno przy starcie	Ne plus afficher au démarrage
+Program otworzy od razu ostatnio używany profil. Wyłączysz to w menu Opcje.	Le programme ouvrira directement le dernier profil utilisé. Désactivable dans le menu Options.
+Pomijaj okno profilu przy starcie	Ignorer la fenêtre des profils au démarrage
+Po zaznaczeniu program otwiera od razu ostatnio używany profil	Si cochée, le programme ouvre directement le dernier profil utilisé
+Pomijanie|Zaznacz „Pomijaj to okno przy starcie”, żeby od razu otwierał się ostatni profil. Wyłączysz to w menu Opcje.	Ignorer|Cochez “Ne plus afficher au démarrage” pour ouvrir directement le dernier profil. Désactivable dans le menu Options.
+Nic nie zapisano	Rien n'a été enregistré
+Tak	Oui
+Nie	Non
+✔ Zapisano	✔ Enregistré
+Zmienionych hue: 	Hues modifiées : 
+Kopia zapasowa: 	Copie de sauvegarde : 
+Otwórz folder	Ouvrir le dossier
+Gdzie zapisywać hues.mul	Où enregistrer hues.mul
+Tam, gdzie pliki Ultimy (domyślnie)	Avec les fichiers Ultima (par défaut)
+W innym folderze:	Dans un autre dossier :
+Wskaż folder, w którym ma powstawać hues.mul	Choisissez le dossier où enregistrer hues.mul
+Wskaż istniejący folder zapisu.	Choisissez un dossier existant où enregistrer.
+Zapis|Wybierz, gdzie ma powstawać hues.mul: przy plikach gry (domyślnie) albo w innym folderze.	Enregistrement|Choisissez où va hues.mul : avec les fichiers du jeu (par défaut) ou dans un autre dossier.
+Po zapisie|Okienko pokazuje, gdzie trafił plik, i pozwala otworzyć ten folder.	Après l'enregistrement|Une fenêtre indique où est allé le fichier et permet d'ouvrir ce dossier.
+Instrukcja|Ten przycisk w oknie profilu otwiera tę instrukcję. Logo w rogu prowadzi na Discorda.	Guide|Ce bouton de la fenêtre des profils ouvre ce guide. Le logo dans le coin mène à Discord.
+Tylko wolne|Zaznacz pole, żeby zobaczyć tylko puste miejsca: czarne i bez nazwy.	Libres seules|Cochez la case pour ne voir que les emplacements vides : noirs et sans nom.
+Import i Eksport|Zapisują barwy wybranego hue do pliku i wczytują je z pliku .txt albo z obrazka.	Import et export|Enregistrent la hue sélectionnée dans un fichier et la chargent d'un .txt ou d'une image.
+Usuwanie|Nowy kolor bez numeru znika całkowicie. Zwykłe hue zostaje na liście kolorów.	Retirer|Une nouvelle hue sans numéro est supprimée définitivement. Une hue numérotée reste dans la liste.
+Eksportuj obraz|Zapisuje do JPG paperdoll, art albo podgląd w grze, w ustawionej akcji i kierunku.	Exporter l'image|Enregistre en JPG le paperdoll, l'art ou l'aperçu en jeu, avec l'action et la direction actuelles.
+Eksportuj obraz…	Exporter l'image…
+Zapisuje wybrany podgląd do pliku JPG	Enregistre l'aperçu choisi dans un fichier JPG
+Nie ma czego zapisać.	Il n'y a rien à enregistrer.
+Obraz JPG|*.jpg	Image JPG|*.jpg
+Zapisano obraz: 	Image enregistrée : 
+Nie udało się zapisać obrazu:\n	Impossible d'enregistrer l'image :\n
+Instrukcja	Guide
+DOŁĄCZ DO SERWERA!	REJOIGNEZ MON SERVEUR !
+Dołącz po nowe animacje ubrań oraz sprzętu do UO i więcej!	Rejoignez mon Discord : nouvelles animations UO à porter et plus !
+Przejdź do programu	Aller au programme
+Uszkodzony plik układu - wczytano domyślny.	Fichier de disposition abîmé - disposition par défaut chargée.
+Nie udało się zapisać układu.	Impossible d'enregistrer la disposition.
+Wczytano układ: 	Disposition chargée : 
+Nazwa układu	Nom de la disposition
+Układ \"	La disposition \"
+\" już istnieje. Nadpisać?	\" existe déjà. L'écraser ?
+Utworzono układ: 	Disposition créée : 
+Przywrócono domyślne rozmieszczenie.	Disposition par défaut restaurée.
+Układu domyślnego nie można usunąć (użyj Resetuj).	La disposition par défaut ne peut pas être supprimée (utilisez Réinitialiser).
+Usunąć układ \"	Supprimer la disposition \"

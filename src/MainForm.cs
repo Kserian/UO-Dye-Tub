@@ -85,28 +85,6 @@ namespace HueEditor
         readonly DarkTip tips = new DarkTip();
         public string SettingsFile = Config.Profiles(AppDomain.CurrentDomain.BaseDirectory);
 
-        static readonly string[] Actions =
-        {
-            "Chód", "Chód z bronią", "Bieg", "Bieg z bronią", "Stoi", "Rozgląda się 1", "Rozgląda się 2",
-            "Stoi (walka 1H)", "Stoi (walka 2H)", "Atak 1H cięcie", "Atak 1H pchnięcie", "Atak 1H z góry",
-            "Atak 2H z góry", "Atak 2H cięcie", "Atak 2H pchnięcie", "Chód w trybie walki", "Czar (kierunkowy)",
-            "Czar (obszarowy)", "Strzał z łuku", "Strzał z kuszy", "Trafiony", "Śmierć (w tył)", "Śmierć (w przód)",
-            "Konno - stęp", "Konno - galop", "Konno - stoi", "Konno - atak", "Konno - łuk", "Konno - kusza",
-            "Konno - cios", "Blok", "Cios pięścią", "Ukłon", "Salut", "Jedzenie"
-        };
-
-        static readonly string[] HighActions =
-        {
-            "Chód", "Stoi", "Śmierć 1", "Śmierć 2", "Atak 1", "Atak 2", "Atak 3", "Inne 1", "Inne 2", "Inne 3",
-            "Potknięcie", "Uderzenie w ziemię", "Czar", "Trafiony 1", "Inne 4", "Trafiony 2", "Trafiony 3",
-            "Rozgląda się 1", "Rozgląda się 2", "Lot", "Lądowanie", "Śmierć w locie"
-        };
-        static readonly string[] LowActions =
-        {
-            "Chód", "Bieg", "Stoi", "Je", "Czujny", "Atak 1", "Atak 2", "Atak 3", "Śmierć 1",
-            "Rozgląda się 1", "Rozgląda się 2", "Kładzie się", "Śmierć 2"
-        };
-
         const int UopActionCount = 80;
         static string[] uopActions;
 
@@ -116,7 +94,7 @@ namespace HueEditor
             {
                 if (uopActions != null) return uopActions;
                 uopActions = new string[UopActionCount];
-                for (int i = 0; i < UopActionCount; i++) uopActions[i] = i < HighActions.Length ? HighActions[i] : L.T("Akcja ") + i;
+                for (int i = 0; i < UopActionCount; i++) uopActions[i] = i < Tables.HighActions.Length ? Tables.HighActions[i] : L.T("Akcja ") + i;
                 uopActions[0] = "Chód (walka)";
                 uopActions[1] = "Stoi (walka)";
                 uopActions[22] = "Chód";
@@ -142,7 +120,7 @@ namespace HueEditor
             if (key == actionKey) return;
             actionKey = key;
             bool uop = mob && uo.IsUopCreature(body);
-            var names = uop ? UopActions : kind == UoClient.High ? HighActions : kind == UoClient.Low ? LowActions : Actions;
+            var names = uop ? UopActions : kind == UoClient.High ? Tables.HighActions : kind == UoClient.Low ? Tables.LowActions : Tables.Actions;
             string previous = actionBox.SelectedIndex >= 0 ? (string)actionBox.SelectedItem : "";
             previous = previous.Substring(previous.IndexOf(' ') + 1);
             actionIds.Clear();
@@ -162,15 +140,6 @@ namespace HueEditor
                 L.T("Typ body ") + body + ": " + (uop ? L.T("stwór z UOP") : kind == UoClient.High ? L.T("H (potwór)") : kind == UoClient.Low ? L.T("L (zwierzę)") : L.T("P (człowiek)")) +
                 L.T(", akcji: ") + actionIds.Count;
         }
-
-        static readonly string[,] Layers =
-        {
-            { "Wszystkie warstwy", "-1" }, { "Broń 1H", "1" }, { "Broń 2H / tarcza", "2" }, { "Buty", "3" }, { "Spodnie", "4" },
-            { "Koszula", "5" }, { "Hełm / czapka", "6" }, { "Rękawice", "7" }, { "Pierścień", "8" }, { "Szyja", "10" },
-            { "Włosy", "11" }, { "Pas", "12" }, { "Zbroja (tors)", "13" }, { "Bransoleta", "14" }, { "Twarz", "15" },
-            { "Broda", "16" }, { "Tunika", "17" }, { "Kolczyki", "18" }, { "Ramiona", "19" }, { "Płaszcz", "20" },
-            { "Plecak", "21" }, { "Szata / suknia", "22" }, { "Spódnica", "23" }, { "Nogi (zbroja)", "24" }, { "Wierzchowiec", "25" }
-        };
 
         public MainForm()
         {
@@ -289,13 +258,8 @@ namespace HueEditor
             string target = SaveTarget ?? hues.Path;
             if (saveAs)
             {
-                using (var d = new SaveFileDialog())
-                {
-                    d.Filter = "hues.mul|*.mul";
-                    d.FileName = "hues.mul";
-                    if (d.ShowDialog(this) != DialogResult.OK) return;
-                    target = d.FileName;
-                }
+                target = FilePicker.Save(this, "hues.mul|*.mul", "hues.mul", Path.GetDirectoryName(target));
+                if (target == null) return;
             }
             else
             {
@@ -719,71 +683,63 @@ namespace HueEditor
 
         void ImportHue()
         {
-            using (var d = new OpenFileDialog())
+            var file = FilePicker.Open(this, L.T("Paleta z obrazka lub z pliku .hue.txt"), L.T("Paleta|*.txt;*.png;*.bmp;*.jpg|Wszystkie|*.*"));
+            if (file == null) return;
+            try
             {
-                d.Title = L.T("Paleta z obrazka lub z pliku .hue.txt");
-                d.Filter = L.T("Paleta|*.txt;*.png;*.bmp;*.jpg|Wszystkie|*.*");
-                if (d.ShowDialog(this) != DialogResult.OK) return;
-                try
+                var ext = Path.GetExtension(file).ToLowerInvariant();
+                var colors = new ushort[32];
+                if (ext == ".txt")
                 {
-                    var ext = Path.GetExtension(d.FileName).ToLowerInvariant();
-                    var colors = new ushort[32];
-                    if (ext == ".txt")
-                    {
-                        var lines = File.ReadAllLines(d.FileName);
-                        if (lines.Length < 32) throw new InvalidDataException(L.T("Plik ma mniej niż 32 linie."));
-                        for (int i = 0; i < 32; i++) colors[i] = (ushort)(int.Parse(lines[i].Trim()) & 0x7FFF);
-                    }
-                    else
-                    {
-                        using (var img = new Bitmap(d.FileName))
-                        {
-                            var px = new List<Color>();
-                            int step = Math.Max(1, (int)Math.Sqrt(img.Width * (double)img.Height / 4000));
-                            for (int y = 0; y < img.Height; y += step)
-                                for (int x = 0; x < img.Width; x += step)
-                                {
-                                    var p = img.GetPixel(x, y);
-                                    if (p.A > 128) px.Add(p);
-                                }
-                            if (px.Count == 0) throw new InvalidDataException(L.T("Obrazek jest pusty."));
-                            px.Sort(delegate(Color a, Color b) { return a.GetBrightness().CompareTo(b.GetBrightness()); });
-                            for (int i = 0; i < 32; i++) colors[i] = Col.To555(px[(int)((i + 0.5) * px.Count / 32)]);
-                        }
-                    }
-                    Change(delegate(ushort[] c) { Array.Copy(colors, c, 32); });
+                    var lines = File.ReadAllLines(file);
+                    if (lines.Length < 32) throw new InvalidDataException(L.T("Plik ma mniej niż 32 linie."));
+                    for (int i = 0; i < 32; i++) colors[i] = (ushort)(int.Parse(lines[i].Trim()) & 0x7FFF);
                 }
-                catch (Exception ex) { Msg.Show(this, L.T("Import się nie udał:\n") + ex.Message, Text); }
+                else
+                {
+                    using (var img = new Bitmap(file))
+                    {
+                        var px = new List<Color>();
+                        int step = Math.Max(1, (int)Math.Sqrt(img.Width * (double)img.Height / 4000));
+                        for (int y = 0; y < img.Height; y += step)
+                            for (int x = 0; x < img.Width; x += step)
+                            {
+                                var p = img.GetPixel(x, y);
+                                if (p.A > 128) px.Add(p);
+                            }
+                        if (px.Count == 0) throw new InvalidDataException(L.T("Obrazek jest pusty."));
+                        px.Sort(delegate(Color a, Color b) { return a.GetBrightness().CompareTo(b.GetBrightness()); });
+                        for (int i = 0; i < 32; i++) colors[i] = Col.To555(px[(int)((i + 0.5) * px.Count / 32)]);
+                    }
+                }
+                Change(delegate(ushort[] c) { Array.Copy(colors, c, 32); });
             }
+            catch (Exception ex) { Msg.Show(this, L.T("Import się nie udał:\n") + ex.Message, Text); }
         }
 
         void ExportHue()
         {
             if (current < 0) return;
-            using (var d = new SaveFileDialog())
+            var file = FilePicker.Save(this, L.T("Paleta tekstowa|*.txt|Obrazek PNG|*.png"), "hue_" + (current + 1), null);
+            if (file == null) return;
+            if (file.EndsWith(".png", StringComparison.OrdinalIgnoreCase))
             {
-                d.Filter = L.T("Paleta tekstowa|*.txt|Obrazek PNG|*.png");
-                d.FileName = "hue_" + (current + 1);
-                if (d.ShowDialog(this) != DialogResult.OK) return;
-                if (d.FileName.EndsWith(".png", StringComparison.OrdinalIgnoreCase))
+                using (var bmp = new Bitmap(640, 60))
+                using (var g = Graphics.FromImage(bmp))
                 {
-                    using (var bmp = new Bitmap(640, 60))
-                    using (var g = Graphics.FromImage(bmp))
-                    {
-                        for (int i = 0; i < 32; i++)
-                            using (var br = new SolidBrush(Col.From555(Cur.Colors[i]))) g.FillRectangle(br, i * 20, 0, 20, 60);
-                        bmp.Save(d.FileName);
-                    }
+                    for (int i = 0; i < 32; i++)
+                        using (var br = new SolidBrush(Col.From555(Cur.Colors[i]))) g.FillRectangle(br, i * 20, 0, 20, 60);
+                    bmp.Save(file);
                 }
-                else
-                {
-                    var lines = new List<string>();
-                    foreach (var c in Cur.Colors) lines.Add(c.ToString());
-                    lines.Add(Cur.Name);
-                    File.WriteAllLines(d.FileName, lines.ToArray());
-                }
-                status.Text = L.T("Wyeksportowano ") + d.FileName;
             }
+            else
+            {
+                var lines = new List<string>();
+                foreach (var c in Cur.Colors) lines.Add(c.ToString());
+                lines.Add(Cur.Name);
+                File.WriteAllLines(file, lines.ToArray());
+            }
+            status.Text = L.T("Wyeksportowano ") + file;
         }
 
         void FillItems()
@@ -792,7 +748,7 @@ namespace HueEditor
             var q = itemSearch.Text.Trim();
             int number = ParseItemId(q);
             bool byId = number >= 0 && number < uo.Items.Length;
-            int layer = int.Parse(Layers[layerBox.SelectedIndex, 1]);
+            int layer = int.Parse(Tables.Layers[layerBox.SelectedIndex, 1]);
             itemList.BeginUpdate();
             itemList.Items.Clear();
             if (byId) itemList.Items.Add(number);

@@ -50,19 +50,15 @@ namespace HueEditor
             using (var image = Snapshot(view, scale))
             {
                 if (image == null) { status.Text = L.T("Nie ma czego zapisać."); return; }
-                using (var d = new SaveFileDialog())
+                var file = FilePicker.Save(this, L.T("Obraz JPG|*.jpg"),
+                    "hue_" + (noColor ? "0" : IsDraft(current) ? "new" : (current + 1).ToString()) + "_" + kind + ".jpg", null);
+                if (file == null) return;
+                try
                 {
-                    d.Filter = L.T("Obraz JPG|*.jpg");
-                    d.DefaultExt = "jpg";
-                    d.FileName = "hue_" + (noColor ? "0" : IsDraft(current) ? "new" : (current + 1).ToString()) + "_" + kind + ".jpg";
-                    if (d.ShowDialog(this) != DialogResult.OK) return;
-                    try
-                    {
-                        SaveJpeg(image, d.FileName);
-                        status.Text = L.T("Zapisano obraz: ") + d.FileName;
-                    }
-                    catch (Exception ex) { Msg.Show(this, L.T("Nie udało się zapisać obrazu:\n") + ex.Message, Text); }
+                    SaveJpeg(image, file);
+                    status.Text = L.T("Zapisano obraz: ") + file;
                 }
+                catch (Exception ex) { Msg.Show(this, L.T("Nie udało się zapisać obrazu:\n") + ex.Message, Text); }
             }
         }
     }

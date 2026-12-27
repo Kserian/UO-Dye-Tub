@@ -8,114 +8,8 @@ namespace HueEditor
 {
     public class HelpForm : Form
     {
-        public class Slide
-        {
-            public readonly string Title, Image;
-            public readonly string[] Lines;
-            public Slide(string title, string image, params string[] lines) { Title = title; Image = image; Lines = lines; }
-            public override string ToString() { return L.T(Title); }
-        }
-
-        public static readonly Slide[] Slides =
-        {
-            new Slide("Do czego służy program", "main.png",
-                "UO Dye Tub pozwala tworzyć własne kolory (hue) do Ultimy Online i od razu zobaczyć, jak wyglądają w grze.",
-                "Krok 1|Wybierz przedmiot (zakładka „Przedmioty”) lub stwora (zakładka „Ciało”) po prawej.",
-                "Krok 2|Wybierz kolor z listy po lewej.",
-                "Krok 3|Stwórz go w edytorze na środku: wylosuj albo pomaluj ręcznie.",
-                "Krok 4|Zobacz podgląd w oknach „Paperdoll&Art” oraz „Podgląd w grze”.",
-                "Krok 5|Zapisz przyciskiem „Zapisz do hues.mul” albo klawiszami Ctrl+S."),
-            new Slide("Pierwsze uruchomienie", "profile.png",
-                "Na początku program pyta, z którego klienta gry ma korzystać.",
-                "Profil|Dowolna nazwa i folder z Ultimą Online. Możesz mieć kilka profili.",
-                "Folder|Po najechaniu myszą na jego opis zobaczysz, jakie pliki muszą w nim być.",
-                "Zapis|Wybierz, gdzie ma powstawać hues.mul: przy plikach gry (domyślnie) albo w innym folderze.",
-                "Zmiana|Profil przełączysz później w menu Opcje.",
-                "Pomijanie|Zaznacz „Pomijaj to okno przy starcie”, żeby od razu otwierał się ostatni profil. Wyłączysz to w menu Opcje.",
-                "Język|Wybierzesz go w oknie profilu.",
-                "Instrukcja|Ten przycisk w oknie profilu otwiera tę instrukcję. Logo w rogu prowadzi na Discorda."),
-            new Slide("Lista kolorów", "hues.png",
-                "Tu są wszystkie kolory z pliku hues.mul. Kliknij kolor, żeby go obejrzeć i edytować.",
-                "Szukanie|Wpisz numer (1153 lub 0x481) albo część nazwy.",
-                "Tylko wolne|Zaznacz pole, żeby zobaczyć tylko puste miejsca: czarne i bez nazwy.",
-                "Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.",
-                "Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.",
-                "Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku."),
-            new Slide("Losowanie kolorów", "editor.png",
-                "Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.",
-                "Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.",
-                "Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.",
-                "Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.",
-                "Harmonie|Łączy kolory, które do siebie pasują, np. dopełniające albo sąsiednie.",
-                "Krzyżówka dwóch hue|Miesza dwa istniejące kolory, z bieżącego zestawu lub z całej listy.",
-                "Połysk i opalizacja|Spokojne tło z jasnymi refleksami albo mieniące się przejścia.",
-                "Małe paski pod przyciskiem to poprzednie losowania. Kliknij, żeby do któregoś wrócić."),
-            new Slide("Malowanie ręczne", "editor.png",
-                "Kolor składa się z 32 barw. Lewe barwy malują ciemne miejsca przedmiotu, prawe jasne.",
-                "Zaznaczanie|Klik wybiera jedną barwę, przeciągnięcie kilka, a dwuklik wszystkie.",
-                "Próbnik|Maluje zaznaczone barwy. Możesz też wpisać kod #RRGGBB i nacisnąć Enter.",
-                "Suwaki|Zmieniają odcień, nasycenie, jasność i kontrast zaznaczenia.",
-                "Gradient|Robi płynne przejście między pierwszą a ostatnią zaznaczoną barwą.",
-                "Strzałki|Gradient w wybranym kierunku; strzałka pokazuje, gdzie będzie jaśniej.",
-                "Cofnij i Ponów|Działają też jako Ctrl+Z i Ctrl+Y.",
-                "Import i Eksport|Zapisują barwy wybranego hue do pliku i wczytują je z pliku .txt albo z obrazka."),
-            new Slide("Menu pod prawym przyciskiem", "menu.png",
-                "Zaznacz barwy na pasku i kliknij je prawym przyciskiem myszy.",
-                "Kopiuj i Wytnij|Zapamiętują zaznaczone barwy (Ctrl+C, Ctrl+X).",
-                "Wklej|Na jedną barwę wkleja od niej w prawo, na zakres rozciąga na całe zaznaczenie (Ctrl+V).",
-                "Usuń|Zamienia zaznaczone barwy na czarne (Del).",
-                "Kłódka|Chroni barwy, żeby losowanie ich nie zmieniało."),
-            new Slide("Zestawy kolorów", "sets.png",
-                "Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.",
-                "Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.",
-                "Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.",
-                "Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.",
-                "Usuwanie|Nowy kolor bez numeru znika całkowicie. Zwykłe hue zostaje na liście kolorów.",
-                "Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu."),
-            new Slide("Paperdoll&Art", "doll.png",
-                "Podgląd postaci z ekwipunkiem oraz samego przedmiotu.",
-                "Postać|Mężczyzna lub kobieta: człowiek, elf albo gargulec.",
-                "Skóra|Numer koloru ciała.",
-                "Oryginał|Przytrzymaj, żeby zobaczyć kolor sprzed zmian.",
-                "Normal / Partial hue|Barwi cały przedmiot albo tylko jego szare części. Ustawia się samo.",
-                "Koloruj cały strój|Nakłada bieżący kolor na wszystko, co postać ma na sobie."),
-            new Slide("Podgląd w grze", "anim.png",
-                "Tak postać wygląda w ruchu podczas gry.",
-                "Akcja|Stanie, chodzenie, bieg i inne. Pole „Animuj” włącza ruch.",
-                "FPS i Zoom|Szybkość animacji i powiększenie. Zoom działa też kółkiem myszy.",
-                "Kierunki|Osiem strzałek obraca postać, przycisk w środku zatrzymuje i wznawia.",
-                "Podgląd stwora|Pokazuje kolor na stworze wybranym w zakładce „Ciało”.",
-                "Eksportuj obraz|Zapisuje do JPG paperdoll, art albo podgląd w grze, w ustawionej akcji i kierunku."),
-            new Slide("Przedmioty", "items.png",
-                "Wybierz, na czym chcesz sprawdzić kolor.",
-                "Szukanie|Nazwa (np. robe) albo ID (0x1F03 lub 7939). Listę zawęzisz też warstwą.",
-                "Losowy|Wybiera przypadkowy przedmiot.",
-                "Dodaj do stroju|Zostawia przedmiot na postaci, więc możesz złożyć cały komplet.",
-                "Rozbierz|Zdejmuje wszystko."),
-            new Slide("Stwory", "body.png",
-                "Zakładka „Ciało” obok „Przedmiotów” pokazuje miniatury stworów.",
-                "Szukanie|Wpisz numer body, np. 400 albo 0x190.",
-                "Klik|Pokazuje stwora w oknie „Podgląd w grze”.",
-                "Powrót|Kliknij zakładkę „Przedmioty”, żeby wrócić do postaci."),
-            new Slide("Układanie okien", "view.png",
-                "Każdy panel możesz ustawić tam, gdzie Ci wygodnie.",
-                "Przenoszenie|Złap zakładkę: upuść przy krawędzi (obok), na środku (zakładka) lub poza oknem.",
-                "Rozmiar|Przeciągnij linię między panelami.",
-                "Zwijanie|Pociągnij górny lub dolny brzeg panelu; w puste miejsce wrzucisz inny.",
-                "Menu Widok|Przywraca zamknięte panele i zapisuje układy pod własnymi nazwami."),
-            new Slide("Skróty i bezpieczeństwo", "main.png",
-                "R|Losuj.",
-                "Ctrl+S|Zapis do hues.mul. Najpierw powstaje kopia zapasowa obok pliku.",
-                "Po zapisie|Okienko pokazuje, gdzie trafił plik, i pozwala otworzyć ten folder.",
-                "Ctrl+Z / Ctrl+Y|Cofnij i ponów.",
-                "F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.",
-                "Aktualizacje|Przy starcie program sprawdza, czy jest nowsza wersja, i pyta, czy ją pobrać. Ręcznie: menu Pomoc.",
-                "Ustawienia|Leżą w folderze config obok programu.",
-                "W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.",
-                "Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File src\\build.ps1")
-        };
-
         readonly ListBox topics = new DarkList();
+        readonly DarkCombo language = new DarkCombo();
         readonly Label title = new Label(), counter = new Label();
         readonly Panel picture = new Panel(), body = new Panel();
         readonly FlatBtn back = new FlatBtn(), next = new FlatBtn();
@@ -124,7 +18,7 @@ namespace HueEditor
         public int Index
         {
             get { return topics.SelectedIndex; }
-            set { topics.SelectedIndex = Math.Max(0, Math.Min(Slides.Length - 1, value)); }
+            set { topics.SelectedIndex = Math.Max(0, Math.Min(Guide.Slides.Length - 1, value)); }
         }
 
         public static Image Picture(string name)
@@ -177,7 +71,7 @@ namespace HueEditor
             {
                 if (e.Index < 0) return;
                 Theme.Row(e.Graphics, e.Bounds, (e.State & DrawItemState.Selected) != 0);
-                TextRenderer.DrawText(e.Graphics, L.T(Slides[e.Index].Title), topicFont,
+                TextRenderer.DrawText(e.Graphics, L.T(Guide.Slides[e.Index].Title), topicFont,
                     new Rectangle(e.Bounds.X + 14, e.Bounds.Y, e.Bounds.Width - 16, e.Bounds.Height), Theme.Text,
                     TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis | TextFormatFlags.NoPrefix);
             };
@@ -196,10 +90,24 @@ namespace HueEditor
             next.Text = L.T("Dalej");
             next.On = true;
             back.Click += delegate { Index--; };
-            next.Click += delegate { if (Index == Slides.Length - 1) Close(); else Index++; };
+            next.Click += delegate { if (Index == Guide.Slides.Length - 1) Close(); else Index++; };
 
-            foreach (var s in Slides) topics.Items.Add(s);
-            Controls.AddRange(new Control[] { topics, title, picture, body, back, counter, next });
+            foreach (var s in Guide.Slides) topics.Items.Add(s);
+            language.Items.AddRange(L.Names);
+            language.SelectedIndex = Array.IndexOf(L.Codes, L.Language);
+            language.SelectionChangeCommitted += delegate
+            {
+                L.Language = L.Codes[language.SelectedIndex];
+                L.Save(AppDomain.CurrentDomain.BaseDirectory, L.Language);
+                Text = App.Name + L.T(" - jak używać");
+                invite.Text = Promo.Line;
+                join.Text = L.T("DOŁĄCZ DO SERWERA!");
+                back.Text = L.T("Wstecz");
+                topics.Invalidate();
+                join.Invalidate();
+                ShowSlide();
+            };
+            Controls.AddRange(new Control[] { topics, title, picture, body, back, counter, next, language });
             Resize += delegate { Arrange(); };
             Arrange();
             Index = 0;
@@ -210,7 +118,8 @@ namespace HueEditor
             int x = 300, w = ClientSize.Width - x - 20, h = ClientSize.Height;
             int text;
             using (var g = CreateGraphics()) text = Lay(null, w, g);
-            title.SetBounds(x - 3, 14, w, 34);
+            title.SetBounds(x - 3, 14, w - 160, 34);
+            language.SetBounds(x + w - 150, 20, 150, 24);
             picture.SetBounds(x, 56, w, Math.Max(100, h - 56 - text - 68));
             body.SetBounds(x, picture.Bottom + 12, w, text);
             back.SetBounds(x, h - 46, 110, 32);
@@ -222,13 +131,13 @@ namespace HueEditor
         void ShowSlide()
         {
             if (Index < 0) return;
-            var s = Slides[Index];
+            var s = Guide.Slides[Index];
             title.Text = L.T(s.Title);
-            counter.Text = (Index + 1) + " / " + Slides.Length;
+            counter.Text = (Index + 1) + " / " + Guide.Slides.Length;
             back.Enabled = Index > 0;
-            next.Text = Index == Slides.Length - 1 ? L.T("Zamknij") : L.T("Dalej");
+            next.Text = Index == Guide.Slides.Length - 1 ? L.T("Zamknij") : L.T("Dalej");
             if (image != null) image.Dispose();
-            image = (L.Language == "pl" ? null : Picture(L.Language + "." + s.Image)) ?? Picture(s.Image);
+            image = (L.Language == "pl" ? null : Picture(L.Language + "." + s.Image) ?? Picture("en." + s.Image)) ?? Picture(s.Image);
             Arrange();
             body.Invalidate();
         }
@@ -242,7 +151,7 @@ namespace HueEditor
             const TextFormatFlags flags = TextFormatFlags.WordBreak | TextFormatFlags.NoPrefix;
             int y = 0;
             using (var bold = new Font("Segoe UI Semibold", 10f))
-                foreach (var source in Slides[Index].Lines)
+                foreach (var source in Guide.Slides[Index].Lines)
                 {
                     var line = L.T(source);
                     int cut = line.IndexOf('|');

@@ -1,0 +1,45 @@
+<p align="center">
+  <img src="src/welcome.png" alt="UO Dye Tub" width="420">
+</p>
+
+<p align="center">
+  <b>Dansk</b> | <a href="README.de.md">Deutsch</a> | <a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <a href="README.pl.md">Polski</a> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <a href="README.uk.md">Українська</a> | <a href="README.zh.md">中文</a> | <a href="README.ja.md">日本語</a>
+</p>
+
+# UO Dye Tub
+
+En hue-editor til Ultima Online, lavet af Levy. Lav dine egne farver, og se dem på paperdoll, på genstandsgrafik og på animerede figurer, før du skriver dem til `hues.mul`.
+
+![UO Dye Tub](src/help/da/main.png)
+
+## Download
+
+Hent den nyeste version under [Releases](https://github.com/Kserian/UO-Dye-Tub/releases/latest): download zip-filen, pak den ud, og kør `UO Dye Tub.exe`. Programmet giver besked, når der er en nyere version.
+
+## Funktioner
+
+- Tilfældig generering med gradienter, variationer, harmonier, krydsning og glanstyper
+- Manuel maling af alle 32 nuancer med gradienter, kopier og indsæt, fortryd og gentag
+- Forhåndsvisning på paperdoll, genstandsgrafik og animation i spillet (menneske, elver, gargoyle og væsener)
+- Farvesæt, også med nye farver uden ID
+- JPG-eksport af paperdoll, art og spilvisning
+- Læser klientfiler i `.mul` og `.uop`, med konverter UOP ↔ MUL
+- Automatisk sikkerhedskopi af `hues.mul` før hver gemning
+- Brugerflade og vejledning på 12 sprog
+- Automatisk opdatering: ved start tjekker programmet for en ny version og installerer den, når du accepterer
+
+## Krav
+
+Windows med .NET Framework 4 og dine egne Ultima Online-klientfiler.
+
+## Byg
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File src\build.ps1
+```
+
+SDK er ikke nødvendig: scriptet bruger C#-compileren, der følger med Windows.
+
+## Fællesskab
+
+Nye UO-animationer til tøj og udstyr og mere: https://discord.gg/kcmfmftDA2

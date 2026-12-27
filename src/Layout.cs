@@ -305,7 +305,7 @@ namespace HueEditor
             femaleBtn = Btn(p, L.T("Kobieta"), 110, 6, 86, delegate { SetGender(true); }, null);
             maleBtn.On = true;
             var sl = Put(p, new Label(), 206, 11, 40, 20);
-            sl.Text = (L.Language == "pl" ? "Skóra" : "Skin");
+            sl.Text = L.Language == "pl" ? "Skóra" : L.T("Skóra postaci");
             skin = Put(p, Number(0, 3000, 1002), 248, 8, 60, 24);
             skin.ValueChanged += delegate { scene.SkinHue = (int)skin.Value; UpdatePreview(); };
             var orig = Btn(p, L.T("Oryginał"), 314, 6, 76, null, L.T("Przytrzymaj, żeby zobaczyć kolor sprzed zmian"));
@@ -413,8 +413,8 @@ namespace HueEditor
             itemSearch = Put(p, Box(), 10, 8, w, 24);
             itemSearch.Anchor = TLR;
             tips.SetToolTip(itemSearch, L.T("Nazwa (np. robe, plate, sword) albo ID przedmiotu:\n0x1F03, 1F03 albo dziesiętnie 7939"));
-            var names = new object[Layers.GetLength(0)];
-            for (int i = 0; i < names.Length; i++) names[i] = Layers[i, 0];
+            var names = new object[Tables.Layers.GetLength(0)];
+            for (int i = 0; i < names.Length; i++) names[i] = Tables.Layers[i, 0];
             layerBox = Put(p, Combo(names, 0), 10, 36, w, 24);
             layerBox.Anchor = TLR;
             wearableOnly = Put(p, Check(L.T("Tylko noszone"), true), 10, 64, 120, 22);
@@ -479,6 +479,14 @@ namespace HueEditor
             if (help == null || help.IsDisposed)
             {
                 help = new HelpForm();
+                var before = L.Language;
+                help.FormClosed += delegate
+                {
+                    if (L.Language == before) return;
+                    var note = L.T("Język zmieni się po ponownym uruchomieniu programu.");
+                    L.Language = before;
+                    Msg.Show(this, note, Text);
+                };
                 help.Show(this);
             }
             else help.Activate();
@@ -545,13 +553,8 @@ namespace HueEditor
 
         void Start(bool gump, bool pack)
         {
-            string outDir;
-            using (var d = new FolderBrowserDialog())
-            {
-                d.Description = L.T("Folder na wynik (inny niż folder klienta)");
-                if (d.ShowDialog(this) != DialogResult.OK) return;
-                outDir = d.SelectedPath;
-            }
+            var outDir = FolderPicker.Ask(this, L.T("Folder na wynik (inny niż folder klienta)"), "", true);
+            if (outDir == null) return;
             if (dir.Length > 0 && string.Equals(Path.GetFullPath(outDir).TrimEnd('\\'), Path.GetFullPath(dir).TrimEnd('\\'), StringComparison.OrdinalIgnoreCase))
             {
                 info.Text = L.T("Wybierz inny folder niż folder klienta.");

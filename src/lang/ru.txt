@@ -1,0 +1,544 @@
+Numer body (bodyvalue): dziesiętnie 400 albo szesnastkowo 0x190	Номер body: десятичный 400 или hex 0x190
+Brak animacji dla body 	Нет анимации для body 
+Dowolny	Любой
+Drewno	Дерево
+Dwukolorowy	Двухцветный
+Kamień	Камень
+Klejnot	Самоцвет
+Kość	Кость
+Krew	Кровь
+Las	Лес
+Lód	Лёд
+Metal	Металл
+Morze	Море
+Mrok	Тень
+Neon	Неон
+Ogień	Огонь
+Pastel	Пастель
+Popiół	Пепел
+Rdza	Ржавчина
+Skóra	Кожа
+Światło	Свет
+Tęcza	Радуга
+Tkanina	Ткань
+Trucizna	Яд
+Złoto	Золото
+Harmonie	Гармонии
+Krzyżówka dwóch hue	Смесь двух hue
+Gradient	Градиент
+Od mojego koloru	От своего цвета
+Połysk i opalizacja	Перламутр и блеск
+Wariacja bieżącego	Вариация текущего
+Dowolna	Любая
+Dopełniające	Дополнительные
+Rozbite dopełniające	Раздельно-дополнит.
+Sąsiednie	Аналоговые
+Triada	Триада
+Cienie i światła	Тени и блики
+Paski	Полосы
+Płynne mieszanie	Плавное смешение
+Cienie w innym odcieniu	Цветные тени
+Matowy	Матовый
+Z połyskiem	Глянцевый
+Dwa refleksy	Два блика
+Jeden refleks	Один блик
+Opalizacja	Переливы
+Delikatna	Мягкая
+Tylko jasność i kontrast	Только яркость и контраст
+Tylko nasycenie	Только насыщенность
+Tylko odcień	Только тон
+Wyraźna	Сильная
+Chód	Ходьба
+Chód z bronią	Ходьба с оружием
+Bieg	Бег
+Bieg z bronią	Бег с оружием
+Stoi	Стоит
+Rozgląda się 1	Озирается 1
+Rozgląda się 2	Озирается 2
+Stoi (walka 1H)	Стоит (бой, 1H)
+Stoi (walka 2H)	Стоит (бой, 2H)
+Atak 1H cięcie	Атака 1H рубящая
+Atak 1H pchnięcie	Атака 1H колющая
+Atak 1H z góry	Атака 1H дробящая
+Atak 2H z góry	Атака 2H дробящая
+Atak 2H cięcie	Атака 2H рубящая
+Atak 2H pchnięcie	Атака 2H колющая
+Chód w trybie walki	Ходьба (бой)
+Czar (kierunkowy)	Чары (направл.)
+Czar (obszarowy)	Чары (по площади)
+Strzał z łuku	Выстрел из лука
+Strzał z kuszy	Выстрел из арбалета
+Trafiony	Получает удар
+Śmierć (w tył)	Смерть (назад)
+Śmierć (w przód)	Смерть (вперёд)
+Konno - stęp	Верхом - шаг
+Konno - galop	Верхом - бег
+Konno - stoi	Верхом - стоит
+Konno - atak	Верхом - атака
+Konno - łuk	Верхом - лук
+Konno - kusza	Верхом - арбалет
+Konno - cios	Верхом - удар
+Blok	Блок
+Cios pięścią	Удар кулаком
+Ukłon	Поклон
+Salut	Салют
+Jedzenie	Еда
+Śmierć 1	Смерть 1
+Śmierć 2	Смерть 2
+Atak 1	Атака 1
+Atak 2	Атака 2
+Atak 3	Атака 3
+Inne 1	Разное 1
+Inne 2	Разное 2
+Inne 3	Разное 3
+Potknięcie	Спотыкается
+Uderzenie w ziemię	Удар по земле
+Czar	Чары
+Trafiony 1	Получает удар 1
+Inne 4	Разное 4
+Trafiony 2	Получает удар 2
+Trafiony 3	Получает удар 3
+Lot	Полёт
+Lądowanie	Приземление
+Śmierć w locie	Смерть в полёте
+Je	Ест
+Czujny	Насторожен
+Kładzie się	Ложится
+Akcja 	Действие 
+Chód (walka)	Ходьба (бой)
+Stoi (walka)	Стоит (бой)
+Postać: body 	Персонаж: body 
+Brak animacji dla tego body.	Нет анимации для этого body.
+Typ body 	Тип body 
+stwór z UOP	существо из UOP
+H (potwór)	H (монстр)
+L (zwierzę)	L (животное)
+P (człowiek)	P (человек)
+, akcji: 	, действий: 
+Wszystkie warstwy	Все слои
+Broń 1H	Одноручное
+Broń 2H / tarcza	Двуручное / щит
+Buty	Обувь
+Spodnie	Штаны
+Koszula	Рубашка
+Hełm / czapka	Шлем / шляпа
+Rękawice	Перчатки
+Pierścień	Кольцо
+Szyja	Шея
+Włosy	Волосы
+Pas	Пояс
+Zbroja (tors)	Торс (броня)
+Bransoleta	Браслет
+Twarz	Лицо
+Broda	Борода и усы
+Tunika	Туника
+Kolczyki	Серьги
+Ramiona	Руки
+Płaszcz	Плащ
+Plecak	Рюкзак
+Szata / suknia	Мантия / платье
+Spódnica	Юбка
+Nogi (zbroja)	Ноги (броня)
+Wierzchowiec	Ездовое животное
+Wszystkie panele zamknięte - otwórz je w menu Widok.	Все панели закрыты - откройте их снова в меню «Вид».
+Przeciągnij tu panel	Перетащите панель сюда
+Nieznany węzeł układu: 	Неизвестный узел макета: 
+Urwany zapis układu.	Сохранённый макет обрезан.
+Zła liczba w układzie.	Неверное число в макете.
+nowy 	новый 
+Nie udało się zapisać nowych kolorów.	Не удалось сохранить новые цвета.
+Ten kolor ma już ID: 	У этого цвета уже есть ID: 
+Przypisz do ID hue (1-	Назначить на ID hue (1-
+Podaj numer od 1 do 	Введите число от 1 до 
+ (albo 0x...).	 (или 0x...).
+Hue 	Hue 
+) nie jest pusty. Nadpisać go?	) не пуст. Перезаписать?
+Przypisano do hue 	Назначено на hue 
+. Zapisz do hues.mul (Ctrl+S), żeby trafił do gry.	. Сохраните в hues.mul (Ctrl+S), чтобы он попал в игру.
+Do czego służy program	Что делает программа
+UO Dye Tub pozwala tworzyć własne kolory (hue) do Ultimy Online i od razu zobaczyć, jak wyglądają w grze.	UO Dye Tub позволяет создавать свои цвета (hue) для Ultima Online и сразу видеть, как они выглядят в игре.
+Krok 1|Wybierz przedmiot (zakładka „Przedmioty”) lub stwora (zakładka „Ciało”) po prawej.	Шаг 1|Выберите предмет (вкладка «Предметы») или существо (вкладка «Body») справа.
+Krok 2|Wybierz kolor z listy po lewej.	Шаг 2|Выберите hue из списка слева.
+Krok 3|Stwórz go w edytorze na środku: wylosuj albo pomaluj ręcznie.	Шаг 3|Создайте его в редакторе посередине: случайно или раскрасьте вручную.
+Krok 4|Zobacz podgląd w oknach „Paperdoll&Art” oraz „Podgląd w grze”.	Шаг 4|Проверьте вид в панелях «Paperdoll&Art» и «Вид в игре».
+Krok 5|Zapisz przyciskiem „Zapisz do hues.mul” albo klawiszami Ctrl+S.	Шаг 5|Сохраните кнопкой «Сохранить в hues.mul» или Ctrl+S.
+Pierwsze uruchomienie	Первый запуск
+Na początku program pyta, z którego klienta gry ma korzystać.	При запуске программа спрашивает, какой клиент игры использовать.
+Profil|Dowolna nazwa i folder z Ultimą Online. Możesz mieć kilka profili.	Профиль|Любое имя и папка Ultima Online. Профилей может быть несколько.
+Folder|Po najechaniu myszą na jego opis zobaczysz, jakie pliki muszą w nim być.	Папка|Наведите на подпись, чтобы увидеть, какие файлы в ней нужны.
+Zmiana|Profil przełączysz później w menu Opcje.	Переключение|Профиль можно сменить позже в меню «Опции».
+Język|Wybierzesz go w oknie profilu.	Язык|Выбирается в окне профиля.
+Lista kolorów	Список hue
+Tu są wszystkie kolory z pliku hues.mul. Kliknij kolor, żeby go obejrzeć i edytować.	Здесь все hue из hues.mul. Щёлкните, чтобы посмотреть и изменить.
+Szukanie|Wpisz numer (1153 lub 0x481) albo część nazwy.	Поиск|Введите номер (1153 или 0x481) или часть названия.
+Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Звёздочка|Этот hue изменён и ещё не сохранён.
+Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Запись 0|Без hue: предмет в исходном виде.
+Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Кнопки|«Копировать» и «Вставить» переносят весь hue. «Вернуть» восстанавливает версию из файла.
+Losowanie kolorów	Случайные hue
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Выберите способ в первом списке и тип во втором, затем нажмите «СЛУЧАЙНО» или R.
+Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Градиент|Готовые стили от тёмного к светлому: Металл, Дерево, Огонь, Золото и др.
+Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Вариация текущего|Меняет имеющийся hue: мягко, сильно или только одно свойство.
+Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	От своего цвета|Выберите цвет в палитре и получите подходящие тени и блики.
+Harmonie|Łączy kolory, które do siebie pasują, np. dopełniające albo sąsiednie.	Гармонии|Сочетает подходящие цвета, например дополнительные или аналоговые.
+Krzyżówka dwóch hue|Miesza dwa istniejące kolory, z bieżącego zestawu lub z całej listy.	Смесь двух hue|Смешивает два готовых hue из текущего набора или из всего списка.
+Połysk i opalizacja|Spokojne tło z jasnymi refleksami albo mieniące się przejścia.	Перламутр и блеск|Спокойная основа с яркими бликами или мерцающие переходы.
+Małe paski pod przyciskiem to poprzednie losowania. Kliknij, żeby do któregoś wrócić.	Полоски под кнопкой - прошлые варианты. Щёлкните, чтобы вернуться.
+Malowanie ręczne	Рисование вручную
+Kolor składa się z 32 barw. Lewe barwy malują ciemne miejsca przedmiotu, prawe jasne.	В hue 32 оттенка. Левые красят тёмные части предмета, правые - светлые.
+Zaznaczanie|Klik wybiera jedną barwę, przeciągnięcie kilka, a dwuklik wszystkie.	Выделение|Щелчок - один оттенок, протяжка - несколько, двойной щелчок - все.
+Próbnik|Maluje zaznaczone barwy. Możesz też wpisać kod #RRGGBB i nacisnąć Enter.	Палитра|Красит выделенные оттенки. Можно ввести #RRGGBB и нажать Enter.
+Suwaki|Zmieniają odcień, nasycenie, jasność i kontrast zaznaczenia.	Ползунки|Меняют тон, насыщенность, яркость и контраст выделенного.
+Gradient|Robi płynne przejście między pierwszą a ostatnią zaznaczoną barwą.	Градиент|Плавный переход от первого выделенного оттенка к последнему.
+Strzałki|Gradient w wybranym kierunku; strzałka pokazuje, gdzie będzie jaśniej.	Стрелки|Градиент в выбранном направлении; стрелка указывает в светлую сторону.
+Cofnij i Ponów|Działają też jako Ctrl+Z i Ctrl+Y.	Отмена и повтор|Также Ctrl+Z и Ctrl+Y.
+Menu pod prawym przyciskiem	Меню правой кнопки
+Zaznacz barwy na pasku i kliknij je prawym przyciskiem myszy.	Выделите оттенки на полосе и щёлкните по ним правой кнопкой.
+Kopiuj i Wytnij|Zapamiętują zaznaczone barwy (Ctrl+C, Ctrl+X).	Копия и вырезание|Запоминают выделенные оттенки (Ctrl+C, Ctrl+X).
+Wklej|Na jedną barwę wkleja od niej w prawo, na zakres rozciąga na całe zaznaczenie (Ctrl+V).	Вставка|На один оттенок вставляет от него вправо, на диапазон - растягивает (Ctrl+V).
+Usuń|Zamienia zaznaczone barwy na czarne (Del).	Удаление|Делает выделенные оттенки чёрными (Del).
+Kłódka|Chroni barwy, żeby losowanie ich nie zmieniało.	Замок|Защищает оттенки от изменения при случайном подборе.
+Zestawy kolorów	Наборы hue
+Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Набор - ваша личная полка для hue, например «металлы» или «ледяные».
+Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Добавление|Кнопкой, перетаскиванием из списка hue или правой кнопкой мыши.
+Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Новый пустой hue|Создаёт hue без номера, поэтому ничего не перезаписывается.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	Назначить на ID|Записывает новый hue под выбранный вами номер.
+Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	Случайный из набора|Показывает случайный hue из набора.
+Paperdoll&Art	Paperdoll&Art
+Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Вид одетого персонажа и отдельно предмета.
+Postać|Mężczyzna lub kobieta: człowiek, elf albo gargulec.	Персонаж|Мужчина или женщина: человек, эльф или гаргулья.
+Skóra|Numer koloru ciała.	Кожа|Номер hue кожи.
+Oryginał|Przytrzymaj, żeby zobaczyć kolor sprzed zmian.	Оригинал|Удерживайте, чтобы увидеть hue до ваших изменений.
+Normal / Partial hue|Barwi cały przedmiot albo tylko jego szare części. Ustawia się samo.	Normal / Partial hue|Красит весь предмет или только серые части. Ставится само.
+Koloruj cały strój|Nakłada bieżący kolor na wszystko, co postać ma na sobie.	Покрасить весь наряд|Применяет текущий hue ко всему, что надето на персонаже.
+Podgląd w grze	Вид в игре
+Tak postać wygląda w ruchu podczas gry.	Так персонаж выглядит в движении в игре.
+Akcja|Stanie, chodzenie, bieg i inne. Pole „Animuj” włącza ruch.	Действие|Стойка, ходьба, бег и другое. Флажок «Анимация» включает движение.
+FPS i Zoom|Szybkość animacji i powiększenie. Zoom działa też kółkiem myszy.	FPS и зум|Скорость анимации и увеличение. Колесо мыши тоже меняет зум.
+Kierunki|Osiem strzałek obraca postać, przycisk w środku zatrzymuje i wznawia.	Направления|Восемь стрелок поворачивают персонажа; средняя кнопка - пауза и пуск.
+Podgląd stwora|Pokazuje kolor na stworze wybranym w zakładce „Ciało”.	Вид существа|Показывает hue на существе, выбранном во вкладке «Body».
+Przedmioty	Предметы
+Wybierz, na czym chcesz sprawdzić kolor.	Выберите, на чём примерить hue.
+Szukanie|Nazwa (np. robe) albo ID (0x1F03 lub 7939). Listę zawęzisz też warstwą.	Поиск|Название (напр. robe) или ID (0x1F03 или 7939). Есть фильтр по слою.
+Losowy|Wybiera przypadkowy przedmiot.	Случайный|Выбирает случайный предмет.
+Dodaj do stroju|Zostawia przedmiot na postaci, więc możesz złożyć cały komplet.	Добавить в наряд|Оставляет предмет на персонаже, чтобы собрать комплект.
+Rozbierz|Zdejmuje wszystko.	Раздеть|Снимает всё.
+Stwory	Существа
+Zakładka „Ciało” obok „Przedmiotów” pokazuje miniatury stworów.	Вкладка «Body» рядом с «Предметами» показывает миниатюры существ.
+Szukanie|Wpisz numer body, np. 400 albo 0x190.	Поиск|Введите номер body, например 400 или 0x190.
+Klik|Pokazuje stwora w oknie „Podgląd w grze”.	Щелчок|Показывает существо в панели «Вид в игре».
+Powrót|Kliknij zakładkę „Przedmioty”, żeby wrócić do postaci.	Назад|Щёлкните вкладку «Предметы», чтобы вернуться к персонажу.
+Układanie okien	Расстановка панелей
+Każdy panel możesz ustawić tam, gdzie Ci wygodnie.	Размещайте каждую панель там, где вам удобно.
+Przenoszenie|Złap zakładkę: upuść przy krawędzi (obok), na środku (zakładka) lub poza oknem.	Перемещение|Тяните вкладку: к краю (рядом), в центр (вкладкой) или за пределы окна.
+Rozmiar|Przeciągnij linię między panelami.	Размер|Перетащите линию между панелями.
+Zwijanie|Pociągnij górny lub dolny brzeg panelu; w puste miejsce wrzucisz inny.	Сворачивание|Тяните верхний или нижний край панели; в свободное место поместите другую.
+Menu Widok|Przywraca zamknięte panele i zapisuje układy pod własnymi nazwami.	Меню «Вид»|Открывает закрытые панели и сохраняет макеты под своими именами.
+Skróty i bezpieczeństwo	Клавиши и безопасность
+R|Losuj.	R|Случайный подбор.
+Ctrl+S|Zapis do hues.mul. Najpierw powstaje kopia zapasowa obok pliku.	Ctrl+S|Сохранить в hues.mul. Сначала рядом с файлом создаётся резервная копия.
+Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Отмена и повтор.
+F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Это руководство. Его также открывает README.exe.
+Ustawienia|Leżą w folderze config obok programu.	Настройки|Хранятся в папке config рядом с программой.
+W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	В игре|Новый hue увидят только игроки с тем же hues.mul.
+Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File src\\build.ps1	Разработчикам|Сборка: powershell -ExecutionPolicy Bypass -File src\\build.ps1
+ - jak używać	 - как пользоваться
+Wstecz	Назад
+Dalej	Далее
+Zamknij	Закрыть
+Nowy zestaw	Новый набор
+Usuń zestaw	Удалить набор
+Dodaj bieżący kolor	Добавить текущий hue
+Hue 0 to brak koloru - nie dodaje się go do zestawu.	Hue 0 означает без цвета - в набор он не добавляется.
+Można też przeciągnąć kolor z listy „Kolory”	Можно также перетащить hue из списка «Hues»
+Dodaj pusty kolor	Новый пустой hue
+Tworzy w zestawie nowy kolor bez ID; numer hue nadasz mu później	Создаёт в наборе новый hue без ID; номер назначите позже
+Przypisz do ID…	Назначить на ID…
+Zaznacz nowy kolor w zestawie.	Выберите новый hue в наборе.
+Wpisuje nowy kolor pod wybrany numer hue	Записывает новый hue под выбранный номер
+Losuj z zestawu	Случайный из набора
+Wybiera losowy kolor z zestawu	Выбирает случайный hue из набора
+Usuń kolor z zestawu	Убрать hue из набора
+Kopiuj barwy: 	Копировать оттенки: 
+Dodaj 	Добавить 
+ do zestawu:	 в набор:
+Nowy zestaw…	Новый набор…
+Nie udało się zapisać zestawów.	Не удалось сохранить наборы.
+Nazwa zestawu	Название набора
+Usunąć zestaw \"	Удалить набор \"
+\"? Kolory z numerami zostają na liście „Kolory”; nowe bez ID znikną razem z zestawem.	\"? Hue с номерами останутся в списке «Hues»; новые без ID удалятся вместе с набором.
+Kolor 	Hue 
+ jest w zestawie „	 есть в наборе «
+Za dużo nowych kolorów - przypisz lub usuń któryś.	Слишком много новых hue - назначьте или удалите какой-нибудь.
+Nowy kolor w zestawie. Zrób go w edytorze, potem „Przypisz do ID…”.	Новый hue в наборе. Создайте его в редакторе, затем «Назначить на ID…».
+Zaznacz kolor w zestawie.	Выберите hue в наборе.
+Usunąć 	Удалить 
+? Nie ma jeszcze ID, więc zniknie całkiem.	? У него ещё нет ID, он пропадёт навсегда.
+Zestaw jest pusty.	Набор пуст.
+Kolory	Hues
+Edytor	Редактор
+Ciało	Body
+Numer (np. 1153 lub 0x481) albo nazwa	Номер (напр. 1153 или 0x481) или имя
+Tylko wolne	Только своб.
+Kopiuj	Копировать
+Ctrl+C	Ctrl+C
+Wklej	Вставить
+Ctrl+V - wkleja do wybranego slotu	Ctrl+V - вставляет в выбранный слот
+Przywróć	Вернуть
+Wróć do wersji z pliku	Вернуть версию из файла
+0  brak koloru (podstawowy)	0  без hue (оригинал)
+ (bez ID)  	 (без ID)  
+Nazwa	Имя
+Sposób losowania; obok wybierasz jego typ	Способ случайного подбора; рядом его тип
+LOSUJ   (R)	СЛУЧАЙНО   (R)
+Zablokowane kolory (prawy klik > Zablokuj) zostają	Закрытые замком оттенки (правый щелчок > Замок) не меняются
+Klik = kolor, przeciągnij = zakres, 2× klik = wszystko, prawy = menu (kopiuj, wklej, usuń…).\nLewa strona maluje ciemne miejsca, prawa jasne.	Щелчок = цвет, протяжка = диапазон, 2× щелчок = всё, правый = меню (копия, вставка…).\nЛевая сторона красит тёмные места, правая - светлые.
+Całość	Все
+Zaznacz całą paletę (Ctrl+A)	Выделить всю палитру (Ctrl+A)
+Płynne przejście między skrajnymi kolorami zaznaczenia	Плавный переход между краями выделения
+Odwróć	Обратить
+Zamienia kolejność zaznaczonych	Меняет порядок выделенного на обратный
+Wygładź	Сгладить
+Zmiękcza ostre przejścia	Смягчает резкие переходы
+Cofnij	Отменить
+Ctrl+Z	Ctrl+Z
+Ponów	Повторить
+Ctrl+Y	Ctrl+Y
+Import…	Импорт…
+Z pliku .txt albo z dowolnego obrazka	Из файла .txt или любой картинки
+Eksport…	Экспорт…
+Do .txt albo .png	В .txt или .png
+Gradient na zaznaczonych barwach; strzałka pokazuje, w którą stronę robi się jaśniej	Градиент по выделенным оттенкам; стрелка показывает, где светлее
+W prawo →	Вправо →
+← W lewo	← Влево
+← Na zewn. →	← Наружу →
+→ Do środka ←	→ Внутрь ←
+Wpisz #RRGGBB i naciśnij Enter	Введите #RRGGBB и нажмите Enter
+Kolor wpisz jako #RRGGBB.	Введите цвет в виде #RRGGBB.
+Odcień	Сдвиг тона
+Nasycenie	Насыщенность
+Jasność	Яркость
+Kontrast	Контраст
+Dwuklik = wróć na 0	Двойной щелчок = вернуть 0
+Mężczyzna	Мужчина
+Kobieta	Женщина
+Oryginał	Оригинал
+Przytrzymaj, żeby zobaczyć kolor sprzed zmian	Удерживайте, чтобы увидеть hue до изменений
+Ustawia się samo wg flagi przedmiotu w tiledata; zmiana dotyczy tylko podglądu	Ставится само по флагу предмета в tiledata; изменение влияет только на просмотр
+Koloruj cały strój	Покрасить весь наряд
+Człowiek	Человек
+Elf	Эльф
+Gargulec	Гаргулья
+Postać na paperdollu i w grze: człowiek 400/401, elf 605/606, gargulec 666/667	Персонаж на paperdoll и в игре: человек 400/401, эльф 605/606, гаргулья 666/667
+Animuj	Анимир.
+Klatki animacji na sekundę	Кадров анимации в секунду
+Powiększenie animacji; działa też kółko myszy nad podglądem	Увеличение анимации; работает и колесо мыши над окном просмотра
+Pauza / play	Пауза / пуск
+Podgląd stwora	Вид существа
+Pokazuje kolor na stworze wybranym w zakładce „Ciało”	Показывает hue на существе, выбранном во вкладке «Body»
+Nazwa (np. robe, plate, sword) albo ID przedmiotu:\n0x1F03, 1F03 albo dziesiętnie 7939	Название (напр. robe, plate, sword) или ID предмета:\n0x1F03, 1F03 или десятичный 7939
+Tylko noszone	Только носимые
+Losowy	Случайный
+Losowy przedmiot z listy	Случайный предмет из списка
+Dodaj do stroju	Добавить в наряд
+Ubiera przedmiot w bieżącym hue i zostawia go na postaci	Надевает предмет в текущем hue и оставляет на персонаже
+Rozbierz	Раздеть
+Strój: pusty	Наряд: пусто
+(bez nazwy)	(без названия)
+Edytor czyta UOP bezpośrednio, więc nie musisz niczego konwertować do podglądu. 	Редактор читает UOP напрямую, поэтому для просмотра конвертировать ничего не нужно. 
+To narzędzie jest na wypadek, gdy inny program potrzebuje MUL (lub odwrotnie). 	Этот инструмент нужен, когда другой программе требуется MUL (или наоборот). 
+Wynik zapisuje się do wskazanego folderu, źródła zostają bez zmian.	Результат сохраняется в выбранную папку; исходные файлы не меняются.
+Gumpy: UOP → MUL	Gumps: UOP → MUL
+Gumpy: MUL → UOP	Gumps: MUL → UOP
+Błąd: 	Ошибка: 
+Folder na wynik (inny niż folder klienta)	Папка для результата (не папка клиента)
+Wybierz inny folder niż folder klienta.	Выберите папку, отличную от папки клиента.
+Plik 	Файл 
+ już jest w tym folderze. Nadpisać?	 уже есть в этой папке. Перезаписать?
+W folderze klienta brakuje: 	В папке клиента не хватает: 
+Pracuję…	Выполняется…
+Gotowe: 	Готово: 
+ grafik w 	 изображений в 
+W folderze brakuje: 	В папке не хватает: 
+Nie udało się wczytać klienta:\n	Не удалось загрузить клиент:\n
+Klient: 	Клиент: 
+ slotów hue	 слотов hue
+Masz niezapisane zmiany w 	Есть несохранённые изменения: 
+ hue. Porzucić je?	 hue. Отменить их?
+Nowy kolor najpierw przypisz do ID (zakładka Zestawy kolorów).	Сначала назначьте новому hue ID (вкладка «Наборы hue»).
+Nie ma zmian do zapisania.	Сохранять нечего.
+Zapisać 	Сохранить 
+ zmienionych hue (	 изменённых hue (
+) do:\n	) в:\n
+\n\nNajpierw powstanie kopia zapasowa obok pliku.	\n\nСначала рядом с файлом будет создана резервная копия.
+Zapisano 	Сохранено 
+   |   kopia: 	   |   копия: 
+Zapis się nie udał (czy gra jest wyłączona?):\n	Не удалось сохранить (игра закрыта?):\n
+brak koloru	без hue
+Hue 0 to brak koloru - nie ma czego kopiować.	Hue 0 означает без цвета - копировать нечего.
+Hue 0  •  brak koloru	Hue 0  •  без цвета
+Nowy kolor 	Новый hue 
+  •  bez ID	  •  без ID
+  •  niezapisane	  •  не сохранён
+Ten kolor jest pusty - najpierw go wylosuj albo pomaluj, potem rób wariacje.	Этот hue пуст - сначала заполните его случайно или вручную, затем делайте вариации.
+Baza: #{0:X2}{1:X2}{2:X2} - zmienisz ją próbnikiem.	Основа: #{0:X2}{1:X2}{2:X2} - меняется в палитре.
+  •  z zestawu „	  •  из набора «
+  •  z całej listy (w zestawie za mało hue)	  •  из всего списка (набор мал)
+Krzyżówka potrzebuje w zestawie co najmniej 2 hue (poza edytowanym, nie pustych).\n	Для смеси нужно минимум 2 непустых hue в наборе (кроме редактируемого).\n
+Nie masz wybranego zestawu.	Набор не выбран.
+W zestawie „	В наборе «
+” pasuje: 	» подходит: 
+ Dopóki jest ich mniej, kolory są brane z całej listy.	 Пока их не хватает, hue берутся из всего списка.
+z zestawu	из набора
+z listy	из списка
+Za mało kolorów do krzyżówki.	Мало hue для смешивания.
+Krzyżówka 	Смесь 
+: hue 	: hue 
+Wróć do tego losowania	Вернуться к этому варианту
+Zaznacz przeciągnięciem co najmniej 3 kolory, wtedy gradient połączy skrajne.	Выделите протяжкой минимум 3 цвета; градиент соединит крайние.
+Najpierw skopiuj hue.	Сначала скопируйте hue.
+Paleta z obrazka lub z pliku .hue.txt	Палитра из картинки или файла .hue.txt
+Paleta|*.txt;*.png;*.bmp;*.jpg|Wszystkie|*.*	Палитра|*.txt;*.png;*.bmp;*.jpg|Все файлы|*.*
+Plik ma mniej niż 32 linie.	В файле меньше 32 строк.
+Obrazek jest pusty.	Картинка пуста.
+Import się nie udał:\n	Ошибка импорта:\n
+Paleta tekstowa|*.txt|Obrazek PNG|*.png	Текстовая палитра|*.txt|Картинка PNG|*.png
+Wyeksportowano 	Экспортировано 
+Nie ma przedmiotu o takim ID (najwyższe: 0x	Нет предмета с таким ID (макс.: 0x
+{0}\n0x{1:X4} ({1})   anim {2}   warstwa {3}\n{4}	{0}\n0x{1:X4} ({1})   anim {2}   слой {3}\n{4}
+noszony	носимый
+nie do noszenia	не носимый
+, partial hue	, partial hue
+, normal	, normal
+Do stroju można dodać tylko przedmiot noszony.	В наряд можно добавить только носимые предметы.
+Strój: 	Наряд: 
+Brak tej animacji dla body 	Этой анимации нет для body 
+Ten przedmiot nie jest noszony - zobacz grafikę obok.	Этот предмет не носится - см. изображение рядом.
+Brak animacji w tej akcji: 	Нет анимации в этом действии: 
+Opcje	Опции
+Profile i folder klienta…	Профили и папка клиента…
+Zapisz hues jako…	Сохранить hues как…
+Zapis do innego pliku, oryginał bez zmian	Сохранить в другой файл, оригинал не меняется
+Rozpakuj lub spakuj art i gumpy	Распаковать или упаковать art и gumps
+Zakończ	Выход
+Widok	Вид
+Pomoc	Помощь
+Jak używać	Как пользоваться
+Zapisz do hues.mul	Сохранить в hues.mul
+Ctrl+S. Przed zapisem powstaje kopia zapasowa.	Ctrl+S. Перед сохранением создаётся резервная копия.
+Układ okien	Макет окон
+Nowy układ…	Новый макет…
+Zapisuje obecny układ pod nową nazwą	Сохраняет текущий макет под новым именем
+Resetuj układ	Сбросить макет
+Usuń układ	Удалить макет
+Domyślny	Стандартный
+Wymagane:\n	Обязательно:\n
+•  artLegacyMUL.uop  (albo art.mul + artidx.mul)\n	•  artLegacyMUL.uop  (или art.mul + artidx.mul)\n
+Paperdoll:\n	Paperdoll:\n
+•  gumpartLegacyMUL.uop  (albo Gumpart.mul + Gumpidx.mul)\n	•  gumpartLegacyMUL.uop  (или Gumpart.mul + Gumpidx.mul)\n
+Animacje (jedno lub oba):\n	Анимации (один или оба):\n
+Zalecane, do poprawnego dopasowania grafik:\n	Рекомендуется для точного подбора графики:\n
+ - wybierz profil	 - выберите профиль
+Profile	Профили
+Nowy profil	Создать
+Usuń	Удалить
+Nazwa profilu	Имя профиля
+Folder z Ultima Online  (najedź, aby zobaczyć wymagane pliki)  ⓘ	Папка Ultima Online  (наведите, чтобы увидеть нужные файлы)  ⓘ
+Wskaż folder…	Обзор…
+Otwórz	Открыть
+Anuluj	Отмена
+Skóra postaci	Кожа
+Zapisz jako	Сохранить как
+Zapisz	Сохранить
+Nazwa pliku:	Имя файла:
+Nieprawidłowa nazwa pliku.	Недопустимое имя файла.
+Nadpisać istniejący plik 	Перезаписать существующий файл 
+Nie ma takiego pliku.	Такого файла нет.
+Wybierz folder	Выберите папку
+Nowy folder	Новая папка
+Pulpit	Рабочий стол
+Dokumenty	Документы
+Język	Язык
+Język zmieni się po ponownym uruchomieniu programu.	Язык изменится после перезапуска программы.
+Wskaż folder klienta.	Выберите папку клиента.
+Takiego folderu nie ma.	Такой папки не существует.
+Brakuje: 	Не хватает: 
+✔ Folder wygląda dobrze.	✔ Папка подходит.
+Wskaż folder klienta Ultima Online (z plikiem hues.mul)	Выберите папку клиента Ultima Online (с hues.mul)
+Usunąć profil \"	Удалить профиль \"
+\"? Pliki gry zostają bez zmian.	\"? Файлы игры не затрагиваются.
+Skopiowano barwę 	Скопирован оттенок 
+Skopiowano barwy 	Скопированы оттенки 
+Skopiowano barwy: 	Скопировано оттенков: 
+Najpierw skopiuj barwy.	Сначала скопируйте оттенки.
+Zaznacz przeciągnięciem co najmniej 3 barwy.	Выделите протяжкой минимум 3 оттенка.
+Barwa 	Оттенок 
+Barwy 	Оттенки 
+Wytnij	Вырезать
+Ctrl+X	Ctrl+X
+Wklej na zaznaczenie	Вставить на выделенное
+Wklej od tej barwy	Вставить с этого оттенка
+Ctrl+V	Ctrl+V
+Usuń (czarny)	Удалить (чёрный)
+Del	Del
+W prawo	Вправо
+W lewo	Влево
+Na zewnątrz	Наружу
+Do środka	Внутрь
+Odblokuj	Открыть замок
+Zablokuj (kłódka)	Замок
+To nie jest plik UOP: 	Это не UOP-файл: 
+Nieobsługiwana kompresja UOP (	Неподдерживаемое сжатие UOP (
+Zaproszenie na mój Discord pojawi się wkrótce.	Приглашение в мой Discord скоро появится.
+Skopiowano link: 	Ссылка скопирована: 
+Kliknij, aby dołączyć	Нажмите, чтобы войти
+Sprawdź aktualizacje	Проверить обновления
+Nie udało się sprawdzić aktualizacji:\n	Не удалось проверить обновления:\n
+Masz najnowszą wersję: 	У вас последняя версия: 
+Jest nowa wersja: 	Доступна новая версия: 
+\n\nPobrać ją i uruchomić program ponownie?	\n\nСкачать и перезапустить программу?
+Nie udało się zaktualizować programu:\n	Не удалось обновить:\n
+Aktualizacje|Przy starcie program sprawdza, czy jest nowsza wersja, i pyta, czy ją pobrać. Ręcznie: menu Pomoc.	Обновления|При запуске программа ищет новую версию и спрашивает перед загрузкой. Вручную: меню «Помощь».
+Pomijaj to okno przy starcie	Пропускать это окно при запуске
+Program otworzy od razu ostatnio używany profil. Wyłączysz to w menu Opcje.	Программа сразу откроет последний профиль. Отключается в меню «Опции».
+Pomijaj okno profilu przy starcie	Пропускать окно профиля при запуске
+Po zaznaczeniu program otwiera od razu ostatnio używany profil	Если отмечено, программа сразу открывает последний использованный профиль
+Pomijanie|Zaznacz „Pomijaj to okno przy starcie”, żeby od razu otwierał się ostatni profil. Wyłączysz to w menu Opcje.	Пропуск|Отметьте «Пропускать это окно при запуске», чтобы сразу открывать последний профиль. Отключается в меню «Опции».
+Nic nie zapisano	Ничего не сохранено
+Tak	Да
+Nie	Нет
+✔ Zapisano	✔ Сохранено
+Zmienionych hue: 	Изменено hue: 
+Kopia zapasowa: 	Резервная копия: 
+Otwórz folder	Открыть папку
+Gdzie zapisywać hues.mul	Куда сохранять hues.mul
+Tam, gdzie pliki Ultimy (domyślnie)	К файлам Ultima (по умолчанию)
+W innym folderze:	В другую папку:
+Wskaż folder, w którym ma powstawać hues.mul	Выберите папку, куда сохранять hues.mul
+Wskaż istniejący folder zapisu.	Выберите существующую папку для сохранения.
+Zapis|Wybierz, gdzie ma powstawać hues.mul: przy plikach gry (domyślnie) albo w innym folderze.	Сохранение|Куда писать hues.mul: рядом с файлами игры (по умолчанию) или в другую папку.
+Po zapisie|Okienko pokazuje, gdzie trafił plik, i pozwala otworzyć ten folder.	После сохранения|Окно показывает, куда записан файл, и позволяет открыть эту папку.
+Instrukcja|Ten przycisk w oknie profilu otwiera tę instrukcję. Logo w rogu prowadzi na Discorda.	Руководство|Эта кнопка в окне профиля открывает руководство. Логотип в углу ведёт в Discord.
+Tylko wolne|Zaznacz pole, żeby zobaczyć tylko puste miejsca: czarne i bez nazwy.	Только свободные|Отметьте, чтобы видеть только пустые слоты: чёрные и без названия.
+Import i Eksport|Zapisują barwy wybranego hue do pliku i wczytują je z pliku .txt albo z obrazka.	Импорт и экспорт|Сохраняют выбранный hue в файл и загружают его из .txt или картинки.
+Usuwanie|Nowy kolor bez numeru znika całkowicie. Zwykłe hue zostaje na liście kolorów.	Удаление|Новый hue без номера удаляется навсегда. Hue с номером остаётся в списке.
+Eksportuj obraz|Zapisuje do JPG paperdoll, art albo podgląd w grze, w ustawionej akcji i kierunku.	Экспорт картинки|Сохраняет в JPG paperdoll, art или вид в игре, с текущими действием и направлением.
+Eksportuj obraz…	Экспорт картинки…
+Zapisuje wybrany podgląd do pliku JPG	Сохраняет выбранный вид в файл JPG
+Nie ma czego zapisać.	Сохранять нечего.
+Obraz JPG|*.jpg	Изображение JPG|*.jpg
+Zapisano obraz: 	Картинка сохранена: 
+Nie udało się zapisać obrazu:\n	Не удалось сохранить картинку:\n
+Instrukcja	Руководство
+DOŁĄCZ DO SERWERA!	НА МОЙ СЕРВЕР!
+Dołącz po nowe animacje ubrań oraz sprzętu do UO i więcej!	Заходите в мой Discord за новыми носимыми анимациями UO и не только!
+Przejdź do programu	Перейти к программе
+Uszkodzony plik układu - wczytano domyślny.	Файл макета повреждён - загружен стандартный.
+Nie udało się zapisać układu.	Не удалось сохранить макет.
+Wczytano układ: 	Загружен макет: 
+Nazwa układu	Имя макета
+Układ \"	Макет \"
+\" już istnieje. Nadpisać?	\" уже существует. Перезаписать?
+Utworzono układ: 	Макет создан: 
+Przywrócono domyślne rozmieszczenie.	Восстановлено стандартное расположение.
+Układu domyślnego nie można usunąć (użyj Resetuj).	Стандартный макет нельзя удалить (используйте «Сбросить»).
+Usunąć układ \"	Удалить макет \"

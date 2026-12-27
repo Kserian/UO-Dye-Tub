@@ -7,67 +7,6 @@ using System.Windows.Forms;
 
 namespace HueEditor
 {
-    public class Profile
-    {
-        public string Name, Dir, SaveDir = "";
-        public override string ToString() { return Name; }
-    }
-
-    public static class ProfileStore
-    {
-        public static List<Profile> Load(string file)
-        {
-            var l = new List<Profile>();
-            if (!File.Exists(file)) return l;
-            foreach (var line in File.ReadAllLines(file, Encoding.UTF8))
-            {
-                if (line.Trim().Length == 0) continue;
-                int i = line.IndexOf('|');
-                var p = new Profile();
-                var rest = line.Substring(i + 1).Split('|');
-                p.Dir = rest[0].Trim();
-                if (rest.Length > 1) p.SaveDir = rest[1].Trim();
-                p.Name = i > 0 ? line.Substring(0, i).Trim() : Path.GetFileName(p.Dir.TrimEnd('\\'));
-                l.Add(p);
-            }
-            return l;
-        }
-
-        static string SkipFlag(string file) { return Path.Combine(Path.GetDirectoryName(Path.GetFullPath(file)), "skip-profile.txt"); }
-
-        public static bool Skip(string file) { return File.Exists(SkipFlag(file)); }
-
-        public static void SetSkip(string file, bool skip)
-        {
-            try
-            {
-                if (!skip) File.Delete(SkipFlag(file));
-                else
-                {
-                    Directory.CreateDirectory(Path.GetDirectoryName(SkipFlag(file)));
-                    File.WriteAllText(SkipFlag(file), "1");
-                }
-            }
-            catch (IOException) { }
-            catch (UnauthorizedAccessException) { }
-        }
-
-        public static Profile Startup(string file)
-        {
-            if (!Skip(file)) return null;
-            var list = Load(file);
-            if (list.Count == 0 || !Directory.Exists(list[0].Dir) || UoClient.Missing(list[0].Dir) != null) return null;
-            return list[0];
-        }
-
-        public static void Save(string file, List<Profile> list)
-        {
-            var lines = new List<string>();
-            foreach (var p in list) lines.Add(p.Name + "|" + p.Dir + (p.SaveDir.Length > 0 ? "|" + p.SaveDir : ""));
-            File.WriteAllLines(file, lines.ToArray(), Encoding.UTF8);
-        }
-    }
-
     public class ProfileForm : Form
     {
         static string Required
@@ -128,12 +67,12 @@ namespace HueEditor
             var root = AppDomain.CurrentDomain.BaseDirectory;
             Lab(L.T("Język"), 208, 346);
             var pick = new DarkCombo();
-            pick.Items.AddRange(new object[] { "English", "Polski" });
-            pick.SelectedIndex = L.Saved(root) == "pl" ? 1 : 0;
+            pick.Items.AddRange(L.Names);
+            pick.SelectedIndex = Array.IndexOf(L.Codes, L.Saved(root));
             pick.SetBounds(278, 342, 100, 24);
             pick.SelectionChangeCommitted += delegate
             {
-                var language = pick.SelectedIndex == 1 ? "pl" : "en";
+                var language = L.Codes[pick.SelectedIndex];
                 if (language == L.Saved(root)) return;
                 L.Save(root, language);
                 if (live) { L.Language = language; DialogResult = DialogResult.Retry; }
@@ -241,7 +180,12 @@ namespace HueEditor
             }
             Controls.Add(banner);
 
-            Btn(L.T("Instrukcja"), 514, 140, 94, delegate { using (var help = new HelpForm()) help.ShowDialog(this); });
+            Btn(L.T("Instrukcja"), 514, 140, 94, delegate
+            {
+                using (var help = new HelpForm()) help.ShowDialog(this);
+                var chosen = L.Saved(AppDomain.CurrentDomain.BaseDirectory);
+                if (live && chosen != L.Language) { L.Language = chosen; DialogResult = DialogResult.Retry; }
+            });
 
             var ok = Btn(L.T("Otwórz"), 414, 340, 94, Accept);
             ok.On = true;
@@ -296,15 +240,10 @@ namespace HueEditor
 
         void Browse()
         {
-            using (var d = new FolderBrowserDialog())
-            {
-                d.Description = L.T("Wskaż folder klienta Ultima Online (z plikiem hues.mul)");
-                d.ShowNewFolderButton = false;
-                if (Directory.Exists(dir.Text)) d.SelectedPath = dir.Text;
-                if (d.ShowDialog(this) != DialogResult.OK) return;
-                dir.Text = d.SelectedPath;
-                if (name.Text.Trim().Length == 0) name.Text = Path.GetFileName(d.SelectedPath.TrimEnd('\\'));
-            }
+            var picked = FolderPicker.Ask(this, L.T("Wskaż folder klienta Ultima Online (z plikiem hues.mul)"), dir.Text, false);
+            if (picked == null) return;
+            dir.Text = picked;
+            if (name.Text.Trim().Length == 0) name.Text = Path.GetFileName(picked.TrimEnd('\\'));
         }
 
         void Radio(RadioButton r, string text, int x, int y)
@@ -317,15 +256,11 @@ namespace HueEditor
 
         void BrowseSave()
         {
-            using (var d = new FolderBrowserDialog())
-            {
-                d.Description = L.T("Wskaż folder, w którym ma powstawać hues.mul");
-                var start = saveDir.Text.Trim().Length > 0 ? saveDir.Text : dir.Text;
-                if (Directory.Exists(start)) d.SelectedPath = start;
-                if (d.ShowDialog(this) != DialogResult.OK) return;
-                saveDir.Text = d.SelectedPath;
-                saveState.Text = "";
-            }
+            var start = saveDir.Text.Trim().Length > 0 ? saveDir.Text : dir.Text;
+            var picked = FolderPicker.Ask(this, L.T("Wskaż folder, w którym ma powstawać hues.mul"), start, true);
+            if (picked == null) return;
+            saveDir.Text = picked;
+            saveState.Text = "";
         }
 
         void Delete()

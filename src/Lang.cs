@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Reflection;
+using System.Text;
 
 namespace HueEditor
 {
@@ -11,10 +13,15 @@ namespace HueEditor
 
         static string FilePath(string root) { return Path.Combine(Config.Folder(root), "language.txt"); }
 
+        public static readonly string[] Codes = { "da", "de", "en", "es", "fr", "it", "pl", "pt", "ru", "uk", "zh", "ja" };
+        public static readonly string[] Names = { "Dansk", "Deutsch", "English", "Español", "Français", "Italiano", "Polski", "Português", "Русский", "Українська", "中文", "日本語" };
+        static readonly Dictionary<string, Dictionary<string, string>> tables = new Dictionary<string, Dictionary<string, string>>();
+
         public static string Saved(string root)
         {
             var f = FilePath(root);
-            return File.Exists(f) && File.ReadAllText(f).Trim() == "pl" ? "pl" : "en";
+            var code = File.Exists(f) ? File.ReadAllText(f).Trim() : "";
+            return Array.IndexOf(Codes, code) >= 0 ? code : "en";
         }
 
         public static void Save(string root, string language)
@@ -24,19 +31,55 @@ namespace HueEditor
             catch (UnauthorizedAccessException) { }
         }
 
-        public static string T(string pl)
+        public static IEnumerable<string> Keys { get { return En.Keys; } }
+
+        static Dictionary<string, string> Table(string code)
         {
-            string en;
-            if (Language == "pl") return pl;
-            if (En.TryGetValue(pl, out en)) return en;
-            if (!Missing.Contains(pl)) Missing.Add(pl);
-            return pl;
+            if (code == "en") return En;
+            Dictionary<string, string> table;
+            if (tables.TryGetValue(code, out table)) return table;
+            table = new Dictionary<string, string>();
+            var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("lang." + code + ".txt");
+            if (stream != null)
+                using (var reader = new StreamReader(stream, Encoding.UTF8))
+                {
+                    string line;
+                    while ((line = reader.ReadLine()) != null)
+                    {
+                        int cut = line.IndexOf('\t');
+                        if (cut > 0) table[Unescape(line.Substring(0, cut))] = Unescape(line.Substring(cut + 1));
+                    }
+                }
+            tables[code] = table;
+            return table;
         }
 
-        public static string Show(string text)
+        static string Unescape(string text)
         {
-            string en;
-            return Language != "pl" && En.TryGetValue(text, out en) ? en : text;
+            var result = new StringBuilder();
+            for (int i = 0; i < text.Length; i++)
+            {
+                if (text[i] != '\\' || i + 1 == text.Length) { result.Append(text[i]); continue; }
+                char c = text[++i];
+                result.Append(c == 'n' ? '\n' : c == 't' ? '\t' : c);
+            }
+            return result.ToString();
+        }
+
+        public static string T(string pl)
+        {
+            string text;
+            if (Language == "pl") return pl;
+            if (Table(Language).TryGetValue(pl, out text)) return text;
+            if (!Missing.Contains(pl)) Missing.Add(pl);
+            return En.TryGetValue(pl, out text) ? text : pl;
+        }
+
+        public static string Show(string value)
+        {
+            string text;
+            if (Language == "pl") return value;
+            return Table(Language).TryGetValue(value, out text) || En.TryGetValue(value, out text) ? text : value;
         }
 
         static readonly Dictionary<string, string> En = new Dictionary<string, string>
@@ -489,6 +532,17 @@ namespace HueEditor
             { "Wskaż folder…", "Browse…" },
             { "Otwórz", "Open" },
             { "Anuluj", "Cancel" },
+            { "Skóra postaci", "Skin" },
+            { "Zapisz jako", "Save as" },
+            { "Zapisz", "Save" },
+            { "Nazwa pliku:", "File name:" },
+            { "Nieprawidłowa nazwa pliku.", "Invalid file name." },
+            { "Nadpisać istniejący plik ", "Overwrite the existing file " },
+            { "Nie ma takiego pliku.", "There is no such file." },
+            { "Wybierz folder", "Choose a folder" },
+            { "Nowy folder", "New folder" },
+            { "Pulpit", "Desktop" },
+            { "Dokumenty", "Documents" },
             { "Język", "Language" },
             { "Język zmieni się po ponownym uruchomieniu programu.", "The language will change after you restart the program." },
             { "Wskaż folder klienta.", "Choose the client folder." },

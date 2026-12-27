@@ -1,15 +1,14 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
-using System.Drawing.Imaging;
-using System.Runtime.InteropServices;
 
 namespace HueEditor
 {
-    public class Canvas
+    public partial class Canvas
     {
         public readonly int W, H;
         readonly int[] px;
+        public int[] Pixels { get { return px; } }
         public Canvas(int w, int h) { W = w; H = h; px = new int[w * h]; }
 
         public void Draw(Sprite s, int x, int y, ushort[] hue, bool partial, bool mirror)
@@ -33,15 +32,6 @@ namespace HueEditor
                     px[dy * W + dx] = unchecked((int)0xFF000000) | (r << 3 | r >> 2) << 16 | (g << 3 | g >> 2) << 8 | (b << 3 | b >> 2);
                 }
             }
-        }
-
-        public Bitmap ToBitmap()
-        {
-            var bmp = new Bitmap(W, H, PixelFormat.Format32bppArgb);
-            var d = bmp.LockBits(new Rectangle(0, 0, W, H), ImageLockMode.WriteOnly, PixelFormat.Format32bppArgb);
-            Marshal.Copy(px, 0, d.Scan0, px.Length);
-            bmp.UnlockBits(d);
-            return bmp;
         }
     }
 

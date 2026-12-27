@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> | <b>Polski</b>
+  <a href="README.da.md">Dansk</a> | <a href="README.de.md">Deutsch</a> | <a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <b>Polski</b> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <a href="README.uk.md">Українська</a> | <a href="README.zh.md">中文</a> | <a href="README.ja.md">日本語</a>
 </p>
 
 # UO Dye Tub
@@ -25,7 +25,7 @@ Najnowszą wersję znajdziesz w [Releases](https://github.com/Kserian/UO-Dye-Tub
 - Eksport do JPG: paperdoll, art i podgląd w grze
 - Odczyt plików klienta `.mul` i `.uop`, z konwerterem UOP ↔ MUL
 - Automatyczna kopia zapasowa `hues.mul` przed każdym zapisem
-- Interfejs po angielsku i po polsku
+- Interfejs i instrukcja po angielsku, chińsku, duńsku, francusku, hiszpańsku, japońsku, niemiecku, polsku, portugalsku, rosyjsku, ukraińsku i włosku
 - Autoaktualizacja: przy starcie program sprawdza, czy jest nowsza wersja, i instaluje ją po Twojej zgodzie
 
 ## Wymagania

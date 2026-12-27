@@ -7,44 +7,6 @@ using System.Windows.Forms;
 
 namespace HueEditor
 {
-    public class HueSet
-    {
-        public string Dir, Name;
-        public readonly List<int> Hues = new List<int>();
-        public override string ToString() { return Name; }
-    }
-
-    public static class HueSetStore
-    {
-        public static List<HueSet> Load(string file)
-        {
-            var l = new List<HueSet>();
-            if (!File.Exists(file)) return l;
-            foreach (var line in File.ReadAllLines(file, Encoding.UTF8))
-            {
-                var t = line.Split('|');
-                if (t.Length != 3) continue;
-                var s = new HueSet();
-                s.Dir = t[0]; s.Name = t[1];
-                foreach (var n in t[2].Split(','))
-                {
-                    int v;
-                    if (int.TryParse(n, out v) && v > 0 && !s.Hues.Contains(v - 1)) s.Hues.Add(v - 1);
-                }
-                l.Add(s);
-            }
-            return l;
-        }
-
-        public static void Save(string file, List<HueSet> sets)
-        {
-            var lines = new List<string>();
-            foreach (var s in sets)
-                lines.Add(s.Dir + "|" + s.Name + "|" + string.Join(",", s.Hues.ConvertAll(delegate(int i) { return (i + 1).ToString(); }).ToArray()));
-            File.WriteAllLines(file, lines.ToArray(), Encoding.UTF8);
-        }
-    }
-
     public partial class MainForm
     {
         List<HueSet> allSets = new List<HueSet>();

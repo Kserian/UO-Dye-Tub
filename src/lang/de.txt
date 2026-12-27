@@ -1,0 +1,544 @@
+Numer body (bodyvalue): dziesiętnie 400 albo szesnastkowo 0x190	Body-Wert: dezimal 400 oder hex 0x190
+Brak animacji dla body 	Keine Animation für Body 
+Dowolny	Beliebig
+Drewno	Holz
+Dwukolorowy	Zweifarbig
+Kamień	Stein
+Klejnot	Edelstein
+Kość	Knochen
+Krew	Blut
+Las	Wald
+Lód	Eis
+Metal	Metall
+Morze	Meer
+Mrok	Schatten
+Neon	Neon
+Ogień	Feuer
+Pastel	Pastell
+Popiół	Asche
+Rdza	Rost
+Skóra	Leder
+Światło	Licht
+Tęcza	Regenbogen
+Tkanina	Stoff
+Trucizna	Gift
+Złoto	Gold
+Harmonie	Harmonien
+Krzyżówka dwóch hue	Zwei Hues mischen
+Gradient	Verlauf
+Od mojego koloru	Eigene Farbe
+Połysk i opalizacja	Perle und Glanz
+Wariacja bieżącego	Variation des Hues
+Dowolna	Beliebig
+Dopełniające	Komplementär
+Rozbite dopełniające	Geteilt komplementär
+Sąsiednie	Analog
+Triada	Triade
+Cienie i światła	Schatten und Lichter
+Paski	Streifen
+Płynne mieszanie	Weiche Mischung
+Cienie w innym odcieniu	Getönte Schatten
+Matowy	Matt
+Z połyskiem	Glänzend
+Dwa refleksy	Zwei Glanzlichter
+Jeden refleks	Ein Glanzlicht
+Opalizacja	Schillern
+Delikatna	Dezent
+Tylko jasność i kontrast	Nur Helligkeit und Kontrast
+Tylko nasycenie	Nur Sättigung
+Tylko odcień	Nur Farbton
+Wyraźna	Kräftig
+Chód	Gehen
+Chód z bronią	Gehen (bewaffnet)
+Bieg	Rennen
+Bieg z bronią	Rennen (bewaffnet)
+Stoi	Stehen
+Rozgląda się 1	Umsehen 1
+Rozgląda się 2	Umsehen 2
+Stoi (walka 1H)	Stehen (Kampf, 1H)
+Stoi (walka 2H)	Stehen (Kampf, 2H)
+Atak 1H cięcie	Angriff 1H Hieb
+Atak 1H pchnięcie	Angriff 1H Stich
+Atak 1H z góry	Angriff 1H Schlag
+Atak 2H z góry	Angriff 2H Schlag
+Atak 2H cięcie	Angriff 2H Hieb
+Atak 2H pchnięcie	Angriff 2H Stich
+Chód w trybie walki	Gehen (Kampfmodus)
+Czar (kierunkowy)	Zaubern (gezielt)
+Czar (obszarowy)	Zaubern (Fläche)
+Strzał z łuku	Bogenschuss
+Strzał z kuszy	Armbrustschuss
+Trafiony	Getroffen
+Śmierć (w tył)	Tod (rückwärts)
+Śmierć (w przód)	Tod (vorwärts)
+Konno - stęp	Beritten - Schritt
+Konno - galop	Beritten - Galopp
+Konno - stoi	Beritten - Stehen
+Konno - atak	Beritten - Angriff
+Konno - łuk	Beritten - Bogen
+Konno - kusza	Beritten - Armbrust
+Konno - cios	Beritten - Hieb
+Blok	Blocken
+Cios pięścią	Faustschlag
+Ukłon	Verbeugung
+Salut	Salutieren
+Jedzenie	Essen
+Śmierć 1	Tod 1
+Śmierć 2	Tod 2
+Atak 1	Angriff 1
+Atak 2	Angriff 2
+Atak 3	Angriff 3
+Inne 1	Sonstiges 1
+Inne 2	Sonstiges 2
+Inne 3	Sonstiges 3
+Potknięcie	Stolpern
+Uderzenie w ziemię	Bodenschlag
+Czar	Zaubern
+Trafiony 1	Getroffen 1
+Inne 4	Sonstiges 4
+Trafiony 2	Getroffen 2
+Trafiony 3	Getroffen 3
+Lot	Fliegen
+Lądowanie	Landen
+Śmierć w locie	Tod im Flug
+Je	Fressen
+Czujny	Wachsam
+Kładzie się	Hinlegen
+Akcja 	Aktion 
+Chód (walka)	Gehen (Kampf)
+Stoi (walka)	Stehen (Kampf)
+Postać: body 	Charakter: Body 
+Brak animacji dla tego body.	Keine Animation für diesen Body.
+Typ body 	Body-Typ 
+stwór z UOP	UOP-Kreatur
+H (potwór)	H (Monster)
+L (zwierzę)	L (Tier)
+P (człowiek)	P (Mensch)
+, akcji: 	, Aktionen: 
+Wszystkie warstwy	Alle Layer
+Broń 1H	Einhandwaffe
+Broń 2H / tarcza	Zweihand / Schild
+Buty	Schuhe
+Spodnie	Hose
+Koszula	Hemd
+Hełm / czapka	Helm / Hut
+Rękawice	Handschuhe
+Pierścień	Ring
+Szyja	Hals
+Włosy	Haare
+Pas	Taille
+Zbroja (tors)	Torso (Rüstung)
+Bransoleta	Armreif
+Twarz	Gesicht
+Broda	Bart
+Tunika	Tunika
+Kolczyki	Ohrringe
+Ramiona	Arme
+Płaszcz	Umhang
+Plecak	Rucksack
+Szata / suknia	Robe / Kleid
+Spódnica	Rock
+Nogi (zbroja)	Beine (Rüstung)
+Wierzchowiec	Reittier
+Wszystkie panele zamknięte - otwórz je w menu Widok.	Alle Fenster sind geschlossen - öffne sie im Menü Ansicht.
+Przeciągnij tu panel	Fenster hierher ziehen
+Nieznany węzeł układu: 	Unbekannter Layout-Knoten: 
+Urwany zapis układu.	Das gespeicherte Layout ist abgeschnitten.
+Zła liczba w układzie.	Ungültige Zahl im Layout.
+nowy 	neu 
+Nie udało się zapisać nowych kolorów.	Die neuen Farben konnten nicht gespeichert werden.
+Ten kolor ma już ID: 	Diese Farbe hat schon eine ID: 
+Przypisz do ID hue (1-	Hue-ID zuweisen (1-
+Podaj numer od 1 do 	Gib eine Zahl ein von 1 bis 
+ (albo 0x...).	 (oder 0x...).
+Hue 	Hue 
+) nie jest pusty. Nadpisać go?	) ist nicht leer. Überschreiben?
+Przypisano do hue 	Zugewiesen an Hue 
+. Zapisz do hues.mul (Ctrl+S), żeby trafił do gry.	. In hues.mul speichern (Ctrl+S), damit er ins Spiel kommt.
+Do czego służy program	Was das Programm macht
+UO Dye Tub pozwala tworzyć własne kolory (hue) do Ultimy Online i od razu zobaczyć, jak wyglądają w grze.	Mit UO Dye Tub erstellst du eigene Hues für Ultima Online und siehst sofort, wie sie im Spiel aussehen.
+Krok 1|Wybierz przedmiot (zakładka „Przedmioty”) lub stwora (zakładka „Ciało”) po prawej.	Schritt 1|Wähle rechts ein Item (Tab „Items“) oder eine Kreatur (Tab „Body“).
+Krok 2|Wybierz kolor z listy po lewej.	Schritt 2|Wähle links einen Hue aus der Liste.
+Krok 3|Stwórz go w edytorze na środku: wylosuj albo pomaluj ręcznie.	Schritt 3|Erstelle ihn im Editor in der Mitte: würfeln oder von Hand malen.
+Krok 4|Zobacz podgląd w oknach „Paperdoll&Art” oraz „Podgląd w grze”.	Schritt 4|Prüfe die Vorschau in „Paperdoll&Art“ und „Ingame-Vorschau“.
+Krok 5|Zapisz przyciskiem „Zapisz do hues.mul” albo klawiszami Ctrl+S.	Schritt 5|Speichere mit „In hues.mul speichern“ oder Ctrl+S.
+Pierwsze uruchomienie	Erster Start
+Na początku program pyta, z którego klienta gry ma korzystać.	Beim Start fragt das Programm, welchen Spiel-Client es nutzen soll.
+Profil|Dowolna nazwa i folder z Ultimą Online. Możesz mieć kilka profili.	Profil|Beliebiger Name und dein Ultima-Online-Ordner. Mehrere Profile sind möglich.
+Folder|Po najechaniu myszą na jego opis zobaczysz, jakie pliki muszą w nim być.	Ordner|Halte die Maus über die Beschriftung, um die nötigen Dateien zu sehen.
+Zmiana|Profil przełączysz później w menu Opcje.	Wechseln|Das Profil kannst du später im Menü Optionen wechseln.
+Język|Wybierzesz go w oknie profilu.	Sprache|Wählst du im Profilfenster.
+Lista kolorów	Hue-Liste
+Tu są wszystkie kolory z pliku hues.mul. Kliknij kolor, żeby go obejrzeć i edytować.	Hier sind alle Hues aus hues.mul. Klick einen an, um ihn anzusehen und zu bearbeiten.
+Szukanie|Wpisz numer (1153 lub 0x481) albo część nazwy.	Suche|Gib eine Nummer (1153 oder 0x481) oder einen Teil des Namens ein.
+Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Sternchen|Dieser Hue wurde geändert und ist noch nicht gespeichert.
+Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Eintrag 0|Kein Hue: das Item im Originalaussehen.
+Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Knöpfe|Kopieren und Einfügen übertragen einen ganzen Hue. Zurücksetzen holt die Version aus der Datei.
+Losowanie kolorów	Zufalls-Hues
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Wähle in der ersten Liste die Methode, in der zweiten den Typ, dann klick WÜRFELN oder drück R.
+Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Verlauf|Fertige Stile von dunkel nach hell, z. B. Metall, Holz, Feuer, Gold.
+Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Variation des Hues|Verändert deinen Hue: dezent, kräftig oder nur eine Eigenschaft.
+Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	Eigene Farbe|Wähle eine Farbe im Farbwähler und erhalte passende Schatten und Lichter.
+Harmonie|Łączy kolory, które do siebie pasują, np. dopełniające albo sąsiednie.	Harmonien|Kombiniert passende Farben, z. B. komplementäre oder analoge.
+Krzyżówka dwóch hue|Miesza dwa istniejące kolory, z bieżącego zestawu lub z całej listy.	Zwei Hues mischen|Mischt zwei vorhandene Hues, aus dem aktuellen Set oder der ganzen Liste.
+Połysk i opalizacja|Spokojne tło z jasnymi refleksami albo mieniące się przejścia.	Perle und Glanz|Ruhige Basis mit hellen Glanzlichtern oder schillernde Übergänge.
+Małe paski pod przyciskiem to poprzednie losowania. Kliknij, żeby do któregoś wrócić.	Die kleinen Balken unter dem Knopf sind frühere Würfe. Klick einen an, um zurückzugehen.
+Malowanie ręczne	Von Hand malen
+Kolor składa się z 32 barw. Lewe barwy malują ciemne miejsca przedmiotu, prawe jasne.	Ein Hue hat 32 Farben. Die linken färben die dunklen Teile eines Items, die rechten die hellen.
+Zaznaczanie|Klik wybiera jedną barwę, przeciągnięcie kilka, a dwuklik wszystkie.	Auswählen|Klick wählt eine Farbe, Ziehen mehrere, Doppelklick alle.
+Próbnik|Maluje zaznaczone barwy. Możesz też wpisać kod #RRGGBB i nacisnąć Enter.	Farbwähler|Färbt die ausgewählten Farben. Du kannst auch #RRGGBB eintippen und Enter drücken.
+Suwaki|Zmieniają odcień, nasycenie, jasność i kontrast zaznaczenia.	Regler|Ändern Farbton, Sättigung, Helligkeit und Kontrast der Auswahl.
+Gradient|Robi płynne przejście między pierwszą a ostatnią zaznaczoną barwą.	Verlauf|Weicher Übergang von der ersten zur letzten ausgewählten Farbe.
+Strzałki|Gradient w wybranym kierunku; strzałka pokazuje, gdzie będzie jaśniej.	Pfeile|Verlauf in eine Richtung; der Pfeil zeigt zur helleren Seite.
+Cofnij i Ponów|Działają też jako Ctrl+Z i Ctrl+Y.	Undo und Redo|Auch mit Ctrl+Z und Ctrl+Y.
+Menu pod prawym przyciskiem	Rechtsklick-Menü
+Zaznacz barwy na pasku i kliknij je prawym przyciskiem myszy.	Wähle Farben auf dem Balken aus und klick sie mit rechts an.
+Kopiuj i Wytnij|Zapamiętują zaznaczone barwy (Ctrl+C, Ctrl+X).	Kopieren/Ausschneiden|Merkt sich die ausgewählten Farben (Ctrl+C, Ctrl+X).
+Wklej|Na jedną barwę wkleja od niej w prawo, na zakres rozciąga na całe zaznaczenie (Ctrl+V).	Einfügen|Auf eine Farbe: fügt ab dort nach rechts ein; auf einen Bereich: passt sich an (Ctrl+V).
+Usuń|Zamienia zaznaczone barwy na czarne (Del).	Löschen|Macht die ausgewählten Farben schwarz (Del).
+Kłódka|Chroni barwy, żeby losowanie ich nie zmieniało.	Sperren|Schützt Farben, damit das Würfeln sie nicht ändert.
+Zestawy kolorów	Hue-Sets
+Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Ein Set ist dein eigenes Regal für Hues, z. B. „Metalle“ oder „Eisig“.
+Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Hinzufügen|Per Knopf, durch Ziehen aus der Hue-Liste oder per Rechtsklick.
+Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Leerer Hue|Erstellt einen neuen Hue noch ohne Nummer, so wird nichts überschrieben.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	ID zuweisen|Speichert diesen neuen Hue unter der gewählten Hue-Nummer.
+Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	Zufällig aus Set|Zeigt einen zufälligen Hue aus dem Set.
+Paperdoll&Art	Paperdoll&Art
+Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Vorschau des ausgerüsteten Charakters und des Items allein.
+Postać|Mężczyzna lub kobieta: człowiek, elf albo gargulec.	Charakter|Männlich oder weiblich: Mensch, Elf oder Gargoyle.
+Skóra|Numer koloru ciała.	Haut|Nummer des Haut-Hues.
+Oryginał|Przytrzymaj, żeby zobaczyć kolor sprzed zmian.	Original|Gedrückt halten zeigt den Hue vor deinen Änderungen.
+Normal / Partial hue|Barwi cały przedmiot albo tylko jego szare części. Ustawia się samo.	Normal / Partial hue|Färbt das ganze Item oder nur die grauen Teile. Wird automatisch gesetzt.
+Koloruj cały strój|Nakłada bieżący kolor na wszystko, co postać ma na sobie.	Outfit färben|Wendet den aktuellen Hue auf alles an, was der Charakter trägt.
+Podgląd w grze	Ingame-Vorschau
+Tak postać wygląda w ruchu podczas gry.	So sieht der Charakter im Spiel in Bewegung aus.
+Akcja|Stanie, chodzenie, bieg i inne. Pole „Animuj” włącza ruch.	Aktion|Stehen, Gehen, Rennen und mehr. „Animieren“ schaltet die Bewegung ein.
+FPS i Zoom|Szybkość animacji i powiększenie. Zoom działa też kółkiem myszy.	FPS und Zoom|Tempo und Vergrößerung der Animation. Das Mausrad zoomt auch.
+Kierunki|Osiem strzałek obraca postać, przycisk w środku zatrzymuje i wznawia.	Richtungen|Acht Pfeile drehen den Charakter; der mittlere Knopf pausiert und setzt fort.
+Podgląd stwora|Pokazuje kolor na stworze wybranym w zakładce „Ciało”.	Kreatur-Vorschau|Zeigt den Hue auf der im Tab „Body“ gewählten Kreatur.
+Przedmioty	Items
+Wybierz, na czym chcesz sprawdzić kolor.	Wähle, woran du den Hue ausprobieren willst.
+Szukanie|Nazwa (np. robe) albo ID (0x1F03 lub 7939). Listę zawęzisz też warstwą.	Suche|Name (z. B. robe) oder ID (0x1F03 oder 7939). Auch nach Layer filterbar.
+Losowy|Wybiera przypadkowy przedmiot.	Zufall|Wählt ein zufälliges Item.
+Dodaj do stroju|Zostawia przedmiot na postaci, więc możesz złożyć cały komplet.	Zum Outfit|Behält das Item am Charakter, so baust du ein ganzes Set auf.
+Rozbierz|Zdejmuje wszystko.	Ausziehen|Entfernt alles.
+Stwory	Kreaturen
+Zakładka „Ciało” obok „Przedmiotów” pokazuje miniatury stworów.	Der Tab „Body“ neben „Items“ zeigt Vorschaubilder der Kreaturen.
+Szukanie|Wpisz numer body, np. 400 albo 0x190.	Suche|Gib eine Body-Nummer ein, z. B. 400 oder 0x190.
+Klik|Pokazuje stwora w oknie „Podgląd w grze”.	Klick|Zeigt die Kreatur im Fenster „Ingame-Vorschau“.
+Powrót|Kliknij zakładkę „Przedmioty”, żeby wrócić do postaci.	Zurück|Klick auf den Tab „Items“, um zum Charakter zurückzukehren.
+Układanie okien	Fenster anordnen
+Każdy panel możesz ustawić tam, gdzie Ci wygodnie.	Stell jedes Fenster dorthin, wo es dir passt.
+Przenoszenie|Złap zakładkę: upuść przy krawędzi (obok), na środku (zakładka) lub poza oknem.	Verschieben|Tab greifen und ablegen: am Rand (daneben), in der Mitte (Tab) oder außerhalb.
+Rozmiar|Przeciągnij linię między panelami.	Größe|Zieh an der Linie zwischen den Fenstern.
+Zwijanie|Pociągnij górny lub dolny brzeg panelu; w puste miejsce wrzucisz inny.	Einklappen|Zieh am oberen oder unteren Rand; in den freien Platz passt ein anderes Fenster.
+Menu Widok|Przywraca zamknięte panele i zapisuje układy pod własnymi nazwami.	Menü Ansicht|Öffnet geschlossene Fenster wieder und speichert Layouts unter eigenen Namen.
+Skróty i bezpieczeństwo	Kürzel und Sicherheit
+R|Losuj.	R|Würfeln.
+Ctrl+S|Zapis do hues.mul. Najpierw powstaje kopia zapasowa obok pliku.	Ctrl+S|In hues.mul speichern. Vorher wird neben der Datei ein Backup angelegt.
+Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Rückgängig und wiederholen.
+F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Diese Anleitung. README.exe öffnet sie auch.
+Ustawienia|Leżą w folderze config obok programu.	Einstellungen|Liegen im Ordner config neben dem Programm.
+W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	Im Spiel|Nur Spieler mit derselben hues.mul sehen einen neuen Hue.
+Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File src\\build.ps1	Für Entwickler|Neu bauen: powershell -ExecutionPolicy Bypass -File src\\build.ps1
+ - jak używać	 - Anleitung
+Wstecz	Zurück
+Dalej	Weiter
+Zamknij	Schließen
+Nowy zestaw	Neues Set
+Usuń zestaw	Set löschen
+Dodaj bieżący kolor	Aktuellen Hue dazu
+Hue 0 to brak koloru - nie dodaje się go do zestawu.	Hue 0 heißt keine Farbe - er kommt in kein Set.
+Można też przeciągnąć kolor z listy „Kolory”	Du kannst auch einen Hue aus der Liste „Hues“ ziehen
+Dodaj pusty kolor	Leeren Hue dazu
+Tworzy w zestawie nowy kolor bez ID; numer hue nadasz mu później	Erstellt im Set einen neuen Hue ohne ID; die Nummer gibst du ihm später
+Przypisz do ID…	ID zuweisen…
+Zaznacz nowy kolor w zestawie.	Wähle einen neuen Hue im Set.
+Wpisuje nowy kolor pod wybrany numer hue	Speichert den neuen Hue unter einer gewählten Hue-Nummer
+Losuj z zestawu	Zufällig aus Set
+Wybiera losowy kolor z zestawu	Wählt einen zufälligen Hue aus dem Set
+Usuń kolor z zestawu	Hue aus Set entfernen
+Kopiuj barwy: 	Farben kopieren: 
+Dodaj 	Hinzufügen: 
+ do zestawu:	 zum Set:
+Nowy zestaw…	Neues Set…
+Nie udało się zapisać zestawów.	Die Sets konnten nicht gespeichert werden.
+Nazwa zestawu	Name des Sets
+Usunąć zestaw \"	Set \"
+\"? Kolory z numerami zostają na liście „Kolory”; nowe bez ID znikną razem z zestawem.	\" löschen? Nummerierte Hues bleiben in der Liste „Hues“; neue ohne ID werden mitgelöscht.
+Kolor 	Hue 
+ jest w zestawie „	 ist im Set „
+Za dużo nowych kolorów - przypisz lub usuń któryś.	Zu viele neue Hues - weise einen zu oder lösch einen.
+Nowy kolor w zestawie. Zrób go w edytorze, potem „Przypisz do ID…”.	Neuer Hue im Set. Erstell ihn im Editor, dann „ID zuweisen…“.
+Zaznacz kolor w zestawie.	Wähle einen Hue im Set.
+Usunąć 	Löschen: 
+? Nie ma jeszcze ID, więc zniknie całkiem.	? Er hat noch keine ID und ist dann endgültig weg.
+Zestaw jest pusty.	Das Set ist leer.
+Kolory	Hues
+Edytor	Editor
+Ciało	Body
+Numer (np. 1153 lub 0x481) albo nazwa	Nummer (z. B. 1153 oder 0x481) oder Name
+Tylko wolne	Nur freie
+Kopiuj	Kopieren
+Ctrl+C	Ctrl+C
+Wklej	Einfügen
+Ctrl+V - wkleja do wybranego slotu	Ctrl+V - fügt in den gewählten Slot ein
+Przywróć	Zurücksetzen
+Wróć do wersji z pliku	Zurück zur Version aus der Datei
+0  brak koloru (podstawowy)	0  kein Hue (Original)
+ (bez ID)  	 (ohne ID)  
+Nazwa	Name
+Sposób losowania; obok wybierasz jego typ	Zufallsmethode; daneben wählst du den Typ
+LOSUJ   (R)	WÜRFELN   (R)
+Zablokowane kolory (prawy klik > Zablokuj) zostają	Gesperrte Farben (Rechtsklick > Sperren) bleiben unverändert
+Klik = kolor, przeciągnij = zakres, 2× klik = wszystko, prawy = menu (kopiuj, wklej, usuń…).\nLewa strona maluje ciemne miejsca, prawa jasne.	Klick = Farbe, Ziehen = Bereich, Doppelklick = alle, Rechtsklick = Menü (kopieren, einfügen, löschen…).\nDie linke Seite färbt dunkle Stellen, die rechte helle.
+Całość	Alle
+Zaznacz całą paletę (Ctrl+A)	Ganze Palette auswählen (Ctrl+A)
+Płynne przejście między skrajnymi kolorami zaznaczenia	Weicher Übergang zwischen den beiden Enden der Auswahl
+Odwróć	Umkehren
+Zamienia kolejność zaznaczonych	Kehrt die Reihenfolge der Auswahl um
+Wygładź	Glätten
+Zmiękcza ostre przejścia	Macht harte Kanten weicher
+Cofnij	Undo
+Ctrl+Z	Ctrl+Z
+Ponów	Redo
+Ctrl+Y	Ctrl+Y
+Import…	Import…
+Z pliku .txt albo z dowolnego obrazka	Aus einer .txt-Datei oder einem beliebigen Bild
+Eksport…	Export…
+Do .txt albo .png	Als .txt oder .png
+Gradient na zaznaczonych barwach; strzałka pokazuje, w którą stronę robi się jaśniej	Verlauf über die ausgewählten Farben; der Pfeil zeigt, wohin es heller wird
+W prawo →	Rechts →
+← W lewo	← Links
+← Na zewn. →	← Außen →
+→ Do środka ←	→ Innen ←
+Wpisz #RRGGBB i naciśnij Enter	#RRGGBB eintippen und Enter drücken
+Kolor wpisz jako #RRGGBB.	Gib die Farbe als #RRGGBB ein.
+Odcień	Farbton
+Nasycenie	Sättigung
+Jasność	Helligkeit
+Kontrast	Kontrast
+Dwuklik = wróć na 0	Doppelklick = zurück auf 0
+Mężczyzna	Männlich
+Kobieta	Weiblich
+Oryginał	Original
+Przytrzymaj, żeby zobaczyć kolor sprzed zmian	Gedrückt halten zeigt den Hue vor deinen Änderungen
+Ustawia się samo wg flagi przedmiotu w tiledata; zmiana dotyczy tylko podglądu	Wird aus dem tiledata-Flag des Items gesetzt; eine Änderung wirkt nur auf die Vorschau
+Koloruj cały strój	Outfit färben
+Człowiek	Mensch
+Elf	Elf
+Gargulec	Gargoyle
+Postać na paperdollu i w grze: człowiek 400/401, elf 605/606, gargulec 666/667	Charakter auf Paperdoll und im Spiel: Mensch 400/401, Elf 605/606, Gargoyle 666/667
+Animuj	Bewegen
+Klatki animacji na sekundę	Animationsbilder pro Sekunde
+Powiększenie animacji; działa też kółko myszy nad podglądem	Animations-Zoom; das Mausrad über der Vorschau geht auch
+Pauza / play	Pause / Play
+Podgląd stwora	Kreatur-Vorschau
+Pokazuje kolor na stworze wybranym w zakładce „Ciało”	Zeigt den Hue auf der im Tab „Body“ gewählten Kreatur
+Nazwa (np. robe, plate, sword) albo ID przedmiotu:\n0x1F03, 1F03 albo dziesiętnie 7939	Name (z. B. robe, plate, sword) oder Item-ID:\n0x1F03, 1F03 oder dezimal 7939
+Tylko noszone	Nur tragbare
+Losowy	Zufall
+Losowy przedmiot z listy	Zufälliges Item aus der Liste
+Dodaj do stroju	Zum Outfit
+Ubiera przedmiot w bieżącym hue i zostawia go na postaci	Zieht das Item im aktuellen Hue an und behält es am Charakter
+Rozbierz	Ausziehen
+Strój: pusty	Outfit: leer
+(bez nazwy)	(ohne Namen)
+Edytor czyta UOP bezpośrednio, więc nie musisz niczego konwertować do podglądu. 	Der Editor liest UOP direkt, für die Vorschau muss nichts konvertiert werden. 
+To narzędzie jest na wypadek, gdy inny program potrzebuje MUL (lub odwrotnie). 	Dieses Tool ist für den Fall, dass ein anderes Programm MUL braucht (oder umgekehrt). 
+Wynik zapisuje się do wskazanego folderu, źródła zostają bez zmian.	Die Ausgabe landet im gewählten Ordner; die Quelldateien bleiben unverändert.
+Gumpy: UOP → MUL	Gumps: UOP → MUL
+Gumpy: MUL → UOP	Gumps: MUL → UOP
+Błąd: 	Fehler: 
+Folder na wynik (inny niż folder klienta)	Ausgabeordner (nicht der Client-Ordner)
+Wybierz inny folder niż folder klienta.	Wähle einen anderen Ordner als den Client-Ordner.
+Plik 	Die Datei 
+ już jest w tym folderze. Nadpisać?	 existiert in diesem Ordner bereits. Überschreiben?
+W folderze klienta brakuje: 	Fehlt im Client-Ordner: 
+Pracuję…	Arbeite…
+Gotowe: 	Fertig: 
+ grafik w 	 Grafiken in 
+W folderze brakuje: 	Fehlt im Ordner: 
+Nie udało się wczytać klienta:\n	Client konnte nicht geladen werden:\n
+Klient: 	Client: 
+ slotów hue	 Hue-Slots
+Masz niezapisane zmiany w 	Ungespeicherte Änderungen in 
+ hue. Porzucić je?	 Hue(s). Verwerfen?
+Nowy kolor najpierw przypisz do ID (zakładka Zestawy kolorów).	Weise dem neuen Hue zuerst eine ID zu (Tab Hue-Sets).
+Nie ma zmian do zapisania.	Es gibt nichts zu speichern.
+Zapisać 	Speichern: 
+ zmienionych hue (	 geänderte Hue(s) (
+) do:\n	) nach:\n
+\n\nNajpierw powstanie kopia zapasowa obok pliku.	\n\nVorher wird neben der Datei ein Backup angelegt.
+Zapisano 	Gespeichert: 
+   |   kopia: 	   |   Backup: 
+Zapis się nie udał (czy gra jest wyłączona?):\n	Speichern fehlgeschlagen (ist das Spiel geschlossen?):\n
+brak koloru	kein Hue
+Hue 0 to brak koloru - nie ma czego kopiować.	Hue 0 heißt keine Farbe - es gibt nichts zu kopieren.
+Hue 0  •  brak koloru	Hue 0  •  kein Hue
+Nowy kolor 	Neuer Hue 
+  •  bez ID	  •  ohne ID
+  •  niezapisane	  •  ungespeichert
+Ten kolor jest pusty - najpierw go wylosuj albo pomaluj, potem rób wariacje.	Dieser Hue ist leer - erst würfeln oder bemalen, dann Variationen machen.
+Baza: #{0:X2}{1:X2}{2:X2} - zmienisz ją próbnikiem.	Basis: #{0:X2}{1:X2}{2:X2} - im Farbwähler änderbar.
+  •  z zestawu „	  •  aus Set „
+  •  z całej listy (w zestawie za mało hue)	  •  aus der ganzen Liste (Set zu klein)
+Krzyżówka potrzebuje w zestawie co najmniej 2 hue (poza edytowanym, nie pustych).\n	Zum Mischen braucht das Set mindestens 2 nicht leere Hues (außer dem bearbeiteten).\n
+Nie masz wybranego zestawu.	Kein Set ausgewählt.
+W zestawie „	Im Set „
+” pasuje: 	“ nutzbar: 
+ Dopóki jest ich mniej, kolory są brane z całej listy.	 Solange es zu wenige sind, kommen die Hues aus der ganzen Liste.
+z zestawu	aus dem Set
+z listy	aus der Liste
+Za mało kolorów do krzyżówki.	Nicht genug Hues zum Mischen.
+Krzyżówka 	Gemischt 
+: hue 	: Hue 
+Wróć do tego losowania	Zu diesem Wurf zurück
+Zaznacz przeciągnięciem co najmniej 3 kolory, wtedy gradient połączy skrajne.	Mindestens 3 Farben durch Ziehen auswählen; der Verlauf verbindet dann die beiden Enden.
+Najpierw skopiuj hue.	Kopiere zuerst einen Hue.
+Paleta z obrazka lub z pliku .hue.txt	Palette aus einem Bild oder einer .hue.txt-Datei
+Paleta|*.txt;*.png;*.bmp;*.jpg|Wszystkie|*.*	Palette|*.txt;*.png;*.bmp;*.jpg|Alle Dateien|*.*
+Plik ma mniej niż 32 linie.	Die Datei hat weniger als 32 Zeilen.
+Obrazek jest pusty.	Das Bild ist leer.
+Import się nie udał:\n	Import fehlgeschlagen:\n
+Paleta tekstowa|*.txt|Obrazek PNG|*.png	Textpalette|*.txt|PNG-Bild|*.png
+Wyeksportowano 	Exportiert: 
+Nie ma przedmiotu o takim ID (najwyższe: 0x	Kein Item mit dieser ID (höchste: 0x
+{0}\n0x{1:X4} ({1})   anim {2}   warstwa {3}\n{4}	{0}\n0x{1:X4} ({1})   anim {2}   Layer {3}\n{4}
+noszony	tragbar
+nie do noszenia	nicht tragbar
+, partial hue	, partial hue
+, normal	, normal
+Do stroju można dodać tylko przedmiot noszony.	Nur tragbare Items können zum Outfit hinzugefügt werden.
+Strój: 	Outfit: 
+Brak tej animacji dla body 	Diese Animation fehlt für Body 
+Ten przedmiot nie jest noszony - zobacz grafikę obok.	Dieses Item ist nicht tragbar - siehe die Grafik daneben.
+Brak animacji w tej akcji: 	Keine Animation in dieser Aktion: 
+Opcje	Optionen
+Profile i folder klienta…	Profile und Client-Ordner…
+Zapisz hues jako…	Hues speichern unter…
+Zapis do innego pliku, oryginał bez zmian	In eine andere Datei speichern, Original bleibt unverändert
+Rozpakuj lub spakuj art i gumpy	Art und Gumps entpacken/packen
+Zakończ	Beenden
+Widok	Ansicht
+Pomoc	Hilfe
+Jak używać	Anleitung
+Zapisz do hues.mul	In hues.mul speichern
+Ctrl+S. Przed zapisem powstaje kopia zapasowa.	Ctrl+S. Vor dem Speichern wird ein Backup angelegt.
+Układ okien	Fensterlayout
+Nowy układ…	Neues Layout…
+Zapisuje obecny układ pod nową nazwą	Speichert das aktuelle Layout unter neuem Namen
+Resetuj układ	Layout zurücksetzen
+Usuń układ	Layout löschen
+Domyślny	Standard
+Wymagane:\n	Erforderlich:\n
+•  artLegacyMUL.uop  (albo art.mul + artidx.mul)\n	•  artLegacyMUL.uop  (oder art.mul + artidx.mul)\n
+Paperdoll:\n	Paperdoll:\n
+•  gumpartLegacyMUL.uop  (albo Gumpart.mul + Gumpidx.mul)\n	•  gumpartLegacyMUL.uop  (oder Gumpart.mul + Gumpidx.mul)\n
+Animacje (jedno lub oba):\n	Animationen (eins oder beide):\n
+Zalecane, do poprawnego dopasowania grafik:\n	Empfohlen, für die korrekte Zuordnung der Grafiken:\n
+ - wybierz profil	 - Profil wählen
+Profile	Profile
+Nowy profil	Neues Profil
+Usuń	Löschen
+Nazwa profilu	Profilname
+Folder z Ultima Online  (najedź, aby zobaczyć wymagane pliki)  ⓘ	Ultima-Online-Ordner  (Maus drüber: benötigte Dateien)  ⓘ
+Wskaż folder…	Durchsuchen…
+Otwórz	Öffnen
+Anuluj	Abbrechen
+Skóra postaci	Haut
+Zapisz jako	Speichern unter
+Zapisz	Speichern
+Nazwa pliku:	Dateiname:
+Nieprawidłowa nazwa pliku.	Ungültiger Dateiname.
+Nadpisać istniejący plik 	Vorhandene Datei überschreiben: 
+Nie ma takiego pliku.	Diese Datei gibt es nicht.
+Wybierz folder	Ordner wählen
+Nowy folder	Neuer Ordner
+Pulpit	Desktop
+Dokumenty	Dokumente
+Język	Sprache
+Język zmieni się po ponownym uruchomieniu programu.	Die Sprache ändert sich nach einem Neustart des Programms.
+Wskaż folder klienta.	Wähle den Client-Ordner.
+Takiego folderu nie ma.	Diesen Ordner gibt es nicht.
+Brakuje: 	Fehlt: 
+✔ Folder wygląda dobrze.	✔ Der Ordner sieht gut aus.
+Wskaż folder klienta Ultima Online (z plikiem hues.mul)	Wähle den Ultima-Online-Client-Ordner (mit hues.mul)
+Usunąć profil \"	Profil \"
+\"? Pliki gry zostają bez zmian.	\" löschen? Die Spieldateien bleiben unberührt.
+Skopiowano barwę 	Farbe kopiert: 
+Skopiowano barwy 	Farben kopiert: 
+Skopiowano barwy: 	Kopierte Farben: 
+Najpierw skopiuj barwy.	Kopiere zuerst Farben.
+Zaznacz przeciągnięciem co najmniej 3 barwy.	Mindestens 3 Farben durch Ziehen auswählen.
+Barwa 	Farbe 
+Barwy 	Farben 
+Wytnij	Ausschneiden
+Ctrl+X	Ctrl+X
+Wklej na zaznaczenie	Über Auswahl einfügen
+Wklej od tej barwy	Ab dieser Farbe einfügen
+Ctrl+V	Ctrl+V
+Usuń (czarny)	Löschen (schwarz)
+Del	Del
+W prawo	Rechts
+W lewo	Links
+Na zewnątrz	Nach außen
+Do środka	Nach innen
+Odblokuj	Entsperren
+Zablokuj (kłódka)	Sperren
+To nie jest plik UOP: 	Keine UOP-Datei: 
+Nieobsługiwana kompresja UOP (	Nicht unterstützte UOP-Kompression (
+Zaproszenie na mój Discord pojawi się wkrótce.	Mein Discord-Invite kommt bald.
+Skopiowano link: 	Link kopiert: 
+Kliknij, aby dołączyć	Klick zum Beitreten
+Sprawdź aktualizacje	Nach Updates suchen
+Nie udało się sprawdzić aktualizacji:\n	Updates konnten nicht geprüft werden:\n
+Masz najnowszą wersję: 	Du hast die neueste Version: 
+Jest nowa wersja: 	Neue Version verfügbar: 
+\n\nPobrać ją i uruchomić program ponownie?	\n\nHerunterladen und Programm neu starten?
+Nie udało się zaktualizować programu:\n	Das Update ist fehlgeschlagen:\n
+Aktualizacje|Przy starcie program sprawdza, czy jest nowsza wersja, i pyta, czy ją pobrać. Ręcznie: menu Pomoc.	Updates|Beim Start sucht das Programm nach neuen Versionen und fragt vor dem Download. Manuell: Menü Hilfe.
+Pomijaj to okno przy starcie	Dieses Fenster beim Start überspringen
+Program otworzy od razu ostatnio używany profil. Wyłączysz to w menu Opcje.	Das Programm öffnet direkt das zuletzt genutzte Profil. Abschaltbar im Menü Optionen.
+Pomijaj okno profilu przy starcie	Profilfenster beim Start überspringen
+Po zaznaczeniu program otwiera od razu ostatnio używany profil	Wenn angehakt, öffnet das Programm direkt das zuletzt genutzte Profil
+Pomijanie|Zaznacz „Pomijaj to okno przy starcie”, żeby od razu otwierał się ostatni profil. Wyłączysz to w menu Opcje.	Überspringen|Hake „Dieses Fenster beim Start überspringen“ an, um direkt das letzte Profil zu öffnen. Abschaltbar im Menü Optionen.
+Nic nie zapisano	Nichts gespeichert
+Tak	Ja
+Nie	Nein
+✔ Zapisano	✔ Gespeichert
+Zmienionych hue: 	Geänderte Hues: 
+Kopia zapasowa: 	Backup: 
+Otwórz folder	Ordner öffnen
+Gdzie zapisywać hues.mul	Speicherort für hues.mul
+Tam, gdzie pliki Ultimy (domyślnie)	Bei den Ultima-Dateien (Standard)
+W innym folderze:	In einem anderen Ordner:
+Wskaż folder, w którym ma powstawać hues.mul	Wähle den Ordner, in dem hues.mul gespeichert werden soll
+Wskaż istniejący folder zapisu.	Wähle einen vorhandenen Ordner zum Speichern.
+Zapis|Wybierz, gdzie ma powstawać hues.mul: przy plikach gry (domyślnie) albo w innym folderze.	Speichern|Wähle, wohin hues.mul kommt: zu den Spieldateien (Standard) oder in einen anderen Ordner.
+Po zapisie|Okienko pokazuje, gdzie trafił plik, i pozwala otworzyć ten folder.	Nach dem Speichern|Ein Fenster zeigt, wo die Datei liegt, und kann den Ordner öffnen.
+Instrukcja|Ten przycisk w oknie profilu otwiera tę instrukcję. Logo w rogu prowadzi na Discorda.	Anleitung|Dieser Knopf im Profilfenster öffnet die Anleitung. Das Logo in der Ecke führt zu Discord.
+Tylko wolne|Zaznacz pole, żeby zobaczyć tylko puste miejsca: czarne i bez nazwy.	Nur freie|Haken setzen, um nur leere Slots zu sehen: schwarz und ohne Namen.
+Import i Eksport|Zapisują barwy wybranego hue do pliku i wczytują je z pliku .txt albo z obrazka.	Import und Export|Speichert den gewählten Hue in eine Datei und lädt ihn aus .txt-Datei oder Bild.
+Usuwanie|Nowy kolor bez numeru znika całkowicie. Zwykłe hue zostaje na liście kolorów.	Entfernen|Ein neuer Hue ohne Nummer wird endgültig gelöscht. Ein nummerierter bleibt in der Hue-Liste.
+Eksportuj obraz|Zapisuje do JPG paperdoll, art albo podgląd w grze, w ustawionej akcji i kierunku.	Bild exportieren|Speichert Paperdoll, Art oder Ingame-Vorschau als JPG, in aktueller Aktion und Richtung.
+Eksportuj obraz…	Bild exportieren…
+Zapisuje wybrany podgląd do pliku JPG	Speichert die gewählte Vorschau als JPG-Datei
+Nie ma czego zapisać.	Es gibt nichts zu speichern.
+Obraz JPG|*.jpg	JPG-Bild|*.jpg
+Zapisano obraz: 	Bild gespeichert: 
+Nie udało się zapisać obrazu:\n	Bild konnte nicht gespeichert werden:\n
+Instrukcja	Anleitung
+DOŁĄCZ DO SERWERA!	KOMM AUF MEINEN SERVER!
+Dołącz po nowe animacje ubrań oraz sprzętu do UO i więcej!	Komm in meinen Discord für neue tragbare UO-Animationen und mehr!
+Przejdź do programu	Zum Programm
+Uszkodzony plik układu - wczytano domyślny.	Layout-Datei beschädigt - Standardlayout geladen.
+Nie udało się zapisać układu.	Das Layout konnte nicht gespeichert werden.
+Wczytano układ: 	Layout geladen: 
+Nazwa układu	Name des Layouts
+Układ \"	Das Layout \"
+\" już istnieje. Nadpisać?	\" existiert bereits. Überschreiben?
+Utworzono układ: 	Layout erstellt: 
+Przywrócono domyślne rozmieszczenie.	Standardanordnung wiederhergestellt.
+Układu domyślnego nie można usunąć (użyj Resetuj).	Das Standardlayout kann nicht gelöscht werden (nutze Zurücksetzen).
+Usunąć układ \"	Löschen: Layout \"

@@ -549,31 +549,42 @@ namespace HueEditor
                 using (var f = new HelpForm())
                 {
                     f.Show();
-                    for (int i = 0; i < HelpForm.Slides.Length; i++)
+                    for (int i = 0; i < Guide.Slides.Length; i++)
                     {
                         f.Index = i;
                         f.Refresh();
                         Application.DoEvents();
-                        check(HelpForm.Picture("en." + HelpForm.Slides[i].Image) != null, "angielski zrzut " + HelpForm.Slides[i].Image);
+                        check(HelpForm.Picture("en." + Guide.Slides[i].Image) != null, "angielski zrzut " + Guide.Slides[i].Image);
                         if (i < 2) using (var b = new Bitmap(f.Width, f.Height)) { Shot(f, b); b.Save(Path.Combine(outDir, "en_slide" + i + ".png")); }
                     }
                     f.Close();
                 }
                 check(L.Missing.Count == 0, "brakujące tłumaczenia: " + string.Join(" / ", L.Missing.ToArray()));
+
+                foreach (var code in L.Codes)
+                {
+                    if (code == "en" || code == "pl") continue;
+                    L.Language = code;
+                    L.Missing.Clear();
+                    foreach (var key in L.Keys) L.T(key);
+                    check(L.Missing.Count == 0, "komplet tłumaczeń " + code + ": brakuje " + L.Missing.Count);
+                    foreach (var slide in Guide.Slides)
+                        check(HelpForm.Picture(code + "." + slide.Image) != null, "zrzut " + code + " " + slide.Image);
+                }
                 L.Language = "pl";
 
                 using (var help = new HelpForm())
                 {
                     help.Show();
                     int missing = 0;
-                    for (int i = 0; i < HelpForm.Slides.Length; i++)
+                    for (int i = 0; i < Guide.Slides.Length; i++)
                     {
                         help.Index = i;
                         Application.DoEvents();
-                        using (var img = HelpForm.Picture(HelpForm.Slides[i].Image)) if (img == null) missing++;
+                        using (var img = HelpForm.Picture(Guide.Slides[i].Image)) if (img == null) missing++;
                         using (var b = new Bitmap(help.Width, help.Height)) { Shot(help, b); b.Save(Path.Combine(outDir, "slajd" + (i + 1) + ".png")); }
                     }
-                    check(missing == 0, "prezentacja: " + HelpForm.Slides.Length + " slajdów, brakujących zrzutów " + missing);
+                    check(missing == 0, "prezentacja: " + Guide.Slides.Length + " slajdów, brakujących zrzutów " + missing);
                     help.Close();
                 }
 

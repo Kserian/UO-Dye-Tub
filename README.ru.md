@@ -1,0 +1,45 @@
+<p align="center">
+  <img src="src/welcome.png" alt="UO Dye Tub" width="420">
+</p>
+
+<p align="center">
+  <a href="README.da.md">Dansk</a> | <a href="README.de.md">Deutsch</a> | <a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <a href="README.pl.md">Polski</a> | <a href="README.pt.md">Português</a> | <b>Русский</b> | <a href="README.uk.md">Українська</a> | <a href="README.zh.md">中文</a> | <a href="README.ja.md">日本語</a>
+</p>
+
+# UO Dye Tub
+
+Редактор hue для Ultima Online от Levy. Создавайте свои цвета и смотрите их на paperdoll, на изображениях предметов и на анимированных персонажах, прежде чем записать в `hues.mul`.
+
+![UO Dye Tub](src/help/ru/main.png)
+
+## Скачать
+
+Последняя версия — в [Releases](https://github.com/Kserian/UO-Dye-Tub/releases/latest): скачайте zip, распакуйте и запустите `UO Dye Tub.exe`. Программа сообщит, когда выйдет новая версия.
+
+## Возможности
+
+- Случайный генератор: градиенты, вариации, гармонии, скрещивание и стили блеска
+- Ручная раскраска всех 32 оттенков: градиенты, копирование и вставка, отмена и повтор
+- Предпросмотр на paperdoll, изображении предмета и в анимации как в игре (человек, эльф, гаргулья и существа)
+- Наборы цветов, в том числе новые цвета без ID
+- Экспорт в JPG: paperdoll, art и вид в игре
+- Читает файлы клиента `.mul` и `.uop`, есть конвертер UOP ↔ MUL
+- Автоматическая резервная копия `hues.mul` перед каждым сохранением
+- Интерфейс и руководство на 12 языках
+- Автообновление: при запуске программа проверяет новую версию и устанавливает её с вашего согласия
+
+## Требования
+
+Windows с .NET Framework 4 и ваши собственные файлы клиента Ultima Online.
+
+## Сборка
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File src\build.ps1
+```
+
+SDK не нужен: скрипт использует компилятор C#, входящий в Windows.
+
+## Сообщество
+
+Новые анимации одежды и снаряжения для UO и не только: https://discord.gg/kcmfmftDA2
