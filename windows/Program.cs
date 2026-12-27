@@ -26,6 +26,16 @@ namespace HueEditor
             if (!WelcomeForm.ShowAtStart()) return 0;
             Updater.Clean(folder);
             if (Updater.AtStart()) return 0;
+            if (Changelog.Unseen(root))
+            {
+                using (var news = new ChangelogForm())
+                {
+                    news.StartPosition = FormStartPosition.CenterScreen;
+                    news.ShowInTaskbar = true;
+                    news.ShowDialog();
+                }
+                Changelog.MarkSeen(root);
+            }
             Profile profile = ProfileStore.Startup(Config.Profiles(root));
             if (profile == null && ProfileForm.Choose(Config.Profiles(root), null, true, out profile) != DialogResult.OK) return 0;
             var f = new MainForm();

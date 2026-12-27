@@ -72,9 +72,9 @@ namespace HueEditor
             Window[] dialogs =
             {
                 new WelcomeWindow(), new ProfileWindow(Config.Profiles(work), true), new SavedWindow(2, Path.Combine(work, "hues.mul"), null),
-                new ToolsWindow(""), new HelpWindow()
+                new ToolsWindow(""), new HelpWindow(), new ChangelogWindow()
             };
-            string[] names = { "welcome", "profile", "saved", "tools", "help" };
+            string[] names = { "welcome", "profile", "saved", "tools", "help", "changelog" };
             for (int i = 0; i < dialogs.Length; i++)
             {
                 dialogs[i].Show();
@@ -125,7 +125,7 @@ namespace HueEditor
                 var window = new MainWindow { SettingsFile = Config.Profiles(Path.Combine(work, "lang-" + code)), WindowState = WindowState.Normal, Width = 1500, Height = 880 };
                 window.Show();
                 Check(window.Load(client) == null, code + ": client loaded");
-                Window[] dialogs = { new WelcomeWindow(), new ProfileWindow(Config.Profiles(work), true), new ToolsWindow(""), new HelpWindow() };
+                Window[] dialogs = { new WelcomeWindow(), new ProfileWindow(Config.Profiles(work), true), new ToolsWindow(""), new HelpWindow(), new ChangelogWindow() };
                 foreach (var d in dialogs) { d.Show(); Settle(); }
                 var help = (HelpWindow)dialogs[3];
                 for (int s = 0; s < Guide.Slides.Length; s++) help.Index = s;

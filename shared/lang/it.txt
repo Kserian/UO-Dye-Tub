@@ -546,3 +546,25 @@ Odzyskane	Recuperati
 Pobieranie aktualizacji…	Download dell'aggiornamento…
 Profil \"	Il profilo \"
 Wszystkie	Tutti i file
+Co nowego	Novità
+Okno „Co nowego”: pokazuje się po aktualizacji, a później otworzysz je z okna wyboru profilu.	Finestra «Novità»: appare dopo un aggiornamento e si riapre dalla finestra dei profili.
+Windows: w folderze tylko do odczytu okno powitalne nie wraca już przy każdym starcie.	Windows: in una cartella di sola lettura la finestra di benvenuto non ricompare più a ogni avvio.
+Licencja: program można używać, przerabiać i udostępniać, ale nie wolno go sprzedawać.	Licenza: puoi usare, modificare e condividere il programma, ma non venderlo.
+Bezpieczniejszy zapis: przerwany zapis nie powinien zostawiać uciętego pliku.	Salvataggio più sicuro: un salvataggio interrotto non dovrebbe lasciare un file troncato.
+Nowy kolor przypisany do numeru zostaje do czasu zapisania hues.mul.	Un nuovo colore assegnato a un numero resta finché non salvi hues.mul.
+Nowe kolory spoza zestawów trafiają do zestawu „Odzyskane”.	I nuovi colori senza set finiscono nel set «Recuperati».
+Profile i ustawienia działają też z folderu tylko do odczytu (Windows).	Profili e impostazioni funzionano anche da una cartella di sola lettura (Windows).
+Linux: okna są zablokowane na czas pobierania aktualizacji.	Linux: le finestre sono bloccate durante il download di un aggiornamento.
+Klawisz Delete usuwa kolor z listy zestawu.	Il tasto Canc rimuove un colore dall’elenco del set.
+Program pyta przed nadpisaniem profilu o tej samej nazwie.	Il programma chiede conferma prima di sovrascrivere un profilo con lo stesso nome.
+Poprawki: nieprzetłumaczony filtr plików i błąd przy braku Gumpidx.mul.	Correzioni: un filtro file non tradotto e un errore quando manca Gumpidx.mul.
+Wersja na Linuxa (x64).	Versione per Linux (x64).
+Dwanaście języków.	Dodici lingue.
+Język można zmienić także w oknie instrukcji.	La lingua si può cambiare anche nella finestra della guida.
+Windows: ciemne okna wyboru folderu i plików.	Windows: finestre scure per cartelle e file.
+Aktualizacje są pobierane z repozytorium projektu na GitHubie.	Gli aggiornamenti arrivano dal repository del progetto su GitHub.
+Po aktualizacji okno programu wychodzi na wierzch.	Dopo un aggiornamento la finestra del programma torna in primo piano.
+Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	La richiesta di aggiornamento appare subito dopo la finestra di benvenuto.
+Obsługa plików UOP z kompresją BWT.	Supporto ai file UOP con compressione BWT.
+Program sprawdza, czy jest nowsza wersja.	Il programma controlla se esiste una versione più recente.
+Pierwsza publiczna wersja.	Prima versione pubblica.

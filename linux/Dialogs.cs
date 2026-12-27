@@ -174,6 +174,7 @@ namespace HueEditor
                 var code = L.Saved(Program.Root);
                 if (startup && code != L.Language) { L.Language = code; Close("language"); }
             });
+            var news = Ui.Button(L.T("Co nowego"), async () => await new ChangelogWindow().ShowDialog(this));
             var ok = Ui.Button(L.T("Otwórz"), Accept);
             ok.IsDefault = true;
             Ui.On(ok, true);
@@ -181,7 +182,7 @@ namespace HueEditor
             cancel.IsCancel = true;
 
             var right = Ui.Stack(6,
-                Ui.Label(L.T("Nazwa profilu")), name, folderLabel, Ui.Line("*,120", dir, browse), Ui.Line("*,120", state, help),
+                Ui.Label(L.T("Nazwa profilu")), name, folderLabel, Ui.Line("*,120", dir, browse), Ui.Line("*,120", state, help), Ui.Line("*,120", new Border(), news),
                 Ui.Label(L.T("Gdzie zapisywać hues.mul")), saveSame, saveOther, Ui.Line("*,120", saveDir, saveBrowse), saveState, skip,
                 Ui.Line("Auto,130,*,95,95", Ui.Label(L.T("Język")), language, new Border(), ok, cancel));
             var all = Ui.Line("190,*", left, right);

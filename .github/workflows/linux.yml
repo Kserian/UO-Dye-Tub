@@ -38,6 +38,7 @@ jobs:
           echo "Test|$PWD/fake" > run/config/profiles.ini
           echo 1 > run/config/skip-profile.txt
           echo x > run/config/joined.txt
+          grep -oP 'Version = "\K[0-9.]+' shared/Version.cs > run/config/changelog.txt
           cat > window.sh <<'SH'
           ./run/uo-dye-tub > results/window.log 2>&1 &
           app=$!

@@ -187,6 +187,11 @@ namespace HueEditor
                 if (live && chosen != L.Language) { L.Language = chosen; DialogResult = DialogResult.Retry; }
             });
 
+            Btn(L.T("Co nowego"), 514, 176, 94, delegate
+            {
+                using (var news = new ChangelogForm()) news.ShowDialog(this);
+            });
+
             var ok = Btn(L.T("Otwórz"), 414, 340, 94, Accept);
             ok.On = true;
             var cancel = Btn(L.T("Anuluj"), 514, 340, 94, delegate { DialogResult = DialogResult.Cancel; });

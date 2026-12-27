@@ -546,3 +546,25 @@ Odzyskane	Gendannede
 Pobieranie aktualizacji…	Henter opdateringen…
 Profil \"	Profilen \"
 Wszystkie	Alle filer
+Co nowego	Nyheder
+Okno „Co nowego”: pokazuje się po aktualizacji, a później otworzysz je z okna wyboru profilu.	Vinduet „Nyheder“: vises efter en opdatering og kan senere åbnes fra profilvinduet.
+Windows: w folderze tylko do odczytu okno powitalne nie wraca już przy każdym starcie.	Windows: i en skrivebeskyttet mappe vender velkomstvinduet ikke længere tilbage ved hver start.
+Licencja: program można używać, przerabiać i udostępniać, ale nie wolno go sprzedawać.	Licens: programmet må bruges, ændres og deles, men ikke sælges.
+Bezpieczniejszy zapis: przerwany zapis nie powinien zostawiać uciętego pliku.	Sikrere lagring: en afbrudt lagring bør ikke efterlade en afkortet fil.
+Nowy kolor przypisany do numeru zostaje do czasu zapisania hues.mul.	En ny farve tildelt et nummer bevares, indtil hues.mul gemmes.
+Nowe kolory spoza zestawów trafiają do zestawu „Odzyskane”.	Nye farver uden sæt lægges i sættet „Gendannede“.
+Profile i ustawienia działają też z folderu tylko do odczytu (Windows).	Profiler og indstillinger virker også fra en skrivebeskyttet mappe (Windows).
+Linux: okna są zablokowane na czas pobierania aktualizacji.	Linux: vinduerne er låst, mens en opdatering hentes.
+Klawisz Delete usuwa kolor z listy zestawu.	Delete-tasten fjerner en farve fra sættets liste.
+Program pyta przed nadpisaniem profilu o tej samej nazwie.	Programmet spørger, før en profil med samme navn overskrives.
+Poprawki: nieprzetłumaczony filtr plików i błąd przy braku Gumpidx.mul.	Rettelser: et uoversat filfilter og en fejl, når Gumpidx.mul mangler.
+Wersja na Linuxa (x64).	En Linux-version (x64).
+Dwanaście języków.	Tolv sprog.
+Język można zmienić także w oknie instrukcji.	Sproget kan også skiftes i vejledningsvinduet.
+Windows: ciemne okna wyboru folderu i plików.	Windows: mørke mappe- og fildialoger.
+Aktualizacje są pobierane z repozytorium projektu na GitHubie.	Opdateringer hentes fra projektets repository på GitHub.
+Po aktualizacji okno programu wychodzi na wierzch.	Efter en opdatering kommer programvinduet i forgrunden.
+Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	Spørgsmålet om opdatering vises lige efter velkomstvinduet.
+Obsługa plików UOP z kompresją BWT.	Understøttelse af UOP-filer med BWT-komprimering.
+Program sprawdza, czy jest nowsza wersja.	Programmet tjekker, om der er en nyere version.
+Pierwsza publiczna wersja.	Første offentlige version.

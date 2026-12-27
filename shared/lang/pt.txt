@@ -546,3 +546,25 @@ Odzyskane	Recuperados
 Pobieranie aktualizacji…	A transferir a atualização…
 Profil \"	O perfil \"
 Wszystkie	Todos os ficheiros
+Co nowego	Novidades
+Okno „Co nowego”: pokazuje się po aktualizacji, a później otworzysz je z okna wyboru profilu.	Janela «Novidades»: aparece após uma atualização e pode ser aberta depois na janela de perfis.
+Windows: w folderze tylko do odczytu okno powitalne nie wraca już przy każdym starcie.	Windows: numa pasta só de leitura, a janela de boas-vindas já não volta a cada arranque.
+Licencja: program można używać, przerabiać i udostępniać, ale nie wolno go sprzedawać.	Licença: pode usar, alterar e partilhar o programa, mas não vendê-lo.
+Bezpieczniejszy zapis: przerwany zapis nie powinien zostawiać uciętego pliku.	Gravação mais segura: uma gravação interrompida não deve deixar um ficheiro cortado.
+Nowy kolor przypisany do numeru zostaje do czasu zapisania hues.mul.	Uma cor nova atribuída a um número é mantida até guardar hues.mul.
+Nowe kolory spoza zestawów trafiają do zestawu „Odzyskane”.	As cores novas sem conjunto vão para o conjunto «Recuperadas».
+Profile i ustawienia działają też z folderu tylko do odczytu (Windows).	Os perfis e definições também funcionam numa pasta só de leitura (Windows).
+Linux: okna są zablokowane na czas pobierania aktualizacji.	Linux: as janelas ficam bloqueadas durante a transferência de uma atualização.
+Klawisz Delete usuwa kolor z listy zestawu.	A tecla Delete remove uma cor da lista do conjunto.
+Program pyta przed nadpisaniem profilu o tej samej nazwie.	O programa pergunta antes de substituir um perfil com o mesmo nome.
+Poprawki: nieprzetłumaczony filtr plików i błąd przy braku Gumpidx.mul.	Correções: um filtro de ficheiros por traduzir e um erro quando falta Gumpidx.mul.
+Wersja na Linuxa (x64).	Versão para Linux (x64).
+Dwanaście języków.	Doze idiomas.
+Język można zmienić także w oknie instrukcji.	O idioma também pode ser mudado na janela do guia.
+Windows: ciemne okna wyboru folderu i plików.	Windows: janelas escuras de pastas e ficheiros.
+Aktualizacje są pobierane z repozytorium projektu na GitHubie.	As atualizações vêm do repositório do projeto no GitHub.
+Po aktualizacji okno programu wychodzi na wierzch.	Depois de uma atualização, a janela do programa vem para a frente.
+Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	A pergunta de atualização surge logo após a janela de boas-vindas.
+Obsługa plików UOP z kompresją BWT.	Suporte para ficheiros UOP com compressão BWT.
+Program sprawdza, czy jest nowsza wersja.	O programa verifica se há uma versão mais recente.
+Pierwsza publiczna wersja.	Primeira versão pública.
