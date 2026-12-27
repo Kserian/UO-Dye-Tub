@@ -23,7 +23,8 @@ namespace HueEditor
             Profile profile = ProfileStore.Startup(Config.Profiles(root));
             if (profile == null && ProfileForm.Choose(Config.Profiles(root), null, true, out profile) != DialogResult.OK) return 0;
             var f = new MainForm();
-            f.Shown += delegate { f.OpenProfile(profile); };
+            Updater.Clean(root);
+            f.Shown += delegate { f.OpenProfile(profile); f.CheckUpdates(false); };
             Application.ThreadException += delegate(object s, System.Threading.ThreadExceptionEventArgs e)
             {
                 Msg.Show(L.T("Błąd: ") + e.Exception.Message, "UO Dye Tub", MessageBoxButtons.OK, MessageBoxIcon.Error);

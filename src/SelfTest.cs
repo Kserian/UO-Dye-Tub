@@ -536,6 +536,7 @@ namespace HueEditor
                     f.Randomize();
                     Application.DoEvents();
                     using (var b = new Bitmap(f.Width, f.Height)) { Shot(f, b); b.Save(Path.Combine(outDir, "en_okno.png")); }
+                    f.updating = true;
                     f.Close();
                 }
                 using (var f = new ProfileForm(form.SettingsFile))
@@ -727,6 +728,23 @@ namespace HueEditor
                 }
                 old[0].SaveDir = "";
                 ProfileStore.Save(ini, old);
+                var release = Updater.Parse("{\"tag_name\": \"v9.0.1\", \"assets\": [{\"browser_download_url\": \"https://github.com/" + Updater.Repository + "/releases/download/v9.0.1/a.zip\"}]}");
+                check(release != null && release.Version == "9.0.1" && Updater.Newer(release.Version, App.Version) && !Updater.Newer(App.Version, App.Version), "odczyt informacji o nowej wersji");
+                check(Updater.Parse("{\"tag_name\": \"v9\", \"assets\": [{\"browser_download_url\": \"https://example.com/a.zip\"}]}") == null, "obcy adres aktualizacji jest odrzucany");
+                string packed = Path.Combine(outDir, "upd-src"), installed = Path.Combine(outDir, "upd-dst"), package = Path.Combine(outDir, "upd.zip");
+                if (Directory.Exists(packed)) Directory.Delete(packed, true);
+                if (Directory.Exists(installed)) Directory.Delete(installed, true);
+                if (File.Exists(package)) File.Delete(package);
+                Directory.CreateDirectory(packed);
+                Directory.CreateDirectory(installed);
+                File.WriteAllText(Path.Combine(packed, "UO Dye Tub.exe"), "nowy");
+                File.WriteAllText(Path.Combine(packed, "README.exe"), "nowe");
+                File.WriteAllText(Path.Combine(installed, "UO Dye Tub.exe"), "stary");
+                System.IO.Compression.ZipFile.CreateFromDirectory(packed, package);
+                Updater.Apply(package, Path.Combine(installed, "UO Dye Tub.exe"));
+                check(File.ReadAllText(Path.Combine(installed, "UO Dye Tub.exe")) == "nowy" && File.Exists(Path.Combine(installed, "README.exe")), "aktualizacja podmienia pliki");
+                Updater.Clean(installed);
+                check(Directory.GetFiles(installed, "*.old").Length == 0, "stare pliki są sprzątane");
                 ProfileStore.SetSkip(ini, false);
                 check(ProfileStore.Startup(ini) == null, "bez zaznaczenia okno profilu się pokazuje");
                 ProfileStore.SetSkip(ini, true);

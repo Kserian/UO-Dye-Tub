@@ -109,6 +109,7 @@ namespace HueEditor
                 "Po zapisie|Okienko pokazuje, gdzie trafił plik, i pozwala otworzyć ten folder.",
                 "Ctrl+Z / Ctrl+Y|Cofnij i ponów.",
                 "F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.",
+                "Aktualizacje|Przy starcie program sprawdza, czy jest nowsza wersja, i pyta, czy ją pobrać. Ręcznie: menu Pomoc.",
                 "Ustawienia|Leżą w folderze config obok programu.",
                 "W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.",
                 "Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File src\\build.ps1")

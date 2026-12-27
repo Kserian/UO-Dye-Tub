@@ -278,7 +278,7 @@ namespace HueEditor
 
         void OnClosingCheck(object s, FormClosingEventArgs e)
         {
-            if (!ConfirmDiscard()) e.Cancel = true;
+            if (!updating && !ConfirmDiscard()) e.Cancel = true;
             else SaveWorkspace();
         }
 

@@ -49,10 +49,15 @@ namespace HueEditor
             if (!map.TryGetValue(Hash(name), out e)) return null;
             fs.Position = e.Offset + e.Header;
             var data = ReadFull(fs, e.Flag == 0 ? e.Decomp : e.Comp);
-            if (e.Flag == 0 || e.Comp == e.Decomp) return data;
-            if (e.Flag != 1) throw new InvalidDataException(L.T("Nieobsługiwana kompresja UOP (") + e.Flag + ").");
+            if (e.Flag == 0 || (e.Flag == 1 && e.Comp == e.Decomp)) return data;
+            if (e.Flag != 1 && e.Flag != 3) throw new InvalidDataException(L.T("Nieobsługiwana kompresja UOP (") + e.Flag + ").");
             using (var ds = new DeflateStream(new MemoryStream(data, 2, data.Length - 2), CompressionMode.Decompress))
-                return ReadFull(ds, e.Decomp);
+            {
+                if (e.Flag == 1) return ReadFull(ds, e.Decomp);
+                var packed = new MemoryStream();
+                ds.CopyTo(packed);
+                return Bwt.Decode(packed.ToArray());
+            }
         }
 
         static byte[] ReadFull(Stream s, int len)
