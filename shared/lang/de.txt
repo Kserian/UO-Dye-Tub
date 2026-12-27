@@ -546,3 +546,25 @@ Odzyskane	Wiederhergestellt
 Pobieranie aktualizacji…	Update wird heruntergeladen…
 Profil \"	Profil \"
 Wszystkie	Alle Dateien
+Co nowego	Neuigkeiten
+Okno „Co nowego”: pokazuje się po aktualizacji, a później otworzysz je z okna wyboru profilu.	Fenster „Neuigkeiten“: erscheint nach einem Update und lässt sich später im Profilfenster öffnen.
+Windows: w folderze tylko do odczytu okno powitalne nie wraca już przy każdym starcie.	Windows: In einem schreibgeschützten Ordner erscheint das Willkommensfenster nicht mehr bei jedem Start.
+Licencja: program można używać, przerabiać i udostępniać, ale nie wolno go sprzedawać.	Lizenz: Das Programm darf genutzt, geändert und weitergegeben, aber nicht verkauft werden.
+Bezpieczniejszy zapis: przerwany zapis nie powinien zostawiać uciętego pliku.	Sichereres Speichern: Ein abgebrochener Speichervorgang sollte keine abgeschnittene Datei hinterlassen.
+Nowy kolor przypisany do numeru zostaje do czasu zapisania hues.mul.	Eine neue, einer ID zugewiesene Farbe bleibt erhalten, bis hues.mul gespeichert wird.
+Nowe kolory spoza zestawów trafiają do zestawu „Odzyskane”.	Neue Farben ohne Set kommen in das Set „Wiederhergestellt“.
+Profile i ustawienia działają też z folderu tylko do odczytu (Windows).	Profile und Einstellungen funktionieren auch aus einem schreibgeschützten Ordner (Windows).
+Linux: okna są zablokowane na czas pobierania aktualizacji.	Linux: Fenster sind gesperrt, während ein Update heruntergeladen wird.
+Klawisz Delete usuwa kolor z listy zestawu.	Die Entf-Taste entfernt eine Farbe aus der Set-Liste.
+Program pyta przed nadpisaniem profilu o tej samej nazwie.	Das Programm fragt vor dem Überschreiben eines gleichnamigen Profils.
+Poprawki: nieprzetłumaczony filtr plików i błąd przy braku Gumpidx.mul.	Behoben: ein unübersetzter Dateifilter und ein Fehler bei fehlender Gumpidx.mul.
+Wersja na Linuxa (x64).	Eine Linux-Version (x64).
+Dwanaście języków.	Zwölf Sprachen.
+Język można zmienić także w oknie instrukcji.	Die Sprache lässt sich auch im Anleitungsfenster ändern.
+Windows: ciemne okna wyboru folderu i plików.	Windows: dunkle Ordner- und Dateidialoge.
+Aktualizacje są pobierane z repozytorium projektu na GitHubie.	Updates kommen aus dem Projekt-Repository auf GitHub.
+Po aktualizacji okno programu wychodzi na wierzch.	Nach einem Update kommt das Programmfenster in den Vordergrund.
+Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	Die Update-Frage erscheint direkt nach dem Willkommensfenster.
+Obsługa plików UOP z kompresją BWT.	Unterstützung für UOP-Dateien mit BWT-Kompression.
+Program sprawdza, czy jest nowsza wersja.	Das Programm prüft, ob es eine neuere Version gibt.
+Pierwsza publiczna wersja.	Erste öffentliche Version.

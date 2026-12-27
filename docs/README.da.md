@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Dansk</b> | <a href="README.de.md">Deutsch</a> | <a href="../README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <a href="README.pl.md">Polski</a> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <a href="README.uk.md">Українська</a> | <a href="README.zh.md">中文</a> | <a href="README.ja.md">日本語</a>
+  <b>Dansk</b> | <a href="README.de.md">Deutsch</a> | <a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.it.md">Italiano</a> | <a href="README.pl.md">Polski</a> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <a href="README.uk.md">Українська</a> | <a href="README.zh.md">中文</a> | <a href="README.ja.md">日本語</a>
 </p>
 
 # UO Dye Tub
@@ -54,3 +54,9 @@ dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained tr
 ## Fællesskab
 
 Nye UO-animationer til tøj og udstyr og mere: https://discord.gg/kcmfmftDA2
+
+## Licens
+
+Kildekode: Apache 2.0 med Commons Clause. Du må bruge, ændre og dele den med kreditering af Levy, men ikke sælge den. Logoer og grafik: CC BY-NC-ND 4.0.
+
+[LICENSE](../licenses/LICENSE) · [NOTICE](../licenses/NOTICE) · [THIRD-PARTY-NOTICES](../licenses/THIRD-PARTY-NOTICES.txt)

@@ -38,6 +38,7 @@ jobs:
           echo "Test|$PWD/fake" > run/config/profiles.ini
           echo 1 > run/config/skip-profile.txt
           echo x > run/config/joined.txt
+          grep -oP 'Version = "\K[0-9.]+' shared/Version.cs > run/config/changelog.txt
           cat > window.sh <<'SH'
           ./run/uo-dye-tub > results/window.log 2>&1 &
           app=$!
@@ -59,7 +60,7 @@ jobs:
         run: |
           version=$(grep -oP 'Version = "\K[0-9.]+' shared/Version.cs)
           chmod +x out/uo-dye-tub
-          mkdir package && tar -czf "package/UO-Dye-Tub-linux-x64-v$version.tar.gz" -C out uo-dye-tub
+          mkdir package && tar -czf "package/UO-Dye-Tub-linux-x64-v$version.tar.gz" -C out uo-dye-tub -C .. licenses
       - name: Attach to release
         if: github.event_name == 'release'
         env:

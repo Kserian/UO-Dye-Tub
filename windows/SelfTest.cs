@@ -546,6 +546,16 @@ namespace HueEditor
                     using (var b = new Bitmap(f.Width, f.Height)) { Shot(f, b); b.Save(Path.Combine(outDir, "en_profile.png")); }
                     f.Close();
                 }
+                using (var f = new ChangelogForm())
+                {
+                    f.StartPosition = FormStartPosition.Manual;
+                    f.Location = new Point(0, 0);
+                    f.Show();
+                    Application.DoEvents();
+                    using (var b = new Bitmap(f.Width, f.Height)) { Shot(f, b); b.Save(Path.Combine(outDir, "en_changelog.png")); }
+                    foreach (var entry in Changelog.Entries) check(entry.Text.Length > 0 && !L.Missing.Contains(entry.Lines[0]), "changelog " + entry.Version);
+                    f.Close();
+                }
                 using (var f = new HelpForm())
                 {
                     f.Show();

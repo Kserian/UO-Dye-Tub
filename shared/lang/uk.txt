@@ -546,3 +546,25 @@ Odzyskane	Відновлені
 Pobieranie aktualizacji…	Завантаження оновлення…
 Profil \"	Профіль \"
 Wszystkie	Усі файли
+Co nowego	Що нового
+Okno „Co nowego”: pokazuje się po aktualizacji, a później otworzysz je z okna wyboru profilu.	Вікно «Що нового»: з’являється після оновлення, згодом відкривається з вікна профілю.
+Windows: w folderze tylko do odczytu okno powitalne nie wraca już przy każdym starcie.	Windows: у теці лише для читання вікно привітання більше не з’являється при кожному запуску.
+Licencja: program można używać, przerabiać i udostępniać, ale nie wolno go sprzedawać.	Ліцензія: програму можна використовувати, змінювати й поширювати, але не можна продавати.
+Bezpieczniejszy zapis: przerwany zapis nie powinien zostawiać uciętego pliku.	Надійніше збереження: перерваний запис не повинен залишати обрізаний файл.
+Nowy kolor przypisany do numeru zostaje do czasu zapisania hues.mul.	Новий колір, призначений номеру, зберігається до запису hues.mul.
+Nowe kolory spoza zestawów trafiają do zestawu „Odzyskane”.	Нові кольори без набору потрапляють до набору «Відновлені».
+Profile i ustawienia działają też z folderu tylko do odczytu (Windows).	Профілі та налаштування працюють і з теки лише для читання (Windows).
+Linux: okna są zablokowane na czas pobierania aktualizacji.	Linux: вікна блокуються під час завантаження оновлення.
+Klawisz Delete usuwa kolor z listy zestawu.	Клавіша Delete видаляє колір зі списку набору.
+Program pyta przed nadpisaniem profilu o tej samej nazwie.	Програма запитує перед заміною профілю з такою ж назвою.
+Poprawki: nieprzetłumaczony filtr plików i błąd przy braku Gumpidx.mul.	Виправлено: неперекладений фільтр файлів і помилка за відсутності Gumpidx.mul.
+Wersja na Linuxa (x64).	Версія для Linux (x64).
+Dwanaście języków.	Дванадцять мов.
+Język można zmienić także w oknie instrukcji.	Мову можна змінити й у вікні інструкції.
+Windows: ciemne okna wyboru folderu i plików.	Windows: темні вікна вибору тек і файлів.
+Aktualizacje są pobierane z repozytorium projektu na GitHubie.	Оновлення завантажуються з репозиторію проєкту на GitHub.
+Po aktualizacji okno programu wychodzi na wierzch.	Після оновлення вікно програми виходить на передній план.
+Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	Запит про оновлення з’являється одразу після вікна привітання.
+Obsługa plików UOP z kompresją BWT.	Підтримка файлів UOP зі стисненням BWT.
+Program sprawdza, czy jest nowsza wersja.	Програма перевіряє, чи є новіша версія.
+Pierwsza publiczna wersja.	Перша публічна версія.

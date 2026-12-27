@@ -546,3 +546,25 @@ Odzyskane	已恢复
 Pobieranie aktualizacji…	正在下载更新…
 Profil \"	配置 \"
 Wszystkie	所有文件
+Co nowego	更新内容
+Okno „Co nowego”: pokazuje się po aktualizacji, a później otworzysz je z okna wyboru profilu.	“更新内容”窗口：更新后自动显示，之后可在配置文件窗口中打开。
+Windows: w folderze tylko do odczytu okno powitalne nie wraca już przy każdym starcie.	Windows：在只读文件夹中，欢迎窗口不再每次启动都弹出。
+Licencja: program można używać, przerabiać i udostępniać, ale nie wolno go sprzedawać.	许可证：可以使用、修改和分享本程序，但不得出售。
+Bezpieczniejszy zapis: przerwany zapis nie powinien zostawiać uciętego pliku.	保存更安全：保存中断时不应留下不完整的文件。
+Nowy kolor przypisany do numeru zostaje do czasu zapisania hues.mul.	分配给编号的新颜色会一直保留到保存 hues.mul。
+Nowe kolory spoza zestawów trafiają do zestawu „Odzyskane”.	不属于任何色组的新颜色会放入“已恢复”色组。
+Profile i ustawienia działają też z folderu tylko do odczytu (Windows).	配置文件和设置在只读文件夹中也能使用（Windows）。
+Linux: okna są zablokowane na czas pobierania aktualizacji.	Linux：下载更新期间窗口会被锁定。
+Klawisz Delete usuwa kolor z listy zestawu.	按 Delete 键可从色组列表中移除颜色。
+Program pyta przed nadpisaniem profilu o tej samej nazwie.	覆盖同名配置文件前会先询问。
+Poprawki: nieprzetłumaczony filtr plików i błąd przy braku Gumpidx.mul.	修复：未翻译的文件筛选器，以及缺少 Gumpidx.mul 时的错误。
+Wersja na Linuxa (x64).	Linux 版本（x64）。
+Dwanaście języków.	十二种语言。
+Język można zmienić także w oknie instrukcji.	也可以在指南窗口中切换语言。
+Windows: ciemne okna wyboru folderu i plików.	Windows：文件夹和文件对话框改为深色。
+Aktualizacje są pobierane z repozytorium projektu na GitHubie.	更新从 GitHub 上的项目仓库下载。
+Po aktualizacji okno programu wychodzi na wierzch.	更新后程序窗口会显示在最前面。
+Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	欢迎窗口之后立即询问是否更新。
+Obsługa plików UOP z kompresją BWT.	支持 BWT 压缩的 UOP 文件。
+Program sprawdza, czy jest nowsza wersja.	程序会检查是否有新版本。
+Pierwsza publiczna wersja.	首个公开版本。

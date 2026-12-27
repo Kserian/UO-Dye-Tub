@@ -546,3 +546,25 @@ Odzyskane	Récupérées
 Pobieranie aktualizacji…	Téléchargement de la mise à jour…
 Profil \"	Le profil \"
 Wszystkie	Tous les fichiers
+Co nowego	Nouveautés
+Okno „Co nowego”: pokazuje się po aktualizacji, a później otworzysz je z okna wyboru profilu.	Fenêtre « Nouveautés » : elle s’affiche après une mise à jour et s’ouvre ensuite depuis la fenêtre des profils.
+Windows: w folderze tylko do odczytu okno powitalne nie wraca już przy każdym starcie.	Windows : dans un dossier en lecture seule, la fenêtre de bienvenue ne revient plus à chaque démarrage.
+Licencja: program można używać, przerabiać i udostępniać, ale nie wolno go sprzedawać.	Licence : vous pouvez utiliser, modifier et partager le programme, mais pas le vendre.
+Bezpieczniejszy zapis: przerwany zapis nie powinien zostawiać uciętego pliku.	Enregistrement plus sûr : une écriture interrompue ne devrait pas laisser de fichier tronqué.
+Nowy kolor przypisany do numeru zostaje do czasu zapisania hues.mul.	Une nouvelle couleur attribuée à un numéro est conservée jusqu’à l’enregistrement de hues.mul.
+Nowe kolory spoza zestawów trafiają do zestawu „Odzyskane”.	Les nouvelles couleurs hors ensemble vont dans l’ensemble « Récupérées ».
+Profile i ustawienia działają też z folderu tylko do odczytu (Windows).	Les profils et les réglages fonctionnent aussi depuis un dossier en lecture seule (Windows).
+Linux: okna są zablokowane na czas pobierania aktualizacji.	Linux : les fenêtres sont bloquées pendant le téléchargement d’une mise à jour.
+Klawisz Delete usuwa kolor z listy zestawu.	La touche Suppr retire une couleur de la liste d’un ensemble.
+Program pyta przed nadpisaniem profilu o tej samej nazwie.	Le programme demande confirmation avant d’écraser un profil du même nom.
+Poprawki: nieprzetłumaczony filtr plików i błąd przy braku Gumpidx.mul.	Corrections : un filtre de fichiers non traduit et une erreur en l’absence de Gumpidx.mul.
+Wersja na Linuxa (x64).	Une version Linux (x64).
+Dwanaście języków.	Douze langues.
+Język można zmienić także w oknie instrukcji.	La langue se change aussi dans la fenêtre du guide.
+Windows: ciemne okna wyboru folderu i plików.	Windows : boîtes de dialogue sombres pour les dossiers et fichiers.
+Aktualizacje są pobierane z repozytorium projektu na GitHubie.	Les mises à jour viennent du dépôt du projet sur GitHub.
+Po aktualizacji okno programu wychodzi na wierzch.	Après une mise à jour, la fenêtre du programme passe au premier plan.
+Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	La question de mise à jour apparaît juste après la fenêtre de bienvenue.
+Obsługa plików UOP z kompresją BWT.	Prise en charge des fichiers UOP compressés en BWT.
+Program sprawdza, czy jest nowsza wersja.	Le programme vérifie si une version plus récente existe.
+Pierwsza publiczna wersja.	Première version publique.

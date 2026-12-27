@@ -546,3 +546,25 @@ Odzyskane	復元済み
 Pobieranie aktualizacji…	アップデートをダウンロード中…
 Profil \"	プロファイル \"
 Wszystkie	すべてのファイル
+Co nowego	更新情報
+Okno „Co nowego”: pokazuje się po aktualizacji, a później otworzysz je z okna wyboru profilu.	「更新情報」ウィンドウ：更新後に表示され、あとからプロファイル画面で開けます。
+Windows: w folderze tylko do odczytu okno powitalne nie wraca już przy każdym starcie.	Windows：読み取り専用フォルダーでも、起動のたびにようこそ画面が出ることはなくなりました。
+Licencja: program można używać, przerabiać i udostępniać, ale nie wolno go sprzedawać.	ライセンス：利用・改変・共有はできますが、販売はできません。
+Bezpieczniejszy zapis: przerwany zapis nie powinien zostawiać uciętego pliku.	より安全な保存：保存が中断しても、途中で切れたファイルは残らないはずです。
+Nowy kolor przypisany do numeru zostaje do czasu zapisania hues.mul.	IDに割り当てた新しい色は、hues.mul を保存するまで保持されます。
+Nowe kolory spoza zestawów trafiają do zestawu „Odzyskane”.	どのセットにもない新しい色は「復元」セットに入ります。
+Profile i ustawienia działają też z folderu tylko do odczytu (Windows).	プロファイルと設定は読み取り専用フォルダーからでも使えます（Windows）。
+Linux: okna są zablokowane na czas pobierania aktualizacji.	Linux：更新のダウンロード中はウィンドウがロックされます。
+Klawisz Delete usuwa kolor z listy zestawu.	Delete キーでセットの一覧から色を削除できます。
+Program pyta przed nadpisaniem profilu o tej samej nazwie.	同じ名前のプロファイルを上書きする前に確認します。
+Poprawki: nieprzetłumaczony filtr plików i błąd przy braku Gumpidx.mul.	修正：未翻訳のファイルフィルターと、Gumpidx.mul がないときのエラー。
+Wersja na Linuxa (x64).	Linux版（x64）。
+Dwanaście języków.	12の言語。
+Język można zmienić także w oknie instrukcji.	ガイド画面でも言語を変更できます。
+Windows: ciemne okna wyboru folderu i plików.	Windows：フォルダーとファイルの選択画面がダークテーマに。
+Aktualizacje są pobierane z repozytorium projektu na GitHubie.	更新は GitHub のプロジェクトリポジトリから取得します。
+Po aktualizacji okno programu wychodzi na wierzch.	更新後、プログラムのウィンドウが最前面に表示されます。
+Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	更新の確認はようこそ画面の直後に表示されます。
+Obsługa plików UOP z kompresją BWT.	BWT圧縮の UOP ファイルに対応。
+Program sprawdza, czy jest nowsza wersja.	新しいバージョンがあるか確認します。
+Pierwsza publiczna wersja.	最初の公開版。

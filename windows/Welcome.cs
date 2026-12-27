@@ -13,7 +13,7 @@ namespace HueEditor
         public static bool HasLink { get { return App.Discord.StartsWith("https://"); } }
         public static string Line { get { return HasLink ? L.T("Dołącz po nowe animacje ubrań oraz sprzętu do UO i więcej!") : L.T("Zaproszenie na mój Discord pojawi się wkrótce."); } }
 
-        static string JoinedFlag { get { return Path.Combine(Config.Folder(AppDomain.CurrentDomain.BaseDirectory), "joined.txt"); } }
+        static string JoinedFlag { get { return Path.Combine(Config.Folder(Program.Root), "joined.txt"); } }
         public static bool Joined { get { return File.Exists(JoinedFlag); } }
 
         static void RememberJoined()

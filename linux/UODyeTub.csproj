@@ -13,7 +13,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="*.cs" />
-    <Compile Include="..\shared\Bwt.cs;..\shared\Colors.cs;..\shared\Config.cs;..\shared\Convert.cs;..\shared\Data.cs;..\shared\DraftStore.cs;..\shared\Files.cs;..\shared\Guide.cs;..\shared\Lang.cs;..\shared\Render.cs;..\shared\Uo.cs;..\shared\Variations.cs;..\shared\Version.cs" />
+    <Compile Include="..\shared\Bwt.cs;..\shared\Changelog.cs;..\shared\Colors.cs;..\shared\Config.cs;..\shared\Convert.cs;..\shared\Data.cs;..\shared\DraftStore.cs;..\shared\Files.cs;..\shared\Guide.cs;..\shared\Lang.cs;..\shared\Render.cs;..\shared\Uo.cs;..\shared\Variations.cs;..\shared\Version.cs" />
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="..\shared\lang\*.txt" LogicalName="lang.%(Filename)%(Extension)" />
