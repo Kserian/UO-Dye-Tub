@@ -182,7 +182,9 @@ select.addEventListener("change", function () {
 });
 var saved = null;
 try { saved = localStorage.getItem("language"); } catch (e) { }
-show(texts.hasOwnProperty(saved) ? saved : "en");
+var preferred = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; })
+  .filter(function (l) { return texts.hasOwnProperty(l); })[0];
+show(texts.hasOwnProperty(saved) ? saved : preferred || "en");
 function counted(total) {
   if (!total) return;
   document.getElementById("total").textContent = total;
