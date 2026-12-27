@@ -41,9 +41,10 @@ option{text-align:left}
 h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 h2{margin:0 0 12px;font-size:var(--title);font-weight:600;line-height:1.2}
 p{margin:0}
-.intro{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:24px 8%;text-align:center;font-size:clamp(var(--title),1.7vw,24px);line-height:1.6;color:#fff;text-shadow:0 1px 3px #000,0 0 14px #000;background:radial-gradient(75% 90% at 100% 0%,rgba(122,75,208,.5),transparent 65%),radial-gradient(75% 90% at 0% 100%,rgba(31,168,190,.4),transparent 65%),radial-gradient(ellipse 68% 66% at 50% 50%,rgba(14,14,17,.35) 0%,rgba(19,19,23,.6) 45%,rgba(23,23,27,.92) 80%,#17171b 100%);opacity:0;transition:opacity .7s ease-in-out}
+.intro{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:24px 8%;text-align:center;font-size:clamp(var(--title),1.7vw,24px);line-height:1.6;color:#fff;text-shadow:0 1px 3px #000,0 0 14px #000;opacity:0;transition:opacity .7s ease-in-out}
 .intro.on{opacity:1}
-.stage #cover{object-fit:cover;filter:brightness(.3)}
+.stage #cover{object-fit:cover;filter:brightness(.42);-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 25%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 25%,transparent 100%)}
+.stage.home{background:transparent;border-color:transparent;box-shadow:none}
 .stage #cover.on{opacity:1}
 .button{width:100%;max-width:210px;display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.35;margin-bottom:10px;padding:7px 10px;border-radius:14px;border:1px solid #4a4a55;background:#2a2a31;color:#fff;text-decoration:none;font-size:var(--text);font-weight:600}
 .button small{font-weight:400;font-size:var(--small);white-space:nowrap;color:#b9b9c2}
@@ -103,7 +104,7 @@ footer p{display:inline;margin:0 4px}
 <section class="view">
 <h1>UO Dye Tub</h1>
 <div class="show" id="show" tabindex="0">
-<a class="stage" id="full"><img class="on" id="cover" src="shots/en/main.png" alt=""><p class="intro on" id="intro" data-key="lead">A hue editor for Ultima Online. Make your own hues and see them on a paperdoll, on item art and on animated characters before writing them to hues.mul.</p><img id="shot" src="shots/en/main.png" alt=""></a>
+<a class="stage home" id="full"><img class="on" id="cover" src="shots/en/main.png" alt=""><p class="intro on" id="intro" data-key="lead">A hue editor for Ultima Online. Make your own hues and see them on a paperdoll, on item art and on animated characters before writing them to hues.mul.</p><img id="shot" src="shots/en/main.png" alt=""></a>
 <div class="bar">
 <button type="button" class="arrow" id="prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
 <div class="caption" id="caption"><strong id="title"></strong><span id="text"></span></div>
@@ -157,6 +158,7 @@ function go(i) {
   var full = document.getElementById("full");
   document.getElementById("intro").classList.toggle("on", !images[index]);
   document.getElementById("cover").classList.toggle("on", !images[index]);
+  full.classList.toggle("home", !images[index]);
   if (images[index]) {
     picture(path, slide[0]);
     full.dataset.src = path; full.tabIndex = 0; full.setAttribute("role", "link"); full.style.cursor = "pointer";
