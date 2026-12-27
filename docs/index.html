@@ -29,8 +29,22 @@ p{margin:0 0 24px}
 .button.yours{border-color:transparent;background:linear-gradient(100deg,#2f7fd0,#6a4fd0,#b23fb0) border-box}
 .button.yours small{color:#eef}
 .help{display:inline-block;margin-top:6px;font-size:14px;color:#9db4ff;text-decoration:none}
-.stage{display:flex;align-items:center;justify-content:center;aspect-ratio:1920/1048;border-radius:12px;border:1px solid #3a3a44;background:#0e0e11;box-shadow:0 30px 70px rgba(0,0,0,.6);overflow:hidden}
-.stage img{display:block;max-width:100%;max-height:100%}
+.stage{position:relative;display:block;aspect-ratio:1920/1048;border-radius:12px;border:1px solid #3a3a44;background:#0e0e11;box-shadow:0 30px 70px rgba(0,0,0,.6);overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:scale-down;opacity:0;transform:scale(1.025);filter:blur(6px);transition:opacity .8s ease,transform 1.1s cubic-bezier(.2,.7,.2,1),filter .8s ease}
+.stage img.on{opacity:1;transform:none;filter:none}
+.caption strong,.caption span{transition:opacity .35s ease,transform .5s cubic-bezier(.2,.7,.2,1)}
+.caption.out strong,.caption.out span{opacity:0;transform:translateY(8px);transition-duration:.2s}
+.icon,.button,.arrow,select,.help{transition:transform .3s cubic-bezier(.2,.7,.2,1),border-color .3s ease,color .3s ease,box-shadow .3s ease,filter .3s ease}
+.icon:hover,.button:hover,.arrow:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.45)}
+.button.yours:hover{filter:brightness(1.12);box-shadow:0 10px 26px rgba(106,79,208,.5)}
+.help:hover{transform:translateX(3px)}
+.dots button{transition:width .45s cubic-bezier(.2,.7,.2,1),background-color .45s ease}
+header,main>section,footer{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+main>section:nth-child(1){animation-delay:.1s}
+main>section:nth-child(2){animation-delay:.2s}
+footer{animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .bar{display:flex;align-items:flex-start;gap:14px;margin-top:16px}
 .caption{flex:1;min-height:5em;text-align:center;font-size:15px;color:#c6c6ce}
 .caption strong{display:block;font-size:18px;color:#fff}
@@ -38,7 +52,7 @@ p{margin:0 0 24px}
 .arrow:hover,.arrow:focus-visible{border-color:#a3a3b4}
 .dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:6px}
 .dots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:#4a4a55;cursor:pointer}
-.dots button[aria-current="true"]{background:#8f7cf0}
+.dots button[aria-current="true"]{width:28px;border-radius:5px;background:#8f7cf0}
 footer{padding:0 20px 28px;font-size:13px;color:#8d8d97;text-align:center}
 footer p{margin:4px auto;max-width:760px}
 @media (max-width:700px){header{flex-direction:column}main{grid-template-columns:minmax(0,1fr);gap:40px}}
@@ -64,10 +78,10 @@ footer p{margin:4px auto;max-width:760px}
 <h1>UO Dye Tub</h1>
 <p class="lead" data-key="lead">A hue editor for Ultima Online. Make your own hues and see them on a paperdoll, on item art and on animated characters before writing them to hues.mul.</p>
 <div class="show" id="show" tabindex="0">
-<a class="stage" id="full" target="_blank" rel="noopener"><img id="shot" src="shots/en/main.png" alt=""></a>
+<a class="stage" id="full" target="_blank" rel="noopener"><img id="shot" class="on" src="shots/en/main.png" alt=""></a>
 <div class="bar">
 <button type="button" class="arrow" id="prev">‹</button>
-<div class="caption"><strong id="title"></strong><span id="text"></span></div>
+<div class="caption" id="caption"><strong id="title"></strong><span id="text"></span></div>
 <button type="button" class="arrow" id="next">›</button>
 </div>
 <div class="dots" id="dots"></div>
@@ -91,14 +105,45 @@ var dots = images.map(function (name, i) {
   return dot;
 });
 var box = document.getElementById("show");
+var wanted = "shots/en/main.png", swap = 0;
+function picture(path, alt) {
+  var old = document.getElementById("shot");
+  old.alt = alt;
+  if (path === wanted) return;
+  wanted = path;
+  var next = new Image();
+  next.alt = alt;
+  next.onload = function () {
+    if (path !== wanted) return;
+    var current = document.getElementById("shot");
+    current.removeAttribute("id");
+    current.classList.remove("on");
+    next.id = "shot";
+    current.parentNode.appendChild(next);
+    next.getBoundingClientRect();
+    next.classList.add("on");
+    setTimeout(function () { current.remove(); }, 900);
+  };
+  next.src = path;
+}
+function caption(title, text) {
+  var panel = document.getElementById("caption"), head = document.getElementById("title");
+  function write() {
+    head.textContent = title;
+    document.getElementById("text").textContent = text;
+    panel.classList.remove("out");
+  }
+  clearTimeout(swap);
+  if (!head.textContent) return write();
+  panel.classList.add("out");
+  swap = setTimeout(write, 200);
+}
 function go(i) {
   index = (i + images.length) % images.length;
   var code = document.documentElement.lang, slide = slides[code][index], path = "shots/" + code + "/" + images[index];
-  document.getElementById("shot").src = path;
-  document.getElementById("shot").alt = slide[0];
+  picture(path, slide[0]);
   document.getElementById("full").href = path;
-  document.getElementById("title").textContent = slide[0];
-  document.getElementById("text").textContent = slide[1];
+  caption(slide[0], slide[1]);
   dots.forEach(function (dot, n) {
     dot.setAttribute("aria-current", n === index);
     dot.setAttribute("aria-label", slides[code][n][0]);
