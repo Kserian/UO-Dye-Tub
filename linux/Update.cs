@@ -82,12 +82,9 @@ namespace HueEditor
 
         public static void Clean(string folder)
         {
-            foreach (var old in Directory.GetFiles(folder, "*.old"))
-            {
-                try { File.Delete(old); }
-                catch (IOException) { }
-                catch (UnauthorizedAccessException) { }
-            }
+            try { File.Delete(Path.Combine(folder, Program + ".old")); }
+            catch (IOException) { }
+            catch (UnauthorizedAccessException) { }
         }
 
         public static async Task<bool> AtStart(Window owner)
@@ -110,9 +107,9 @@ namespace HueEditor
             {
                 var archive = Path.Combine(Path.GetTempPath(), "uo-dye-tub-" + info.Version + ".tar.gz");
                 using (var web = Client(TimeSpan.FromMinutes(10))) await File.WriteAllBytesAsync(archive, await web.GetByteArrayAsync(info.Url));
-                Apply(archive, HueEditor.Program.Root);
+                Apply(archive, HueEditor.Program.Folder);
                 File.Delete(archive);
-                using (Process.Start(Path.Combine(HueEditor.Program.Root, Program))) { }
+                using (Process.Start(Path.Combine(HueEditor.Program.Folder, Program))) { }
                 return true;
             }
             catch (Exception ex)

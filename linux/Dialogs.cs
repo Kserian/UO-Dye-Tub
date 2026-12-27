@@ -37,7 +37,7 @@ namespace HueEditor
         static string JoinedFlag { get { return Path.Combine(Config.Folder(Program.Root), "joined.txt"); } }
         public static bool Joined { get { return File.Exists(JoinedFlag); } }
 
-        static async void Join(Window owner)
+        public static async void Join(Window owner)
         {
             if (!Shell.Open(App.Discord))
             {
@@ -132,7 +132,11 @@ namespace HueEditor
             var heading = new TextBlock { Text = L.T("Profile"), FontWeight = FontWeight.SemiBold, FontSize = 14, Margin = new Thickness(0, 0, 0, 4) };
             var leftButtons = Ui.Row(fresh, remove);
             leftButtons.Margin = new Thickness(0, 6, 0, 0);
+            var banner = new Image { Source = Ui.Picture("welcome.png"), Height = 46, Cursor = new Cursor(StandardCursorType.Hand), IsVisible = Promo.HasLink };
+            banner.PointerPressed += delegate { Promo.Join(this); };
+            ToolTip.SetTip(banner, L.T("Kliknij, aby dołączyć") + " - Discord");
             left.Children.Add(Ui.Dock(heading, Avalonia.Controls.Dock.Top));
+            left.Children.Add(Ui.Dock(banner, Avalonia.Controls.Dock.Top));
             left.Children.Add(Ui.Dock(leftButtons, Avalonia.Controls.Dock.Bottom));
             left.Children.Add(box);
 

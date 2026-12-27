@@ -226,7 +226,7 @@ namespace HueEditor
         public string Save(string target)
         {
             var mod = Modified();
-            bool inPlace = string.Equals(System.IO.Path.GetFullPath(target), System.IO.Path.GetFullPath(Path), StringComparison.OrdinalIgnoreCase);
+            bool inPlace = string.Equals(System.IO.Path.GetFullPath(target), System.IO.Path.GetFullPath(Path), System.IO.Path.DirectorySeparatorChar == '\\' ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal);
             var d = File.ReadAllBytes(Path);
             foreach (int i in mod)
             {

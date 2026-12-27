@@ -14,7 +14,24 @@ namespace HueEditor
 {
     static class Program
     {
-        public static string Root = AppContext.BaseDirectory;
+        public static readonly string Folder = AppContext.BaseDirectory;
+        public static string Root = DataFolder(AppContext.BaseDirectory);
+
+        public static string DataFolder(string folder)
+        {
+            try
+            {
+                var probe = Path.Combine(folder, "." + Guid.NewGuid().ToString("N"));
+                File.WriteAllText(probe, "");
+                File.Delete(probe);
+                return folder;
+            }
+            catch (IOException) { }
+            catch (UnauthorizedAccessException) { }
+            var home = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "uo-dye-tub");
+            Directory.CreateDirectory(home);
+            return home;
+        }
         public static bool HelpOnly;
 
         [STAThread]
@@ -53,13 +70,13 @@ namespace HueEditor
                 if (Program.HelpOnly) desktop.MainWindow = new HelpWindow();
                 else
                 {
-                    Config.Migrate(Program.Root);
                     var main = new MainWindow();
                     desktop.MainWindow = main;
+                    Config.Migrate(Program.Root);
                     Dispatcher.UIThread.UnhandledException += delegate(object s, DispatcherUnhandledExceptionEventArgs e)
                     {
                         e.Handled = true;
-                        var ignored = Ui.Show(main, L.T("Błąd: ") + e.Exception.Message);
+                        var ignored = Ui.Show(desktop.MainWindow, L.T("Błąd: ") + e.Exception.Message);
                     };
                     main.Opened += async delegate { await main.Start(); };
                 }

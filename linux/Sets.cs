@@ -279,7 +279,7 @@ namespace HueEditor
             int id = ParseNumber(text);
             if (id < 1 || id > hues.Real) { Status(L.T("Podaj numer od 1 do ") + hues.Real + L.T(" (albo 0x...).")); return; }
             var target = hues.Hues[id - 1];
-            if (!target.IsFree && !await Ui.Confirm(this, "Hue " + id + " (" + target.Name + L.T(") nie jest pusty. Nadpisać go?"))) return;
+            if (!target.IsFree && !await Ui.Confirm(this, "Hue " + id + " (" + target.Name + L.T(") nie jest pusty. Nadpisać go?"), true)) return;
             Assign(draft, id - 1);
         }
 

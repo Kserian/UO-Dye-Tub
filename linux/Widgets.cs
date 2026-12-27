@@ -46,7 +46,9 @@ namespace HueEditor
         public Color Fill = Colors.Black;
         public Action<int> Wheel;
 
-        public PixelView() { ClipToBounds = true; }
+        public PixelView() { ClipToBounds = true; Focusable = true; }
+
+        protected override void OnPointerPressed(PointerPressedEventArgs e) { Focus(); }
 
         public Canvas Canvas { get { return canvas; } }
 
@@ -112,13 +114,13 @@ namespace HueEditor
     public class PaletteStrip : Control
     {
         public HueEntry Hue;
-        public int SelA, SelB;
+        public int SelA, SelB = 31;
         public readonly bool[] Locked = new bool[32];
         public event Action SelectionChanged;
         public event Action MenuRequested;
         bool dragging;
 
-        public PaletteStrip() { Height = 60; Cursor = new Cursor(StandardCursorType.Hand); }
+        public PaletteStrip() { Height = 60; Focusable = true; Cursor = new Cursor(StandardCursorType.Hand); }
 
         public int Lo { get { return Math.Min(SelA, SelB); } }
         public int Hi { get { return Math.Max(SelA, SelB); } }
@@ -135,6 +137,7 @@ namespace HueEditor
 
         protected override void OnPointerPressed(PointerPressedEventArgs e)
         {
+            Focus();
             int i = At(e.GetPosition(this));
             if (e.GetCurrentPoint(this).Properties.IsRightButtonPressed)
             {
@@ -145,7 +148,7 @@ namespace HueEditor
             else
             {
                 dragging = true;
-                SelA = SelB = i;
+                if (e.KeyModifiers.HasFlag(KeyModifiers.Shift)) SelB = i; else SelA = SelB = i;
                 e.Pointer.Capture(this);
                 Changed();
             }
@@ -193,7 +196,7 @@ namespace HueEditor
         public event Action Picked;
         const double BarWidth = 18, Gap = 6;
 
-        public ColorPicker() { Height = 96; Cursor = new Cursor(StandardCursorType.Cross); }
+        public ColorPicker() { Height = 96; Focusable = true; Cursor = new Cursor(StandardCursorType.Cross); }
 
         public System.Drawing.Color Value { get { return Col.FromHsv(hue, sat, val); } }
 
@@ -222,6 +225,7 @@ namespace HueEditor
 
         protected override void OnPointerPressed(PointerPressedEventArgs e)
         {
+            Focus();
             var p = e.GetPosition(this);
             dragging = p.X <= SquareWidth ? 1 : 2;
             e.Pointer.Capture(this);
@@ -299,12 +303,14 @@ namespace HueEditor
             };
             slider.AddHandler(PointerReleasedEvent, delegate { if (Released != null) Released(); }, Avalonia.Interactivity.RoutingStrategies.Tunnel | Avalonia.Interactivity.RoutingStrategies.Bubble, true);
             slider.KeyUp += delegate { if (Released != null) Released(); };
-            DoubleTapped += delegate
+            AddHandler(PointerPressedEvent, delegate(object s, PointerPressedEventArgs e)
             {
+                if (e.ClickCount != 2) return;
+                e.Handled = true;
                 Value = 0;
                 if (Changing != null) Changing();
                 if (Released != null) Released();
-            };
+            }, Avalonia.Interactivity.RoutingStrategies.Tunnel);
         }
 
         public int Value

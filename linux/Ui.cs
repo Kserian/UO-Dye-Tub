@@ -143,7 +143,9 @@ namespace HueEditor
             return p;
         }
 
-        public static Task<int> Ask(Window owner, string text, params string[] buttons)
+        public static Task<int> Ask(Window owner, string text, params string[] buttons) { return Ask(owner, text, 0, buttons); }
+
+        public static Task<int> Ask(Window owner, string text, int preferred, string[] buttons)
         {
             var w = new Window();
             Setup(w, App.Name, 460, 200);
@@ -156,7 +158,7 @@ namespace HueEditor
                 int pick = i;
                 var b = Button(buttons[i], delegate { w.Close(pick + 1); });
                 b.MinWidth = 90;
-                if (i == 0) { b.IsDefault = true; On(b, true); }
+                if (i == preferred) { b.IsDefault = true; On(b, true); }
                 if (i == buttons.Length - 1) b.IsCancel = true;
                 row.Children.Add(b);
             }
@@ -168,9 +170,9 @@ namespace HueEditor
 
         public static Task Show(Window owner, string text) { return Ask(owner, text, "OK"); }
 
-        public static async Task<bool> Confirm(Window owner, string text)
+        public static async Task<bool> Confirm(Window owner, string text, bool careful = false)
         {
-            return await Ask(owner, text, L.T("Tak"), L.T("Nie")) == 1;
+            return await Ask(owner, text, careful ? 1 : 0, new[] { L.T("Tak"), L.T("Nie") }) == 1;
         }
 
         public static Task<string> Prompt(Window owner, string question, string start)

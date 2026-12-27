@@ -55,6 +55,7 @@ namespace HueEditor
         Point dragStart;
         public event Action<string> TabClicked;
         public event Action Changed;
+        public Func<KeyEventArgs, bool> Shortcut;
 
         public DockHost(Window owner) { this.owner = owner; }
 
@@ -171,7 +172,8 @@ namespace HueEditor
                 if (p.X < 0 || p.Y < 0 || p.X > size.Width || p.Y > size.Height) continue;
                 double rx = p.X / size.Width, ry = p.Y / size.Height;
                 bool floating = floatNodes.ContainsValue(node);
-                int side = floating ? 0 : rx < 0.22 ? 1 : rx > 0.78 ? 2 : ry < 0.22 ? 3 : ry > 0.78 ? 4 : 0;
+                var strip = (node.View as Border)?.Child is DockPanel panel && panel.Children.Count > 0 ? panel.Children[0].Bounds.Height : 0;
+                int side = floating || p.Y <= strip + 2 ? 0 : rx < 0.22 ? 1 : rx > 0.78 ? 2 : ry < 0.22 ? 3 : ry > 0.78 ? 4 : 0;
                 if (node.Pages.Count == 1 && node.Pages[0] == id) return;
                 var from = AllLeaves().FirstOrDefault(n => n.Pages.Contains(id));
                 if (from != null)
@@ -204,9 +206,10 @@ namespace HueEditor
             w.ShowInTaskbar = false;
             floats.Add(w);
             floatNodes[w] = node;
-            w.Closing += delegate
+            w.AddHandler(InputElement.KeyDownEvent, delegate(object s, KeyEventArgs e) { if (Shortcut != null && Shortcut(e)) e.Handled = true; }, Avalonia.Interactivity.RoutingStrategies.Tunnel);
+            w.Closing += delegate(object s, WindowClosingEventArgs e)
             {
-                if (closing || !floats.Contains(w)) return;
+                if (closing || !floats.Contains(w) || e.CloseReason == WindowCloseReason.OwnerWindowClosing) return;
                 floats.Remove(w);
                 floatNodes.Remove(w);
                 w.Content = null;
@@ -229,6 +232,13 @@ namespace HueEditor
             foreach (var w in floats.ToList()) w.Close();
         }
 
+        public void FloatForTest(string id)
+        {
+            Remove(id);
+            Float(DockNode.Tabs(1, id), new PixelPoint(10, 10), new Size(420, 520));
+            Rebuild();
+        }
+
         static void Detach(Control c)
         {
             var border = c.Parent as Decorator;
@@ -240,6 +250,8 @@ namespace HueEditor
         public void Rebuild()
         {
             foreach (var p in Pages) Detach(p.Body);
+            owner.UpdateLayout();
+            foreach (var w in floats) w.UpdateLayout();
             Child = Build(root);
             foreach (var w in floats) w.Content = Build(floatNodes[w]);
         }

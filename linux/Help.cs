@@ -4,6 +4,7 @@ using System.Linq;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
+using Avalonia.Input;
 using Avalonia.Layout;
 using Avalonia.Media;
 using Avalonia.Media.Imaging;
@@ -63,6 +64,14 @@ namespace HueEditor
             all.Children.Add(Ui.Dock(left, Avalonia.Controls.Dock.Left));
             all.Children.Add(right);
             Content = all;
+            AddHandler(InputElement.KeyDownEvent, delegate(object s, KeyEventArgs e)
+            {
+                if (e.Key == Key.Escape) Close();
+                else if (e.Key == Key.Right || e.Key == Key.PageDown) Index++;
+                else if (e.Key == Key.Left || e.Key == Key.PageUp) Index--;
+                else return;
+                e.Handled = true;
+            }, Avalonia.Interactivity.RoutingStrategies.Tunnel);
             Refresh();
         }
 

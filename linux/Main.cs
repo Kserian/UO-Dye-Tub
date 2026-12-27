@@ -46,6 +46,7 @@ namespace HueEditor
             WindowState = WindowState.Maximized;
             WindowStartupLocation = WindowStartupLocation.CenterScreen;
             BuildUi();
+            dock.Shortcut = Shortcut;
             AddHandler(KeyDownEvent, delegate(object s, KeyEventArgs e) { if (Shortcut(e)) e.Handled = true; }, RoutingStrategies.Tunnel);
             timer.Interval = TimeSpan.FromMilliseconds(15);
             timer.Tick += delegate { Tick(); };
@@ -56,7 +57,7 @@ namespace HueEditor
         {
             LoadWorkspace();
             if (!Promo.Joined && !await new WelcomeWindow().ShowDialog<bool>(this)) { Quit(); return; }
-            Updater.Clean(Program.Root);
+            Updater.Clean(Program.Folder);
             if (await Updater.AtStart(this)) { Quit(); return; }
             var profile = ProfileStore.Startup(SettingsFile);
             if (profile != null && await OpenProfileFiles(profile)) Title = App.Name + " - " + profile.Name;
@@ -72,7 +73,7 @@ namespace HueEditor
         async Task<bool> ConfirmDiscard()
         {
             if (hues == null || hues.Modified().Count == 0) return true;
-            return await Ui.Confirm(this, L.T("Masz niezapisane zmiany w ") + hues.Modified().Count + L.T(" hue. Porzucić je?"));
+            return await Ui.Confirm(this, L.T("Masz niezapisane zmiany w ") + hues.Modified().Count + L.T(" hue. Porzucić je?"), true);
         }
 
         async void OnClosingCheck(object s, WindowClosingEventArgs e)

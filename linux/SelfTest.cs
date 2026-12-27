@@ -274,6 +274,14 @@ namespace HueEditor
             SelfTest.Shot(this, Path.Combine(outDir, "sets.png"));
 
             var layout = dock.Serialize();
+            foreach (var id in new[] { "hues", "doll", "editor", "anim", "items", "body" })
+            {
+                dock.FloatForTest(id);
+                SelfTest.Settle();
+                SelfTest.Check(dock.IsOpen(id), "panel floats: " + id);
+                dock.Restore(layout);
+                SelfTest.Settle();
+            }
             dock.Toggle("anim");
             SelfTest.Check(!dock.IsOpen("anim"), "panel closed");
             SelfTest.Check(dock.Restore(layout) && dock.IsOpen("anim"), "layout restored");
@@ -294,10 +302,12 @@ namespace HueEditor
                 SelfTest.Check(new FileInfo(Path.Combine(back, "art.mul")).Length > 0, "UOP to MUL");
             }
 
+            dock.FloatForTest("items");
+            SelfTest.Settle();
             closeNow = true;
             Close();
             SelfTest.Settle();
-            SelfTest.Check(File.Exists(LayoutFile(workspace)), "layout saved on close");
+            SelfTest.Check(File.Exists(LayoutFile(workspace)) && File.ReadAllText(LayoutFile(workspace)).Contains("\"items\""), "floating panel saved on close");
         }
     }
 }

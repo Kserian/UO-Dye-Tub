@@ -517,7 +517,10 @@ namespace HueEditor
             try
             {
                 if (File.Exists(ActiveFile)) workspace = File.ReadAllText(ActiveFile).Trim();
-                if (File.Exists(LayoutFile(workspace))) { if (!dock.Restore(File.ReadAllText(LayoutFile(workspace)))) dock.Reset(); }
+                if (File.Exists(LayoutFile(workspace)))
+                {
+                    if (!dock.Restore(File.ReadAllText(LayoutFile(workspace)))) { dock.Reset(); Status(L.T("Uszkodzony plik układu - wczytano domyślny.")); }
+                }
                 else workspace = DefaultLayoutName;
             }
             catch (IOException) { }
@@ -532,8 +535,8 @@ namespace HueEditor
                 File.WriteAllText(LayoutFile(workspace), dock.Serialize());
                 File.WriteAllText(ActiveFile, workspace);
             }
-            catch (IOException) { }
-            catch (UnauthorizedAccessException) { }
+            catch (IOException) { Status(L.T("Nie udało się zapisać układu.")); }
+            catch (UnauthorizedAccessException) { Status(L.T("Nie udało się zapisać układu.")); }
         }
 
         void SwitchWorkspace(string name)
@@ -542,6 +545,7 @@ namespace HueEditor
             workspace = name;
             if (!File.Exists(LayoutFile(name)) || !dock.Restore(File.ReadAllText(LayoutFile(name)))) dock.Reset();
             SaveWorkspace();
+            Status(L.T("Wczytano układ: ") + name);
         }
 
         async void NewWorkspace()
@@ -550,20 +554,23 @@ namespace HueEditor
             if (name == null) return;
             foreach (var c in Path.GetInvalidFileNameChars()) name = name.Replace(c.ToString(), "");
             if (name.Length == 0 || name.Equals(DefaultLayoutName, StringComparison.OrdinalIgnoreCase)) return;
-            SaveWorkspace();
+            if (File.Exists(LayoutFile(name)) && !await Ui.Confirm(this, L.T("Układ \"") + name + L.T("\" już istnieje. Nadpisać?"))) return;
             workspace = name;
             SaveWorkspace();
+            Status(L.T("Utworzono układ: ") + name);
         }
 
         void ResetWorkspace()
         {
             dock.Reset();
             SaveWorkspace();
+            Status(L.T("Przywrócono domyślne rozmieszczenie."));
         }
 
-        void DeleteWorkspace()
+        async void DeleteWorkspace()
         {
             if (workspace == DefaultLayoutName) return;
+            if (!await Ui.Confirm(this, L.T("Usunąć układ \"") + workspace + "\"?")) return;
             var old = LayoutFile(workspace);
             workspace = DefaultLayoutName;
             try { File.Delete(old); }
