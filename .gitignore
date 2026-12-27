@@ -2,4 +2,4 @@ config/
 *.exe
 *.bak_*
 
-wersje/
+releases/
