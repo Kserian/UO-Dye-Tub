@@ -6,9 +6,11 @@
 <title>UO Dye Tub</title>
 <link rel="icon" href="favicon.ico">
 <style>
+:root{--title:18px;--text:15px;--small:13px}
+select,option,button{font-family:inherit}
 html{scrollbar-gutter:stable;background:#17171b}
 *{box-sizing:border-box}
-body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:radial-gradient(900px 600px at 80% 35%,rgba(122,75,208,.28),transparent 70%),radial-gradient(800px 600px at 10% 100%,rgba(31,168,190,.2),transparent 70%),#17171b;color:#e6e6e9;font:16px/1.55 system-ui,"Segoe UI",sans-serif}
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:radial-gradient(900px 600px at 80% 35%,rgba(122,75,208,.28),transparent 70%),radial-gradient(800px 600px at 10% 100%,rgba(31,168,190,.2),transparent 70%),#17171b;color:#e6e6e9;font:var(--text)/1.5 "Segoe UI",system-ui,sans-serif}
 body::before{content:"";display:block;flex:none;height:4px;background:linear-gradient(90deg,#c8102e,#e8771f,#d9c322,#2fb457,#1a9fd6,#5b50d6,#c23fc0)}
 .page{flex:1;min-height:0;width:100%;max-width:1400px;margin:0 auto;padding:16px 32px 8px;display:grid;grid-template-columns:220px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);grid-template-areas:"logo nav" "side view";column-gap:32px;row-gap:18px}
 .logo{grid-area:logo;align-self:center;display:block;width:200px;max-width:100%;height:auto}
@@ -16,22 +18,22 @@ nav{grid-area:nav;justify-self:end;align-self:start;display:flex;align-items:cen
 .icon{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #4a4a55;border-radius:50%;color:#d5d5db}
 .icon:hover,.icon:focus-visible{color:#fff;border-color:#a3a3b4}
 .icon svg{width:22px;height:22px;fill:currentColor}
-select{height:44px;min-width:150px;padding:0 14px;border:1px solid #4a4a55;border-radius:12px;background:#222228;color:#e6e6e9;font:inherit;font-size:15px;text-align:left;cursor:pointer}
+select{height:44px;min-width:150px;padding:0 14px;border:1px solid #4a4a55;border-radius:12px;background:#222228;color:#e6e6e9;font:inherit;font-size:var(--text);text-align:left;cursor:pointer}
 option{text-align:left}
 .side{grid-area:side}
 .view{grid-area:view;min-height:0;display:flex;flex-direction:column}
 .show{flex:1;min-height:0;display:flex;flex-direction:column}
 h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-h2{margin:0 0 12px;font-size:22px;line-height:1.2}
+h2{margin:0 0 12px;font-size:var(--title);font-weight:600;line-height:1.2}
 p{margin:0}
-.intro{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:24px 8%;text-align:center;font-size:clamp(18px,2.1vw,30px);line-height:1.5;color:#e6e6e9;background:radial-gradient(70% 80% at 50% 40%,rgba(122,75,208,.25),transparent 75%);opacity:0;transition:opacity .7s ease-in-out}
+.intro{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:24px 8%;text-align:center;font-size:clamp(var(--title),1.7vw,24px);line-height:1.6;color:#e6e6e9;background:radial-gradient(70% 80% at 50% 40%,rgba(122,75,208,.25),transparent 75%);opacity:0;transition:opacity .7s ease-in-out}
 .intro.on{opacity:1}
-.button{width:100%;max-width:210px;display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.35;margin-bottom:10px;padding:7px 10px;border-radius:14px;border:1px solid #4a4a55;background:#2a2a31;color:#fff;text-decoration:none;font-size:14px;font-weight:600}
-.button small{font-weight:400;font-size:12px;white-space:nowrap;color:#b9b9c2}
+.button{width:100%;max-width:210px;display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.35;margin-bottom:10px;padding:7px 10px;border-radius:14px;border:1px solid #4a4a55;background:#2a2a31;color:#fff;text-decoration:none;font-size:var(--text);font-weight:600}
+.button small{font-weight:400;font-size:var(--small);white-space:nowrap;color:#b9b9c2}
 .button:hover,.button:focus-visible{border-color:#a3a3b4}
 .button.yours{border-color:transparent;background:linear-gradient(100deg,#2f7fd0,#6a4fd0,#b23fb0) border-box}
 .button.yours small{color:#eef}
-.help{display:inline-block;margin-top:6px;font-size:14px;color:#9db4ff;text-decoration:none}
+.help{display:inline-block;margin-top:6px;font-size:var(--text);color:#9db4ff;text-decoration:none}
 .stage{position:relative;display:block;flex:0 1 auto;width:100%;aspect-ratio:1920/1048;min-height:0;border-radius:12px;border:1px solid #3a3a44;background:#0e0e11;box-shadow:0 20px 50px rgba(0,0,0,.5);overflow:hidden}
 .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:scale-down;opacity:0;will-change:opacity;transition:opacity .7s ease-in-out}
 .stage img.on{opacity:1}
@@ -43,12 +45,12 @@ p{margin:0}
 .logo,nav,.side,.view,footer{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 .side{animation-delay:.1s}
 .view{animation-delay:.2s}
-footer{flex:none;padding:0 20px 10px;font-size:12px;line-height:1.4;color:#8d8d97;text-align:center}
+footer{flex:none;padding:0 20px 10px;font-size:var(--small);line-height:1.4;color:#8d8d97;text-align:center}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .bar{display:flex;align-items:center;gap:14px;margin-top:8px}
-.caption{flex:1;min-height:4.8em;text-align:center;font-size:14px;line-height:1.45;color:#c6c6ce}
-.caption strong{display:block;font-size:16px;color:#fff}
+.caption{flex:1;min-height:4.8em;text-align:center;font-size:var(--text);line-height:1.45;color:#c6c6ce}
+.caption strong{display:block;font-size:var(--title);font-weight:600;color:#fff}
 .arrow{display:flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;flex:none;border:1px solid #4a4a55;border-radius:50%;background:#222228;color:#e6e6e9;cursor:pointer}
 .arrow svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .arrow:hover,.arrow:focus-visible{border-color:#a3a3b4}
