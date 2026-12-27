@@ -70,7 +70,6 @@ function show(value) {
   button.textContent = polish ? "English" : "Polski";
 }
 button.addEventListener("click", function () { show(!polish); });
-show((navigator.language || "").toLowerCase().indexOf("pl") === 0);
 var agent = navigator.userAgent;
 var system = /Windows/.test(agent) ? "windows" : /Linux|X11/.test(agent) && !/Android/.test(agent) ? "linux" : null;
 if (system) document.getElementById(system).classList.add("yours");
