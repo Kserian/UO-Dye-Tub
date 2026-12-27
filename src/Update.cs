@@ -6,6 +6,7 @@ using System.IO.Compression;
 using System.Net;
 using System.Text;
 using System.Text.RegularExpressions;
+using System.Threading;
 using System.Windows.Forms;
 
 namespace HueEditor
@@ -94,6 +95,46 @@ namespace HueEditor
             }
         }
 
+        public static bool AtStart()
+        {
+            UpdateInfo info = null;
+            var check = new Thread((ThreadStart)delegate
+            {
+                try { info = Latest(); }
+                catch (Exception) { }
+            });
+            check.IsBackground = true;
+            check.Start();
+            if (!check.Join(5000) || info == null || !Newer(info.Version, App.Version)) return false;
+            return Ask(null, info) && Install(null, info);
+        }
+
+        public static bool Ask(IWin32Window owner, UpdateInfo info)
+        {
+            return Msg.Show(owner, L.T("Jest nowa wersja: ") + info.Version + L.T("\n\nPobrać ją i uruchomić program ponownie?"), App.Name,
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
+        }
+
+        public static bool Install(IWin32Window owner, UpdateInfo info)
+        {
+            try
+            {
+                Application.UseWaitCursor = true;
+                var program = Application.ExecutablePath;
+                var zip = Download(info);
+                Apply(zip, program);
+                File.Delete(zip);
+                Process.Start(program);
+                return true;
+            }
+            catch (Exception ex)
+            {
+                Msg.Show(owner, L.T("Nie udało się zaktualizować programu:\n") + ex.Message, App.Name, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return false;
+            }
+            finally { Application.UseWaitCursor = false; }
+        }
+
         public static void Clean(string folder)
         {
             foreach (var old in Directory.GetFiles(folder, "*.exe.old"))
@@ -109,7 +150,7 @@ namespace HueEditor
     {
         internal bool updating;
 
-        public void CheckUpdates(bool manual)
+        public void CheckUpdates()
         {
             var worker = new BackgroundWorker();
             worker.DoWork += delegate(object o, DoWorkEventArgs e) { e.Result = Updater.Latest(); };
@@ -119,41 +160,20 @@ namespace HueEditor
                 if (IsDisposed) return;
                 if (e.Error != null)
                 {
-                    if (manual) Msg.Show(this, L.T("Nie udało się sprawdzić aktualizacji:\n") + e.Error.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    Msg.Show(this, L.T("Nie udało się sprawdzić aktualizacji:\n") + e.Error.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     return;
                 }
                 var info = e.Result as UpdateInfo;
                 if (info == null || !Updater.Newer(info.Version, App.Version))
                 {
-                    if (manual) Msg.Show(this, L.T("Masz najnowszą wersję: ") + App.Version, Text);
+                    Msg.Show(this, L.T("Masz najnowszą wersję: ") + App.Version, Text);
                     return;
                 }
-                Install(info);
-            };
-            worker.RunWorkerAsync();
-        }
-
-        void Install(UpdateInfo info)
-        {
-            if (Msg.Show(this, L.T("Jest nowa wersja: ") + info.Version + L.T("\n\nPobrać ją i uruchomić program ponownie?"), Text,
-                MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
-            if (!ConfirmDiscard()) return;
-            try
-            {
-                Cursor = Cursors.WaitCursor;
-                var program = Application.ExecutablePath;
-                var zip = Updater.Download(info);
-                Updater.Apply(zip, program);
-                File.Delete(zip);
-                Process.Start(program);
+                if (!Updater.Ask(this, info) || !ConfirmDiscard() || !Updater.Install(this, info)) return;
                 updating = true;
                 Close();
-            }
-            catch (Exception ex)
-            {
-                Msg.Show(this, L.T("Nie udało się zaktualizować programu:\n") + ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
-            finally { Cursor = Cursors.Default; }
+            };
+            worker.RunWorkerAsync();
         }
     }
 }

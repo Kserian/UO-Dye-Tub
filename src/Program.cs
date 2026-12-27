@@ -20,11 +20,12 @@ namespace HueEditor
             }
             Config.Migrate(root);
             if (!WelcomeForm.ShowAtStart()) return 0;
+            Updater.Clean(root);
+            if (Updater.AtStart()) return 0;
             Profile profile = ProfileStore.Startup(Config.Profiles(root));
             if (profile == null && ProfileForm.Choose(Config.Profiles(root), null, true, out profile) != DialogResult.OK) return 0;
             var f = new MainForm();
-            Updater.Clean(root);
-            f.Shown += delegate { f.OpenProfile(profile); f.CheckUpdates(false); };
+            f.Shown += delegate { f.OpenProfile(profile); };
             Application.ThreadException += delegate(object s, System.Threading.ThreadExceptionEventArgs e)
             {
                 Msg.Show(L.T("Błąd: ") + e.Exception.Message, "UO Dye Tub", MessageBoxButtons.OK, MessageBoxIcon.Error);

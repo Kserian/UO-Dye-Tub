@@ -19,7 +19,12 @@ namespace HueEditor
         {
             using (var f = new Msg(text, caption, buttons, icon, def))
             {
-                if (owner == null) f.StartPosition = FormStartPosition.CenterScreen;
+                if (owner == null)
+                {
+                    f.StartPosition = FormStartPosition.CenterScreen;
+                    f.ShowInTaskbar = true;
+                    f.TopMost = true;
+                }
                 return f.ShowDialog(owner);
             }
         }

@@ -89,7 +89,7 @@ namespace HueEditor
 
             var help = TopMenu(L.T("Pomoc"));
             Item(help.DropDownItems, L.T("Jak używać"), ShowHelp);
-            Item(help.DropDownItems, L.T("Sprawdź aktualizacje"), delegate { CheckUpdates(true); });
+            Item(help.DropDownItems, L.T("Sprawdź aktualizacje"), delegate { CheckUpdates(); });
 
             var save = new ToolStripMenuItem(L.T("Zapisz do hues.mul"));
             save.Alignment = ToolStripItemAlignment.Right;
