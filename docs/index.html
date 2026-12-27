@@ -33,8 +33,6 @@ p{margin:0 0 24px}
 .stage{position:relative;display:block;aspect-ratio:1920/1048;border-radius:12px;border:1px solid #3a3a44;background:#0e0e11;box-shadow:0 30px 70px rgba(0,0,0,.6);overflow:hidden}
 .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:scale-down;opacity:0;will-change:opacity;transition:opacity .7s ease-in-out}
 .stage img.on{opacity:1}
-.caption strong,.caption span{transition:opacity .35s ease,transform .5s cubic-bezier(.2,.7,.2,1)}
-.caption.out strong,.caption.out span{opacity:0;transform:translateY(8px);transition-duration:.2s}
 .icon,.button,.arrow,select,.help{transition:transform .3s cubic-bezier(.2,.7,.2,1),border-color .3s ease,color .3s ease,box-shadow .3s ease,filter .3s ease}
 .icon:hover,.button:hover,.arrow:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.45)}
 .button.yours:hover{filter:brightness(1.12);box-shadow:0 10px 26px rgba(106,79,208,.5)}
@@ -47,7 +45,7 @@ footer{animation-delay:.3s}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .bar{display:flex;align-items:flex-start;gap:14px;margin-top:16px}
-.caption{flex:1;min-height:5em;text-align:center;font-size:15px;color:#c6c6ce}
+.caption{flex:1;min-height:7em;text-align:center;font-size:15px;color:#c6c6ce}
 .caption strong{display:block;font-size:18px;color:#fff}
 .arrow{display:flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;flex:none;border:1px solid #4a4a55;border-radius:50%;background:#222228;color:#e6e6e9;cursor:pointer}
 .arrow svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
@@ -107,7 +105,7 @@ var dots = images.map(function (name, i) {
   return dot;
 });
 var box = document.getElementById("show");
-var wanted = "shots/en/main.png", swap = 0;
+var wanted = "shots/en/main.png";
 function picture(path, alt) {
   var old = document.getElementById("shot");
   old.alt = alt;
@@ -128,24 +126,13 @@ function picture(path, alt) {
   };
   next.src = path;
 }
-function caption(title, text) {
-  var panel = document.getElementById("caption"), head = document.getElementById("title");
-  function write() {
-    head.textContent = title;
-    document.getElementById("text").textContent = text;
-    panel.classList.remove("out");
-  }
-  clearTimeout(swap);
-  if (!head.textContent) return write();
-  panel.classList.add("out");
-  swap = setTimeout(write, 200);
-}
 function go(i) {
   index = (i + images.length) % images.length;
   var code = document.documentElement.lang, slide = slides[code][index], path = "shots/" + code + "/" + images[index];
   picture(path, slide[0]);
   document.getElementById("full").href = path;
-  caption(slide[0], slide[1]);
+  document.getElementById("title").textContent = slide[0];
+  document.getElementById("text").textContent = slide[1];
   dots.forEach(function (dot, n) {
     dot.setAttribute("aria-current", n === index);
     dot.setAttribute("aria-label", slides[code][n][0]);
