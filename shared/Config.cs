@@ -8,6 +8,41 @@ namespace HueEditor
         public static string Folder(string root) { return Path.Combine(root, "config"); }
         public static string Profiles(string root) { return Path.Combine(Folder(root), "profiles.ini"); }
 
+        public static string DataFolder(string folder)
+        {
+            if (Writable(folder)) return folder;
+            var name = Path.DirectorySeparatorChar == '\\' ? "UO Dye Tub" : "uo-dye-tub";
+            var home = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), name);
+            try
+            {
+                Directory.CreateDirectory(Folder(home));
+                if (Directory.Exists(Folder(folder)))
+                    foreach (var file in Directory.GetFiles(Folder(folder)))
+                    {
+                        var copy = Path.Combine(Folder(home), Path.GetFileName(file));
+                        if (File.Exists(copy)) continue;
+                        File.Copy(file, copy);
+                        File.SetAttributes(copy, FileAttributes.Normal);
+                    }
+            }
+            catch (IOException) { }
+            catch (UnauthorizedAccessException) { }
+            return home;
+        }
+
+        static bool Writable(string folder)
+        {
+            try
+            {
+                var probe = Path.Combine(folder, "." + Guid.NewGuid().ToString("N"));
+                File.WriteAllText(probe, "");
+                File.Delete(probe);
+                return true;
+            }
+            catch (IOException) { return false; }
+            catch (UnauthorizedAccessException) { return false; }
+        }
+
         public static void Migrate(string root)
         {
             try

@@ -542,3 +542,7 @@ Utworzono układ: 	已创建布局:
 Przywrócono domyślne rozmieszczenie.	已恢复默认排列。
 Układu domyślnego nie można usunąć (użyj Resetuj).	无法删除默认布局（请用“重置”）。
 Usunąć układ \"	删除布局 \"
+Odzyskane	已恢复
+Pobieranie aktualizacji…	正在下载更新…
+Profil \"	配置 \"
+Wszystkie	所有文件

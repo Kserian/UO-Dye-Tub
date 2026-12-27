@@ -542,3 +542,7 @@ Utworzono układ: 	Diseño creado:
 Przywrócono domyślne rozmieszczenie.	Disposición predeterminada restaurada.
 Układu domyślnego nie można usunąć (użyj Resetuj).	El diseño predeterminado no se puede eliminar (usa Restablecer).
 Usunąć układ \"	¿Eliminar el diseño \"
+Odzyskane	Recuperados
+Pobieranie aktualizacji…	Descargando la actualización…
+Profil \"	El perfil \"
+Wszystkie	Todos los archivos

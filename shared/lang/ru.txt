@@ -542,3 +542,7 @@ Utworzono układ: 	Макет создан:
 Przywrócono domyślne rozmieszczenie.	Восстановлено стандартное расположение.
 Układu domyślnego nie można usunąć (użyj Resetuj).	Стандартный макет нельзя удалить (используйте «Сбросить»).
 Usunąć układ \"	Удалить макет \"
+Odzyskane	Восстановленные
+Pobieranie aktualizacji…	Загрузка обновления…
+Profil \"	Профиль \"
+Wszystkie	Все файлы

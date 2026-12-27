@@ -542,3 +542,7 @@ Utworzono układ: 	Layout criado:
 Przywrócono domyślne rozmieszczenie.	Disposição padrão restaurada.
 Układu domyślnego nie można usunąć (użyj Resetuj).	O layout padrão não pode ser excluído (use Redefinir).
 Usunąć układ \"	Excluir o layout \"
+Odzyskane	Recuperados
+Pobieranie aktualizacji…	A transferir a atualização…
+Profil \"	O perfil \"
+Wszystkie	Todos os ficheiros

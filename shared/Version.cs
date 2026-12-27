@@ -8,7 +8,7 @@ namespace HueEditor
 {
     public static partial class App
     {
-        public const string Version = "1.6.2";
+        public const string Version = "1.6.3";
         public const string Name = "UO Dye Tub v" + Version + " by Levy";
         public const string Discord = "https://discord.gg/kcmfmftDA2";
     }

@@ -162,7 +162,7 @@ namespace HueEditor
             for (int i = 1; i < hues.Real && free < 0; i++) if (hues.Hues[i].IsFree) free = i;
             SelectHue(free >= 0 ? free : 0);
             LoadSets();
-            PurgeDrafts();
+            RecoverDrafts();
             ResetBodies();
             FillItems();
             SelectItem(0x1F03);
@@ -785,6 +785,7 @@ namespace HueEditor
                 int count = mod.Count;
                 var backup = hues.Save(target);
                 if (!saveAs) hues.Adopt(target);
+                SaveDrafts();
                 Status(L.T("Zapisano ") + target + (backup != null ? L.T("   |   kopia: ") + Path.GetFileName(backup) : ""));
                 Redraw(hueList);
                 RefreshHue();
@@ -798,6 +799,7 @@ namespace HueEditor
 
         bool Shortcut(KeyEventArgs e)
         {
+            if (Updater.Busy) return true;
             var focus = TopLevel.GetTopLevel(this).FocusManager.GetFocusedElement();
             bool typing = focus is TextBox;
             bool ctrl = e.KeyModifiers.HasFlag(KeyModifiers.Control);
@@ -805,7 +807,7 @@ namespace HueEditor
             if (typing) return false;
             if (!ctrl && e.Key == Key.F1) { ShowHelp(); return true; }
             if (!ctrl && e.Key == Key.R) { Randomize(); return true; }
-            if (!ctrl && e.Key == Key.Delete) { DeleteSegment(); return true; }
+            if (!ctrl && e.Key == Key.Delete) { if (setList.IsKeyboardFocusWithin) RemoveFromSet(); else DeleteSegment(); return true; }
             if (!ctrl) return false;
             if (e.Key == Key.Z) UndoRedo(undo, redo);
             else if (e.Key == Key.Y) UndoRedo(redo, undo);

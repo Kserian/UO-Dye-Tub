@@ -542,3 +542,7 @@ Utworzono układ: 	Layout oprettet:
 Przywrócono domyślne rozmieszczenie.	Standardopstillingen er gendannet.
 Układu domyślnego nie można usunąć (użyj Resetuj).	Standardlayoutet kan ikke slettes (brug Nulstil).
 Usunąć układ \"	Slet layoutet \"
+Odzyskane	Gendannede
+Pobieranie aktualizacji…	Henter opdateringen…
+Profil \"	Profilen \"
+Wszystkie	Alle filer

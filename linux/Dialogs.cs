@@ -241,7 +241,7 @@ namespace HueEditor
             catch (UnauthorizedAccessException ex) { saveState.Text = ex.Message; }
         }
 
-        void Accept()
+        async void Accept()
         {
             var d = (dir.Text ?? "").Trim();
             var n = (name.Text ?? "").Trim().Replace("|", "");
@@ -252,6 +252,8 @@ namespace HueEditor
             if (n.Length == 0) n = Path.GetFileName(d.TrimEnd('/', '\\'));
             int at = box.SelectedIndex;
             var p = at >= 0 && at < list.Count ? list[at] : new Profile();
+            if (list.Exists(o => o != p && string.Equals(o.Name, n, StringComparison.OrdinalIgnoreCase)) &&
+                !await Ui.Confirm(this, L.T("Profil \"") + n + L.T("\" już istnieje. Nadpisać?"), true)) return;
             list.Remove(p);
             list.RemoveAll(o => string.Equals(o.Name, n, StringComparison.OrdinalIgnoreCase));
             p.Name = n;

@@ -542,3 +542,7 @@ Utworzono układ: 	Layout erstellt:
 Przywrócono domyślne rozmieszczenie.	Standardanordnung wiederhergestellt.
 Układu domyślnego nie można usunąć (użyj Resetuj).	Das Standardlayout kann nicht gelöscht werden (nutze Zurücksetzen).
 Usunąć układ \"	Löschen: Layout \"
+Odzyskane	Wiederhergestellt
+Pobieranie aktualizacji…	Update wird heruntergeladen…
+Profil \"	Profil \"
+Wszystkie	Alle Dateien

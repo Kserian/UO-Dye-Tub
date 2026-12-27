@@ -64,7 +64,7 @@ namespace HueEditor
 
         void AddLanguage()
         {
-            var root = AppDomain.CurrentDomain.BaseDirectory;
+            var root = Program.Root;
             Lab(L.T("Język"), 208, 346);
             var pick = new DarkCombo();
             pick.Items.AddRange(L.Names);
@@ -183,7 +183,7 @@ namespace HueEditor
             Btn(L.T("Instrukcja"), 514, 140, 94, delegate
             {
                 using (var help = new HelpForm()) help.ShowDialog(this);
-                var chosen = L.Saved(AppDomain.CurrentDomain.BaseDirectory);
+                var chosen = L.Saved(Program.Root);
                 if (live && chosen != L.Language) { L.Language = chosen; DialogResult = DialogResult.Retry; }
             });
 
@@ -286,6 +286,8 @@ namespace HueEditor
             if (s.Length > 0 && string.Equals(Path.GetFullPath(s).TrimEnd('\\'), Path.GetFullPath(d).TrimEnd('\\'), StringComparison.OrdinalIgnoreCase)) s = "";
             if (n.Length == 0) n = Path.GetFileName(d.TrimEnd('\\'));
             var p = box.SelectedItem as Profile ?? new Profile();
+            if (list.Exists(delegate(Profile o) { return o != p && string.Equals(o.Name, n, StringComparison.OrdinalIgnoreCase); }) &&
+                Msg.Show(this, L.T("Profil \"") + n + L.T("\" już istnieje. Nadpisać?"), Text, MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
             list.Remove(p);
             list.RemoveAll(delegate(Profile o) { return string.Equals(o.Name, n, StringComparison.OrdinalIgnoreCase); });
             p.Name = n;
