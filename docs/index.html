@@ -89,7 +89,7 @@ footer p{display:inline;margin:0 4px}
 <section class="view">
 <h1>UO Dye Tub</h1>
 <div class="show" id="show" tabindex="0">
-<a class="stage" id="full" target="_blank" rel="noopener"><p class="intro on" id="intro" data-key="lead">A hue editor for Ultima Online. Make your own hues and see them on a paperdoll, on item art and on animated characters before writing them to hues.mul.</p><img id="shot" src="shots/en/main.png" alt=""></a>
+<a class="stage" id="full"><p class="intro on" id="intro" data-key="lead">A hue editor for Ultima Online. Make your own hues and see them on a paperdoll, on item art and on animated characters before writing them to hues.mul.</p><img id="shot" src="shots/en/main.png" alt=""></a>
 <div class="bar">
 <button type="button" class="arrow" id="prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
 <div class="caption" id="caption"><strong id="title"></strong><span id="text"></span></div>
@@ -144,11 +144,11 @@ function go(i) {
   document.getElementById("intro").classList.toggle("on", !images[index]);
   if (images[index]) {
     picture(path, slide[0]);
-    full.href = path;
+    full.dataset.src = path; full.tabIndex = 0; full.setAttribute("role", "link"); full.style.cursor = "pointer";
   } else {
     wanted = "";
     document.getElementById("shot").classList.remove("on");
-    full.removeAttribute("href");
+    delete full.dataset.src; full.removeAttribute("tabindex"); full.removeAttribute("role"); full.style.cursor = "";
   }
   document.getElementById("title").textContent = slide[0];
   document.getElementById("text").textContent = slide[1];
@@ -195,6 +195,8 @@ function alignAd() {
   ad.style.marginBottom = Math.max(0, gap) + "px";
 }
 new ResizeObserver(alignAd).observe(document.querySelector(".stage"));
+document.getElementById("full").addEventListener("click", function () { if (this.dataset.src) window.open(this.dataset.src, "_blank", "noopener"); });
+document.getElementById("full").addEventListener("keydown", function (e) { if (e.key === "Enter") this.click(); });
 addEventListener("resize", alignAd);
 addEventListener("load", function () { setTimeout(alignAd, 1000); });
 var cached = (localStorage.getItem("downloads") || "").split(" ");
