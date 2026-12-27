@@ -4,6 +4,8 @@ using System.Diagnostics;
 using System.IO;
 using System.IO.Compression;
 using System.Net;
+using System.Runtime.InteropServices;
+using System.Collections.Generic;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading;
@@ -95,6 +97,36 @@ namespace HueEditor
             }
         }
 
+        [DllImport("user32.dll")]
+        static extern bool AllowSetForegroundWindow(int process);
+
+        [DllImport("user32.dll")]
+        static extern bool SetForegroundWindow(IntPtr window);
+
+        public static bool JustUpdated(string folder)
+        {
+            return Directory.GetFiles(folder, "*.exe.old").Length > 0;
+        }
+
+        public static void BringWindowsForward()
+        {
+            var done = new List<Form>();
+            Application.Idle += delegate
+            {
+                for (int i = 0; i < Application.OpenForms.Count; i++)
+                {
+                    var f = Application.OpenForms[i];
+                    if (done.Contains(f)) continue;
+                    done.Add(f);
+                    bool top = f.TopMost;
+                    f.TopMost = true;
+                    f.TopMost = top;
+                    SetForegroundWindow(f.Handle);
+                    f.Activate();
+                }
+            };
+        }
+
         public static bool AtStart()
         {
             UpdateInfo info = null;
@@ -124,7 +156,7 @@ namespace HueEditor
                 var zip = Download(info);
                 Apply(zip, program);
                 File.Delete(zip);
-                Process.Start(program);
+                using (var started = Process.Start(program)) AllowSetForegroundWindow(started.Id);
                 return true;
             }
             catch (Exception ex)

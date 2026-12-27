@@ -19,6 +19,7 @@ namespace HueEditor
                 return 0;
             }
             Config.Migrate(root);
+            if (Updater.JustUpdated(root)) Updater.BringWindowsForward();
             if (!WelcomeForm.ShowAtStart()) return 0;
             Updater.Clean(root);
             if (Updater.AtStart()) return 0;
