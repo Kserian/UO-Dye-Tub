@@ -626,4 +626,4 @@ Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub
 Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	Opciones: nueva ventana «Colores del programa» con degradados, colores por elemento y vista previa en vivo.
 Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	Un objeto no equipable se muestra en la ventana «Vista en juego». La guía tiene capturas nuevas.
 Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows: a partir de esta versión se necesita Windows 10 de 64 bits o posterior.
-Poprawka: rozpakowywanie plików UOP z kompresją BWT (metoda z UOFiddlera).	Corrección: descompresión de archivos UOP con compresión BWT (método de UOFiddler).
+Poprawka: rozpakowywanie plików UOP z kompresją BWT (metoda z UOFiddlera). Dzięki dla AsYlum za podpowiedź.	Corrección: descompresión de archivos UOP con compresión BWT (método de UOFiddler). Gracias a AsYlum por el consejo.
