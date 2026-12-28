@@ -27,6 +27,7 @@ The program tells you when a newer version is out.
 - Manual painting of all 32 shades, with gradients, copy and paste, undo and redo
 - Paperdoll, item art and in-game animation preview (human, elf, gargoyle and creatures)
 - Hue sets, including new hues that have no ID yet
+- Program colors: your own colors and gradients for buttons, highlights, text, backgrounds and more, with a live preview
 - JPG export of the paperdoll, art and in-game preview
 - Reads `.mul` and `.uop` client files, with a UOP ↔ MUL converter
 - Automatic backup of `hues.mul` before every save
@@ -35,20 +36,22 @@ The program tells you when a newer version is out.
 
 ## Requirements
 
-Windows with .NET Framework 4, or 64-bit (x64) Linux with a desktop. You also need your own Ultima Online client files.
+64-bit Windows 10 or newer, or 64-bit (x64) Linux with a desktop. You also need your own Ultima Online client files. On Linux the ICU library (`libicu`) must be installed; desktop distributions usually have it.
 
 ## Build
 
+.NET 10 SDK.
+
+Windows:
+
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
+dotnet publish linux/UODyeTub.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
-No SDK is needed: the script uses the C# compiler that ships with Windows.
-
-Linux version (.NET 10 SDK):
+Linux:
 
 ```
-dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
 ## Community

@@ -27,6 +27,7 @@ Das Programm meldet, wenn es eine neuere Version gibt.
 - Alle 32 Farbtöne von Hand malen, mit Verläufen, Kopieren und Einfügen, Rückgängig und Wiederholen
 - Vorschau auf Paperdoll, Gegenstandsgrafik und Animation wie im Spiel (Mensch, Elf, Gargoyle und Kreaturen)
 - Farbsets, auch mit neuen Farben ohne ID
+- Programmfarben: eigene Farben und Verläufe für Schaltflächen, Hervorhebungen, Text, Hintergründe und mehr, mit Live-Vorschau
 - JPG-Export von Paperdoll, Art und Spielvorschau
 - Liest `.mul`- und `.uop`-Clientdateien, mit UOP-↔-MUL-Konverter
 - Automatische Sicherung von `hues.mul` vor jedem Speichern
@@ -35,20 +36,22 @@ Das Programm meldet, wenn es eine neuere Version gibt.
 
 ## Voraussetzungen
 
-Windows mit .NET Framework 4 oder 64-Bit-Linux (x64) mit Desktop. Außerdem brauchst du deine eigenen Ultima-Online-Clientdateien.
+64-Bit-Windows 10 oder neuer, oder 64-Bit-Linux (x64) mit Desktop. Außerdem brauchst du deine eigenen Ultima-Online-Clientdateien. Unter Linux muss die ICU-Bibliothek (`libicu`) installiert sein; Desktop-Distributionen bringen sie meist mit.
 
 ## Selbst bauen
 
+.NET 10 SDK.
+
+Windows:
+
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
+dotnet publish linux/UODyeTub.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
-Kein SDK nötig: Das Skript nutzt den C#-Compiler, der zu Windows gehört.
-
-Linux-Version (.NET 10 SDK):
+Linux:
 
 ```
-dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
 ## Community

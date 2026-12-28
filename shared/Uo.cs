@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.IO.Compression;
-using System.Text;
 
 namespace HueEditor
 {
@@ -603,8 +602,16 @@ namespace HueEditor
             return s;
         }
 
+        public bool Probing;
+        static readonly Sprite[] Found = { new Sprite(1, 1) };
+
         public Sprite[] Anim(int body, int action, int dir)
         {
+            if (Probing)
+            {
+                int other;
+                return Resolve(body, action, dir) ?? (bodyDef.TryGetValue(body, out other) ? Resolve(other, action, dir) : null);
+            }
             long key = (long)body << 16 | (long)(action << 4) | (long)dir;
             Sprite[] r;
             if (animCache.TryGetValue(key, out r)) return r;
@@ -673,6 +680,7 @@ namespace HueEditor
             if (d == null || d.Length < 516) return null;
             int count = BitConverter.ToInt32(d, 512);
             if (count <= 0 || count > 256 || 516 + count * 4 > d.Length) return null;
+            if (Probing) return Found;
             var r = new Sprite[count];
             for (int i = 0; i < count; i++) r[i] = DecodeFrame(d, 0, 512 + BitConverter.ToInt32(d, 516 + i * 4));
             return r;
@@ -697,6 +705,7 @@ namespace HueEditor
                 int p = start + i * 16;
                 int fid = BitConverter.ToUInt16(d, p + 2) - 1;
                 if (fid < 0 || fid / per != dir) continue;
+                if (Probing) return Found;
                 int off = p + BitConverter.ToInt32(d, p + 12);
                 r[fid % per] = DecodeFrame(d, off, off + 512);
                 any = true;

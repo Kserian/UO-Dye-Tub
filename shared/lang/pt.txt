@@ -175,7 +175,7 @@ Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Asterisco|Este
 Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Entrada 0|Sem hue: o item com a aparência original.
 Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Botões|Copiar e Colar movem um hue inteiro. Restaurar traz de volta a versão do arquivo.
 Losowanie kolorów	Hues aleatórios
-Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Escolha um método na primeira lista e o tipo na segunda, depois clique em SORTEAR ou tecle R.
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij GENERUJ lub naciśnij R.	Escolha um método na primeira lista e o tipo na segunda, depois clique em GERAR ou tecle R.
 Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Degradê|Estilos prontos do escuro ao claro, como Metal, Madeira, Fogo, Ouro.
 Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Variação do atual|Retrabalha o hue atual: de leve, com força ou só uma propriedade.
 Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	Cor própria|Escolha uma cor no seletor e receba sombras e realces combinando.
@@ -201,7 +201,6 @@ Zestawy kolorów	Conjuntos de hues
 Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Um conjunto é sua própria prateleira de hues, p. ex. “metais” ou “gelo”.
 Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Adicionar|Com o botão, arrastando da lista de hues ou com o botão direito.
 Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Novo hue vazio|Cria um hue ainda sem número, para nada ser sobrescrito.
-Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	Atribuir ao ID|Grava esse novo hue no número de hue que você escolher.
 Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	Sortear do conjunto|Mostra um hue aleatório do conjunto.
 Paperdoll&Art	Paperdoll&Art
 Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Prévia do personagem equipado e do item sozinho.
@@ -240,7 +239,6 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Desfazer e refazer.
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Este guia. README.exe também o abre.
 Ustawienia|Leżą w folderze config obok programu.	Configurações|Ficam na pasta config ao lado do programa.
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	No jogo|Só jogadores com o mesmo hues.mul verão um hue novo.
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	Para desenvolvedores|Recompilar: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - como usar
 Wstecz	Voltar
 Dalej	Avançar
@@ -568,3 +566,63 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	A pergunta de at
 Obsługa plików UOP z kompresją BWT.	Suporte para ficheiros UOP com compressão BWT.
 Program sprawdza, czy jest nowsza wersja.	O programa verifica se há uma versão mais recente.
 Pierwsza publiczna wersja.	Primeira versão pública.
+Windows: program działa teraz na tym samym interfejsie co wersja na Linuksa.	Windows: o programa usa agora a mesma interface da versão para Linux.
+Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux: as janelas iniciais aparecem uma de cada vez, no monitor principal.
+Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux: ao clicar na janela por baixo, a caixa de diálogo volta para a frente.
+Pierwszy wolny	Primeiro livre
+Brak wolnych numerów hue.	Não há números de hue livres.
+Przypisz do ID: przycisk „Pierwszy wolny” wpisuje najniższy wolny numer hue.	Atribuir a ID: o botão “Primeiro livre” preenche o menor número de hue livre.
+Panele: pojedyncze okienko można zwęzić, przeciągając jego boczną krawędź.	Painéis: uma única janela pode ser estreitada arrastando a borda lateral.
+GENERUJ	GERAR
+Kolory programu…	Cores do programa…
+Kolory programu	Cores do programa
+Gotowe kolory	Cores prontas
+Gradienty	Degradês
+Własny kolor	Cor própria
+Kolor 1	Cor 1
+Kolor 2	Cor 2
+Jak reszta	Como o resto
+Najechanie myszą	Mouse em cima
+Zaznaczenie i kliknięcie	Seleção e clique
+Aktywne przyciski	Botões ativos
+Suwaki	Controles deslizantes
+Ptaszki i kropki	Caixas e pontos
+Ramka aktywnego pola	Borda do campo ativo
+Ramka podpowiedzi	Borda da dica
+Nagłówki w tekstach	Títulos nos textos
+Zakładki i linie paneli	Abas e linhas
+Paski nagłówków paneli	Barras de cabeçalho
+Linie zmiany rozmiaru	Linhas de redimensionamento
+Uchwyty pojedynczych okienek	Alças de cada janela
+Zwykłe przyciski	Botões comuns
+Tekst	Texto
+Tekst pomocniczy (szary)	Texto secundário (cinza)
+Tło Paperdoll	Fundo do Paperdoll
+Tło art	Fundo do art
+Tło podglądu animacji	Fundo da animação
+Ostatnio użyte	Usadas recentemente
+Okno główne	Janela principal
+Podpowiedź	Dica
+Okno profili	Janela de perfis
+Menu	Menu
+Podstawowe	Básicas
+Ramka pól wyboru	Borda das caixas
+Paski przewijania	Barras de rolagem
+Pokaż podgląd	Mostrar pré-visualização
+Wyłącz podgląd	Desativar pré-visualização
+Hue 0 to brak koloru - nie ma czego zmieniać.	Hue 0 é sem cor - não há nada para alterar.
+Pobrany plik jest uszkodzony. Spróbuj jeszcze raz.	O arquivo baixado está corrompido. Tente de novo.
+Jest nowa wersja, ale paczka dla tego systemu nie jest jeszcze gotowa. Spróbuj później.	Há uma versão nova, mas o pacote para este sistema ainda não está pronto. Tente mais tarde.
+Poprawki: AltGr+S wpisuje „ś”, bezpieczniejsze aktualizacje i konwerter, szybsza zakładka Body.	Correções: AltGr+S escreve “ś”, atualizações e conversor mais seguros, aba Body mais rápida.
+UOP ↔ MUL|W menu Opcje: przepakowuje art i gumpy, gdy inny program potrzebuje drugiego formatu. Zapisuje do wskazanego folderu.	UOP ↔ MUL|No menu Opções: reempacota art e gumps quando outro programa precisa do outro formato. Grava na pasta que você escolher.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue. „Pierwszy wolny” sam wpisuje najniższy wolny numer.	Atribuir a ID|Grava este hue novo no número escolhido. “Primeiro livre” preenche o menor número livre.
+Przedmiot nienoszony|Jego grafika pokazuje się w tym oknie zamiast postaci.	Item não equipável|A arte dele aparece nesta janela no lugar do personagem.
+Zwężanie|Przeciągnij boczną krawędź pojedynczego panelu, żeby zwęzić tylko jego.	Estreitar|Arraste a borda lateral de um painel para estreitar só ele.
+Wygląd programu ustawisz w menu Opcje, w pozycji „Kolory programu”.	A aparência do programa é ajustada no menu Opções, em “Cores do programa”.
+Elementy|Zaznacz po lewej to, co chcesz zmienić, także kilka naraz. „Podstawowe” zmienia kolor bazowy akcentów.	Elementos|Marque à esquerda o que deseja mudar, até vários de uma vez. “Básicas” muda a cor de destaque base.
+Kolory i gradienty|Wybierz gotowy, ostatnio użyty albo własny. Pole „Gradient” łączy dwa kolory.	Cores e degradês|Escolha uma pronta, uma usada recentemente ou a sua. A caixa “Degradê” mistura duas cores.
+Podgląd|Pomniejszone okna po prawej zmieniają się na żywo. Zawinięta strzałka je chowa i pokazuje.	Prévia|As janelas pequenas à direita mudam ao vivo. A seta curva esconde e mostra.
+Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub „Jak reszta” cofa zaznaczone elementy.	Botões|OK grava, Cancelar restaura a aparência anterior e “Padrão” ou “Como o resto” redefine os marcados.
+Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	Opções: nova janela “Cores do programa” com degradês, cores por elemento e prévia ao vivo.
+Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	Um item não equipável aparece na janela “Prévia no jogo”. O guia tem capturas novas.
+Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows: a partir desta versão é necessário Windows 10 de 64 bits ou mais novo.

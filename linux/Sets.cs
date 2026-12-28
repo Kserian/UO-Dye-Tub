@@ -1,11 +1,11 @@
 using System;
 using System.Collections.Generic;
-using System.Globalization;
 using System.IO;
 using System.Linq;
-using System.Text;
 using System.Threading.Tasks;
 using Avalonia.Controls;
+
+using Avalonia.Threading;
 
 namespace HueEditor
 {
@@ -27,7 +27,8 @@ namespace HueEditor
         {
             setBox = Ui.Combo(new string[0], -1);
             setBox.SelectionChanged += delegate { if (!fillingSets) FillSetList(); };
-            var manage = Ui.Row(Ui.Button(L.T("Nowy zestaw"), async () => await NewSet()), Ui.Button(L.T("Usuń zestaw"), DeleteSet));
+            var create = Ui.Button(L.T("Nowy zestaw"), async () => await NewSet());
+            var delete = Ui.Button(L.T("Usuń zestaw"), DeleteSet);
             var add = Ui.Button(L.T("Dodaj bieżący kolor"), () => { if (noColor) Status(L.T("Hue 0 to brak koloru - nie dodaje się go do zestawu.")); else AddToSet(current); }, L.T("Można też przeciągnąć kolor z listy „Kolory”"));
             var empty = Ui.Button(L.T("Dodaj pusty kolor"), AddEmptyToSet, L.T("Tworzy w zestawie nowy kolor bez ID; numer hue nadasz mu później"));
             setList = List(HueRow);
@@ -44,7 +45,22 @@ namespace HueEditor
             }, L.T("Wpisuje nowy kolor pod wybrany numer hue"));
             var random = Ui.Button(L.T("Losuj z zestawu"), RandomFromSet, L.T("Wybiera losowy kolor z zestawu"));
             var remove = Ui.Button(L.T("Usuń kolor z zestawu"), RemoveFromSet);
-            return Page(Ui.Stack(4, setBox, manage, add, empty), setList, Ui.Stack(4, assign, random, remove));
+            Ui.Glyph(add, "\uE710");
+            Ui.Glyph(empty, "\uE710");
+            Ui.Glyph(random, "\uE8B1");
+            Ui.Glyph(remove, "\uE74D");
+            var p = new Sheet(230, 320);
+            p.Put(setBox, 10, 10, 210, 24, Pin.TLR);
+            p.Put(create, 10, 40, 100, 28);
+            p.Put(delete, 114, 40, 100, 28);
+            p.Row(40, create, delete);
+            p.Put(add, 10, 72, 210, 28, Pin.TLR);
+            p.Put(empty, 10, 104, 210, 28, Pin.TLR);
+            p.Put(setList, 10, 138, 210, 74, Pin.Fill);
+            p.Put(assign, 10, 218, 210, 28, Pin.BLR);
+            p.Put(random, 10, 250, 210, 28, Pin.BLR);
+            p.Put(remove, 10, 282, 210, 28, Pin.BLR);
+            return p;
         }
 
         void LoadSets()
@@ -206,8 +222,41 @@ namespace HueEditor
             FillSets(null);
         }
 
+        readonly DispatcherTimer draftTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(600) };
+        bool typingName;
+
+        public void Rename(string name)
+        {
+            var old = Cur.Name;
+            Stack<HueEntry> past;
+            if (undo.TryGetValue(current, out past))
+                foreach (var h in past.Where(h => h.Name == old)) h.Name = name;
+            if (redo.TryGetValue(current, out past))
+                foreach (var h in past.Where(h => h.Name == old)) h.Name = name;
+            Cur.Name = name;
+            typingName = true;
+            RefreshHue();
+            typingName = false;
+        }
+
+        void SaveDraftsSoon()
+        {
+            draftTimer.Stop();
+            draftTimer.Tick -= DraftsDue;
+            draftTimer.Tick += DraftsDue;
+            draftTimer.Start();
+        }
+
+        void DraftsDue(object sender, EventArgs e) { SaveDrafts(); }
+
+        void FlushDrafts()
+        {
+            if (draftTimer.IsEnabled) SaveDrafts();
+        }
+
         void SaveDrafts()
         {
+            draftTimer.Stop();
             if (hues == null || uo == null) return;
             try { DraftStore.Save(DraftsFile, uo.Dir, hues, drafts, assigned); }
             catch (IOException) { Status(L.T("Nie udało się zapisać nowych kolorów.")); }
@@ -240,10 +289,18 @@ namespace HueEditor
             SaveSets();
         }
 
+        public string FirstFree()
+        {
+            for (int i = 1; i < hues.Real; i++)
+                if (hues.Hues[i].IsFree) return (i + 1).ToString();
+            Status(L.T("Brak wolnych numerów hue."));
+            return null;
+        }
+
         async void AskAssign(int draft)
         {
             if (!IsDraft(draft)) { Status(L.T("Ten kolor ma już ID: ") + (draft + 1) + "."); return; }
-            var text = await Ui.Prompt(this, L.T("Przypisz do ID hue (1-") + hues.Real + ")", "");
+            var text = await Ui.Prompt(this, L.T("Przypisz do ID hue (1-") + hues.Real + ")", "", L.T("Pierwszy wolny"), FirstFree);
             if (text == null) return;
             int id = ParseNumber(text);
             if (id < 1 || id > hues.Real) { Status(L.T("Podaj numer od 1 do ") + hues.Real + L.T(" (albo 0x...).")); return; }

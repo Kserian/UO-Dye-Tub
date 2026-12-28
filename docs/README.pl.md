@@ -27,6 +27,7 @@ Program sam informuje, gdy wyjdzie nowsza wersja.
 - Ręczne malowanie wszystkich 32 odcieni: gradienty, kopiowanie i wklejanie, cofanie i ponawianie
 - Podgląd na paperdollu, grafice przedmiotu i w animacji jak w grze (człowiek, elf, gargulec i stworzenia)
 - Zestawy hue, także z nowymi kolorami, które nie mają jeszcze numeru
+- Kolory programu: własne kolory i gradienty przycisków, podświetleń, tekstu, teł i innych elementów, z podglądem na żywo
 - Eksport do JPG: paperdoll, art i podgląd w grze
 - Odczyt plików klienta `.mul` i `.uop`, z konwerterem UOP ↔ MUL
 - Automatyczna kopia zapasowa `hues.mul` przed każdym zapisem
@@ -35,20 +36,22 @@ Program sam informuje, gdy wyjdzie nowsza wersja.
 
 ## Wymagania
 
-Windows z .NET Framework 4 albo 64-bitowy (x64) Linux z pulpitem. Potrzebne są też własne pliki klienta Ultimy Online.
+64-bitowy Windows 10 lub nowszy albo 64-bitowy (x64) Linux z pulpitem. Potrzebne są też własne pliki klienta Ultimy Online. Na Linuksie musi być zainstalowana biblioteka ICU (`libicu`); dystrybucje z pulpitem zwykle ją mają.
 
 ## Budowanie
 
+.NET 10 SDK.
+
+Windows:
+
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
+dotnet publish linux/UODyeTub.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
-SDK nie jest potrzebne: skrypt używa kompilatora C#, który jest częścią Windows.
-
-Wersja na Linuxa (.NET 10 SDK):
+Linux:
 
 ```
-dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
 ## Społeczność

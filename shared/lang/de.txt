@@ -175,7 +175,7 @@ Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Sternchen|Dies
 Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Eintrag 0|Kein Hue: das Item im Originalaussehen.
 Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Knöpfe|Kopieren und Einfügen übertragen einen ganzen Hue. Zurücksetzen holt die Version aus der Datei.
 Losowanie kolorów	Zufalls-Hues
-Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Wähle in der ersten Liste die Methode, in der zweiten den Typ, dann klick WÜRFELN oder drück R.
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij GENERUJ lub naciśnij R.	Wähle in der ersten Liste die Methode, in der zweiten den Typ, dann klick ERZEUGEN oder drück R.
 Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Verlauf|Fertige Stile von dunkel nach hell, z. B. Metall, Holz, Feuer, Gold.
 Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Variation des Hues|Verändert deinen Hue: dezent, kräftig oder nur eine Eigenschaft.
 Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	Eigene Farbe|Wähle eine Farbe im Farbwähler und erhalte passende Schatten und Lichter.
@@ -201,7 +201,6 @@ Zestawy kolorów	Hue-Sets
 Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Ein Set ist dein eigenes Regal für Hues, z. B. „Metalle“ oder „Eisig“.
 Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Hinzufügen|Per Knopf, durch Ziehen aus der Hue-Liste oder per Rechtsklick.
 Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Leerer Hue|Erstellt einen neuen Hue noch ohne Nummer, so wird nichts überschrieben.
-Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	ID zuweisen|Speichert diesen neuen Hue unter der gewählten Hue-Nummer.
 Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	Zufällig aus Set|Zeigt einen zufälligen Hue aus dem Set.
 Paperdoll&Art	Paperdoll&Art
 Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Vorschau des ausgerüsteten Charakters und des Items allein.
@@ -240,7 +239,6 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Rückgängig und wiederholen.
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Diese Anleitung. README.exe öffnet sie auch.
 Ustawienia|Leżą w folderze config obok programu.	Einstellungen|Liegen im Ordner config neben dem Programm.
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	Im Spiel|Nur Spieler mit derselben hues.mul sehen einen neuen Hue.
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	Für Entwickler|Neu bauen: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - Anleitung
 Wstecz	Zurück
 Dalej	Weiter
@@ -568,3 +566,63 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	Die Update-Frage
 Obsługa plików UOP z kompresją BWT.	Unterstützung für UOP-Dateien mit BWT-Kompression.
 Program sprawdza, czy jest nowsza wersja.	Das Programm prüft, ob es eine neuere Version gibt.
 Pierwsza publiczna wersja.	Erste öffentliche Version.
+Windows: program działa teraz na tym samym interfejsie co wersja na Linuksa.	Windows: Das Programm nutzt jetzt dieselbe Oberfläche wie die Linux-Version.
+Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux: Die Startfenster erscheinen nacheinander und auf dem Hauptbildschirm.
+Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux: Ein Klick auf das Fenster dahinter holt den Dialog wieder nach vorn.
+Pierwszy wolny	Erste freie
+Brak wolnych numerów hue.	Keine freien Hue-Nummern.
+Przypisz do ID: przycisk „Pierwszy wolny” wpisuje najniższy wolny numer hue.	ID zuweisen: Die Schaltfläche „Erste freie“ trägt die niedrigste freie Hue-Nummer ein.
+Panele: pojedyncze okienko można zwęzić, przeciągając jego boczną krawędź.	Fenster: Ein einzelnes Fenster lässt sich durch Ziehen am Seitenrand schmaler machen.
+GENERUJ	ERZEUGEN
+Kolory programu…	Programmfarben…
+Kolory programu	Programmfarben
+Gotowe kolory	Fertige Farben
+Gradienty	Verläufe
+Własny kolor	Eigene Farbe
+Kolor 1	Farbe 1
+Kolor 2	Farbe 2
+Jak reszta	Wie der Rest
+Najechanie myszą	Maus darüber
+Zaznaczenie i kliknięcie	Auswahl und Klick
+Aktywne przyciski	Aktive Schaltflächen
+Suwaki	Schieberegler
+Ptaszki i kropki	Häkchen und Punkte
+Ramka aktywnego pola	Rahmen des aktiven Felds
+Ramka podpowiedzi	Rahmen der Tooltips
+Nagłówki w tekstach	Überschriften in Texten
+Zakładki i linie paneli	Reiter und Linien
+Paski nagłówków paneli	Kopfleisten der Fenster
+Linie zmiany rozmiaru	Linien zur Größenänderung
+Uchwyty pojedynczych okienek	Griffe einzelner Fenster
+Zwykłe przyciski	Normale Schaltflächen
+Tekst	Text
+Tekst pomocniczy (szary)	Nebentext (grau)
+Tło Paperdoll	Hintergrund Paperdoll
+Tło art	Hintergrund Art
+Tło podglądu animacji	Hintergrund der Animation
+Ostatnio użyte	Zuletzt benutzt
+Okno główne	Hauptfenster
+Podpowiedź	Tooltip
+Okno profili	Profilfenster
+Menu	Menü
+Podstawowe	Grundfarben
+Ramka pól wyboru	Rahmen der Kontrollkästchen
+Paski przewijania	Bildlaufleisten
+Pokaż podgląd	Vorschau anzeigen
+Wyłącz podgląd	Vorschau ausschalten
+Hue 0 to brak koloru - nie ma czego zmieniać.	Hue 0 ist keine Farbe - es gibt nichts zu ändern.
+Pobrany plik jest uszkodzony. Spróbuj jeszcze raz.	Die heruntergeladene Datei ist beschädigt. Bitte erneut versuchen.
+Jest nowa wersja, ale paczka dla tego systemu nie jest jeszcze gotowa. Spróbuj później.	Es gibt eine neue Version, aber das Paket für dieses System ist noch nicht fertig. Bitte später erneut versuchen.
+Poprawki: AltGr+S wpisuje „ś”, bezpieczniejsze aktualizacje i konwerter, szybsza zakładka Body.	Korrekturen: AltGr+S schreibt „ś“, sicherere Updates und Konverter, schnellerer Body-Tab.
+UOP ↔ MUL|W menu Opcje: przepakowuje art i gumpy, gdy inny program potrzebuje drugiego formatu. Zapisuje do wskazanego folderu.	UOP ↔ MUL|Im Menü Optionen: packt Art und Gumps um, wenn ein anderes Programm das andere Format braucht. Schreibt in den gewählten Ordner.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue. „Pierwszy wolny” sam wpisuje najniższy wolny numer.	ID zuweisen|Speichert diesen neuen Hue unter der gewählten Nummer. „Erste freie“ trägt selbst die niedrigste freie Nummer ein.
+Przedmiot nienoszony|Jego grafika pokazuje się w tym oknie zamiast postaci.	Nicht tragbares Item|Seine Grafik erscheint in diesem Fenster anstelle des Charakters.
+Zwężanie|Przeciągnij boczną krawędź pojedynczego panelu, żeby zwęzić tylko jego.	Schmaler machen|Zieh an der Seitenkante eines einzelnen Panels, um nur dieses schmaler zu machen.
+Wygląd programu ustawisz w menu Opcje, w pozycji „Kolory programu”.	Das Aussehen des Programms stellst du im Menü Optionen unter „Programmfarben“ ein.
+Elementy|Zaznacz po lewej to, co chcesz zmienić, także kilka naraz. „Podstawowe” zmienia kolor bazowy akcentów.	Elemente|Hake links an, was du ändern willst, auch mehreres auf einmal. „Grundfarben“ ändert die grundlegende Akzentfarbe.
+Kolory i gradienty|Wybierz gotowy, ostatnio użyty albo własny. Pole „Gradient” łączy dwa kolory.	Farben und Verläufe|Wähle eine fertige, zuletzt benutzte oder eigene. Das Feld „Verlauf“ verbindet zwei Farben.
+Podgląd|Pomniejszone okna po prawej zmieniają się na żywo. Zawinięta strzałka je chowa i pokazuje.	Vorschau|Die kleinen Fenster rechts ändern sich sofort. Der gebogene Pfeil blendet sie aus und ein.
+Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub „Jak reszta” cofa zaznaczone elementy.	Schaltflächen|OK speichert, Abbrechen stellt das alte Aussehen her, „Standard“ oder „Wie der Rest“ setzt die angehakten zurück.
+Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	Optionen: neues Fenster „Programmfarben“ mit Verläufen, eigenen Farben je Element und Live-Vorschau.
+Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	Ein nicht tragbares Item erscheint im Fenster „Ingame-Vorschau“. Die Anleitung hat neue Screenshots.
+Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows: ab dieser Version ist 64-Bit-Windows 10 oder neuer erforderlich.

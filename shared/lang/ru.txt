@@ -175,7 +175,7 @@ Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Звёздоч
 Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Запись 0|Без hue: предмет в исходном виде.
 Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Кнопки|«Копировать» и «Вставить» переносят весь hue. «Вернуть» восстанавливает версию из файла.
 Losowanie kolorów	Случайные hue
-Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Выберите способ в первом списке и тип во втором, затем нажмите «СЛУЧАЙНО» или R.
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij GENERUJ lub naciśnij R.	Выберите способ в первом списке и тип во втором, затем нажмите «СОЗДАТЬ» или R.
 Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Градиент|Готовые стили от тёмного к светлому: Металл, Дерево, Огонь, Золото и др.
 Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Вариация текущего|Меняет имеющийся hue: мягко, сильно или только одно свойство.
 Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	От своего цвета|Выберите цвет в палитре и получите подходящие тени и блики.
@@ -201,7 +201,6 @@ Zestawy kolorów	Наборы hue
 Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Набор - ваша личная полка для hue, например «металлы» или «ледяные».
 Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Добавление|Кнопкой, перетаскиванием из списка hue или правой кнопкой мыши.
 Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Новый пустой hue|Создаёт hue без номера, поэтому ничего не перезаписывается.
-Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	Назначить на ID|Записывает новый hue под выбранный вами номер.
 Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	Случайный из набора|Показывает случайный hue из набора.
 Paperdoll&Art	Paperdoll&Art
 Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Вид одетого персонажа и отдельно предмета.
@@ -240,7 +239,6 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Отмена и повтор.
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Это руководство. Его также открывает README.exe.
 Ustawienia|Leżą w folderze config obok programu.	Настройки|Хранятся в папке config рядом с программой.
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	В игре|Новый hue увидят только игроки с тем же hues.mul.
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	Разработчикам|Сборка: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - как пользоваться
 Wstecz	Назад
 Dalej	Далее
@@ -568,3 +566,63 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	Вопрос о�
 Obsługa plików UOP z kompresją BWT.	Поддержка файлов UOP со сжатием BWT.
 Program sprawdza, czy jest nowsza wersja.	Программа проверяет, есть ли новая версия.
 Pierwsza publiczna wersja.	Первая публичная версия.
+Windows: program działa teraz na tym samym interfejsie co wersja na Linuksa.	Windows: программа теперь использует тот же интерфейс, что и версия для Linux.
+Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux: стартовые окна появляются по очереди и на основном мониторе.
+Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux: щелчок по окну позади возвращает диалог на передний план.
+Pierwszy wolny	1-й свободный
+Brak wolnych numerów hue.	Свободных номеров цвета нет.
+Przypisz do ID: przycisk „Pierwszy wolny” wpisuje najniższy wolny numer hue.	Назначить ID: кнопка «1-й свободный» вписывает наименьший свободный номер цвета.
+Panele: pojedyncze okienko można zwęzić, przeciągając jego boczną krawędź.	Панели: отдельное окно можно сузить, потянув за боковой край.
+GENERUJ	СОЗДАТЬ
+Kolory programu…	Цвета программы…
+Kolory programu	Цвета программы
+Gotowe kolory	Готовые цвета
+Gradienty	Градиенты
+Własny kolor	Свой цвет
+Kolor 1	Цвет 1
+Kolor 2	Цвет 2
+Jak reszta	Как остальное
+Najechanie myszą	Наведение мыши
+Zaznaczenie i kliknięcie	Выбор и щелчок
+Aktywne przyciski	Активные кнопки
+Suwaki	Ползунки
+Ptaszki i kropki	Галочки и точки
+Ramka aktywnego pola	Рамка активного поля
+Ramka podpowiedzi	Рамка подсказки
+Nagłówki w tekstach	Заголовки в текстах
+Zakładki i linie paneli	Вкладки и линии
+Paski nagłówków paneli	Полосы заголовков панелей
+Linie zmiany rozmiaru	Линии изменения размера
+Uchwyty pojedynczych okienek	Ручки отдельных окон
+Zwykłe przyciski	Обычные кнопки
+Tekst	Текст
+Tekst pomocniczy (szary)	Вспомогательный текст (серый)
+Tło Paperdoll	Фон Paperdoll
+Tło art	Фон art
+Tło podglądu animacji	Фон анимации
+Ostatnio użyte	Недавно использованные
+Okno główne	Главное окно
+Podpowiedź	Подсказка
+Okno profili	Окно профилей
+Menu	Меню
+Podstawowe	Основные
+Ramka pól wyboru	Рамка флажков
+Paski przewijania	Полосы прокрутки
+Pokaż podgląd	Показать предпросмотр
+Wyłącz podgląd	Отключить предпросмотр
+Hue 0 to brak koloru - nie ma czego zmieniać.	Hue 0 — это без цвета, менять нечего.
+Pobrany plik jest uszkodzony. Spróbuj jeszcze raz.	Загруженный файл повреждён. Попробуйте ещё раз.
+Jest nowa wersja, ale paczka dla tego systemu nie jest jeszcze gotowa. Spróbuj później.	Есть новая версия, но пакет для этой системы ещё не готов. Попробуйте позже.
+Poprawki: AltGr+S wpisuje „ś”, bezpieczniejsze aktualizacje i konwerter, szybsza zakładka Body.	Исправления: AltGr+S вводит «ś», более безопасные обновления и конвертер, быстрая вкладка Body.
+UOP ↔ MUL|W menu Opcje: przepakowuje art i gumpy, gdy inny program potrzebuje drugiego formatu. Zapisuje do wskazanego folderu.	UOP ↔ MUL|В меню «Опции»: перепаковывает art и gump, когда другой программе нужен второй формат. Результат пишется в выбранную папку.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue. „Pierwszy wolny” sam wpisuje najniższy wolny numer.	Назначить ID|Записывает новый hue под выбранным номером. «1-й свободный» сам подставит наименьший свободный номер.
+Przedmiot nienoszony|Jego grafika pokazuje się w tym oknie zamiast postaci.	Ненадеваемый предмет|Его изображение показывается в этом окне вместо персонажа.
+Zwężanie|Przeciągnij boczną krawędź pojedynczego panelu, żeby zwęzić tylko jego.	Сужение|Потяните боковой край отдельной панели, чтобы сузить только её.
+Wygląd programu ustawisz w menu Opcje, w pozycji „Kolory programu”.	Внешний вид настраивается в меню «Опции», пункт «Цвета программы».
+Elementy|Zaznacz po lewej to, co chcesz zmienić, także kilka naraz. „Podstawowe” zmienia kolor bazowy akcentów.	Элементы|Отметьте слева то, что хотите изменить, можно несколько сразу. «Основные» меняет базовый цвет акцентов.
+Kolory i gradienty|Wybierz gotowy, ostatnio użyty albo własny. Pole „Gradient” łączy dwa kolory.	Цвета и градиенты|Выберите готовый, недавний или свой. Флажок «Градиент» соединяет два цвета.
+Podgląd|Pomniejszone okna po prawej zmieniają się na żywo. Zawinięta strzałka je chowa i pokazuje.	Предпросмотр|Маленькие окна справа меняются сразу. Изогнутая стрелка скрывает и показывает их.
+Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub „Jak reszta” cofa zaznaczone elementy.	Кнопки|«OK» сохраняет, «Отмена» возвращает прежний вид, «Стандартный» или «Как остальное» сбрасывает отмеченное.
+Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	Опции: новое окно «Цвета программы» с градиентами, отдельными цветами элементов и предпросмотром.
+Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	Ненадеваемый предмет показывается в окне «Вид в игре». В инструкции новые снимки.
+Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows: начиная с этой версии нужна 64-разрядная Windows 10 или новее.

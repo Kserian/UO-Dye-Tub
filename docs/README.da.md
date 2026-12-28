@@ -27,6 +27,7 @@ Programmet giver besked, når der er en nyere version.
 - Manuel maling af alle 32 nuancer med gradienter, kopier og indsæt, fortryd og gentag
 - Forhåndsvisning på paperdoll, genstandsgrafik og animation i spillet (menneske, elver, gargoyle og væsener)
 - Farvesæt, også med nye farver uden ID
+- Programfarver: egne farver og forløb til knapper, fremhævninger, tekst, baggrunde m.m. med direkte eksempel
 - JPG-eksport af paperdoll, art og spilvisning
 - Læser klientfiler i `.mul` og `.uop`, med konverter UOP ↔ MUL
 - Automatisk sikkerhedskopi af `hues.mul` før hver gemning
@@ -35,20 +36,22 @@ Programmet giver besked, når der er en nyere version.
 
 ## Krav
 
-Windows med .NET Framework 4 eller 64-bit (x64) Linux med skrivebord. Du skal også have dine egne Ultima Online-klientfiler.
+64-bit Windows 10 eller nyere, eller 64-bit (x64) Linux med skrivebord. Du skal også have dine egne Ultima Online-klientfiler. På Linux skal ICU-biblioteket (`libicu`) være installeret; skrivebordsdistributioner har det som regel.
 
 ## Byg
 
+.NET 10 SDK.
+
+Windows:
+
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
+dotnet publish linux/UODyeTub.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
-SDK er ikke nødvendig: scriptet bruger C#-compileren, der følger med Windows.
-
-Linux-versionen (.NET 10 SDK):
+Linux:
 
 ```
-dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
 ## Fællesskab
