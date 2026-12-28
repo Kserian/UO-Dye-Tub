@@ -568,3 +568,5 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	欢迎窗口之�
 Obsługa plików UOP z kompresją BWT.	支持 BWT 压缩的 UOP 文件。
 Program sprawdza, czy jest nowsza wersja.	程序会检查是否有新版本。
 Pierwsza publiczna wersja.	首个公开版本。
+Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux：启动窗口依次出现在主显示器上。
+Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux：点击下面的窗口会让对话框回到最前面。

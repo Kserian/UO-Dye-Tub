@@ -66,13 +66,15 @@ namespace HueEditor
 
     public class WelcomeWindow : Window
     {
+        public bool Accepted;
+
         public WelcomeWindow()
         {
             Ui.Setup(this, App.Name, 540, 440);
             SizeToContent = SizeToContent.Height;
             CanResize = false;
             WindowStartupLocation = WindowStartupLocation.CenterScreen;
-            var go = Ui.Button(L.T("Przejdź do programu"), () => Close(true));
+            var go = Ui.Button(L.T("Przejdź do programu"), () => { Accepted = true; Close(true); });
             go.IsDefault = true;
             var content = Ui.Stack(12, new Image { Source = Ui.Picture("welcome.png"), Height = 205 },
                 new Border { Height = 1, Background = Ui.Border },
@@ -92,6 +94,13 @@ namespace HueEditor
         readonly TextBlock state = new TextBlock { TextWrapping = TextWrapping.Wrap }, saveState = new TextBlock { Foreground = Ui.Bad, TextWrapping = TextWrapping.Wrap };
         readonly RadioButton saveSame = new RadioButton(), saveOther = new RadioButton();
         public Profile Chosen;
+        public string Result;
+
+        void Finish(string result)
+        {
+            Result = result;
+            Close(result);
+        }
 
         static string Required
         {
@@ -165,14 +174,14 @@ namespace HueEditor
                 var code = L.Codes[language.SelectedIndex];
                 if (code == L.Saved(Program.Root)) return;
                 L.Save(Program.Root, code);
-                if (startup) { L.Language = code; Close("language"); }
+                if (startup) { L.Language = code; Finish("language"); }
                 else await Ui.Show(this, L.T("Język zmieni się po ponownym uruchomieniu programu."));
             };
             var help = Ui.Button(L.T("Instrukcja"), async () =>
             {
                 await new HelpWindow().ShowDialog(this);
                 var code = L.Saved(Program.Root);
-                if (startup && code != L.Language) { L.Language = code; Close("language"); }
+                if (startup && code != L.Language) { L.Language = code; Finish("language"); }
             });
             var news = Ui.Button(L.T("Co nowego"), async () => await new ChangelogWindow().ShowDialog(this));
             var ok = Ui.Button(L.T("Otwórz"), Accept);
@@ -263,7 +272,7 @@ namespace HueEditor
             list.Insert(0, p);
             SaveList();
             Chosen = p;
-            Close("ok");
+            Finish("ok");
         }
     }
 

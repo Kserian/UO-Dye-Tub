@@ -568,3 +568,5 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	更新の確認�
 Obsługa plików UOP z kompresją BWT.	BWT圧縮の UOP ファイルに対応。
 Program sprawdza, czy jest nowsza wersja.	新しいバージョンがあるか確認します。
 Pierwsza publiczna wersja.	最初の公開版。
+Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux：起動時のウィンドウが一つずつ、メインモニターに表示されます。
+Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux：背後のウィンドウをクリックすると、ダイアログが手前に戻ります。

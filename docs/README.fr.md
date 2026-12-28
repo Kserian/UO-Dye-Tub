@@ -35,7 +35,7 @@ Le programme vous prévient lorsqu'une version plus récente est disponible.
 
 ## Configuration requise
 
-Windows avec .NET Framework 4, ou Linux 64 bits (x64) avec un bureau. Il vous faut aussi vos propres fichiers client d'Ultima Online.
+Windows avec .NET Framework 4, ou Linux 64 bits (x64) avec un bureau. Il vous faut aussi vos propres fichiers client d'Ultima Online. Sous Linux, la bibliothèque ICU (`libicu`) doit être installée ; les distributions de bureau l’incluent généralement.
 
 ## Compilation
 

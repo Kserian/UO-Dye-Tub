@@ -53,18 +53,13 @@ namespace HueEditor
             Closing += OnClosingCheck;
         }
 
-        public async Task Start()
+        public async Task Start(Profile chosen = null)
         {
             LoadWorkspace();
-            if (!Promo.Joined && !await new WelcomeWindow().ShowDialog<bool>(this)) { Quit(); return; }
+
             Updater.Clean(Program.Folder);
             if (await Updater.AtStart(this)) { Quit(); return; }
-            if (Changelog.Unseen(Program.Root))
-            {
-                await new ChangelogWindow(true).ShowDialog(this);
-                Changelog.MarkSeen(Program.Root);
-            }
-            var profile = ProfileStore.Startup(SettingsFile);
+            var profile = chosen ?? ProfileStore.Startup(SettingsFile);
             if (profile != null && await OpenProfileFiles(profile)) Title = App.Name + " - " + profile.Name;
             else await ChooseProfile();
         }

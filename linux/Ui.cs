@@ -1,3 +1,4 @@
+using System.Linq;
 using System;
 using System.Collections.Generic;
 using System.Reflection;
@@ -141,6 +142,23 @@ namespace HueEditor
             var p = new StackPanel { Spacing = spacing };
             p.Children.AddRange(items);
             return p;
+        }
+
+        public static void ShowOnPrimary(Window window)
+        {
+            var screen = window.Screens.Primary ?? window.Screens.All.FirstOrDefault();
+            if (screen == null) { window.Show(); return; }
+            var state = window.WindowState;
+            window.WindowState = WindowState.Normal;
+            window.WindowStartupLocation = WindowStartupLocation.Manual;
+            var area = screen.WorkingArea;
+            var width = double.IsNaN(window.Width) ? 660 : window.Width;
+            var height = double.IsNaN(window.Height) ? 500 : window.Height;
+            window.Position = new PixelPoint(
+                area.X + Math.Max(0, (area.Width - (int)(width * screen.Scaling)) / 2),
+                area.Y + Math.Max(0, (area.Height - (int)(height * screen.Scaling)) / 2));
+            window.Show();
+            window.WindowState = state;
         }
 
         public static Task<int> Ask(Window owner, string text, params string[] buttons) { return Ask(owner, text, 0, buttons); }

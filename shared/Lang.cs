@@ -644,6 +644,8 @@ namespace HueEditor
             { "Klawisz Delete usuwa kolor z listy zestawu.", "The Delete key removes a colour from a set list." },
             { "Program pyta przed nadpisaniem profilu o tej samej nazwie.", "The program asks before overwriting a profile with the same name." },
             { "Poprawki: nieprzetłumaczony filtr plików i błąd przy braku Gumpidx.mul.", "Fixes: an untranslated file filter and an error when Gumpidx.mul is missing." },
+            { "Linux: okna startowe pojawiają się po kolei i na głównym monitorze.", "Linux: startup windows appear one at a time, on the primary monitor." },
+            { "Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.", "Linux: clicking the window underneath brings the dialog back to the front." },
             { "Wersja na Linuxa (x64).", "A Linux version (x64)." },
             { "Dwanaście języków.", "Twelve languages." },
             { "Język można zmienić także w oknie instrukcji.", "The language can also be changed in the guide window." },

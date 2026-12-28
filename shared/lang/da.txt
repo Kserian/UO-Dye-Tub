@@ -568,3 +568,5 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	Spørgsmålet om
 Obsługa plików UOP z kompresją BWT.	Understøttelse af UOP-filer med BWT-komprimering.
 Program sprawdza, czy jest nowsza wersja.	Programmet tjekker, om der er en nyere version.
 Pierwsza publiczna wersja.	Første offentlige version.
+Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux: startvinduerne vises et ad gangen og på den primære skærm.
+Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux: et klik på vinduet nedenunder henter dialogen frem igen.

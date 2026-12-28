@@ -35,7 +35,7 @@ Levy 制作の Ultima Online 用 hue エディターです。自分だけの色�
 
 ## 動作環境
 
-.NET Framework 4 を備えた Windows、またはデスクトップ環境のある 64 ビット (x64) Linux。ご自身の Ultima Online クライアントファイルも必要です。
+.NET Framework 4 を備えた Windows、またはデスクトップ環境のある 64 ビット (x64) Linux。ご自身の Ultima Online クライアントファイルも必要です。Linux では ICU ライブラリ (`libicu`) が必要です。デスクトップ向けディストリビューションには通常含まれています。
 
 ## ビルド
 

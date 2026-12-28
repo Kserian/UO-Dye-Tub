@@ -35,7 +35,7 @@ Das Programm meldet, wenn es eine neuere Version gibt.
 
 ## Voraussetzungen
 
-Windows mit .NET Framework 4 oder 64-Bit-Linux (x64) mit Desktop. Außerdem brauchst du deine eigenen Ultima-Online-Clientdateien.
+Windows mit .NET Framework 4 oder 64-Bit-Linux (x64) mit Desktop. Außerdem brauchst du deine eigenen Ultima-Online-Clientdateien. Unter Linux muss die ICU-Bibliothek (`libicu`) installiert sein; Desktop-Distributionen bringen sie meist mit.
 
 ## Selbst bauen
 

@@ -24,6 +24,9 @@ namespace HueEditor
 
         public static readonly Entry[] Entries =
         {
+            new Entry("1.6.5",
+                "Linux: okna startowe pojawiają się po kolei i na głównym monitorze.",
+                "Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch."),
             new Entry("1.6.4",
                 "Okno „Co nowego”: pokazuje się po aktualizacji, a później otworzysz je z okna wyboru profilu.",
                 "Windows: w folderze tylko do odczytu okno powitalne nie wraca już przy każdym starcie.",

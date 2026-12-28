@@ -35,7 +35,7 @@ Il programma avvisa quando è disponibile una versione più recente.
 
 ## Requisiti
 
-Windows con .NET Framework 4, oppure Linux a 64 bit (x64) con ambiente desktop. Servono anche i propri file del client di Ultima Online.
+Windows con .NET Framework 4, oppure Linux a 64 bit (x64) con ambiente desktop. Servono anche i propri file del client di Ultima Online. Su Linux deve essere installata la libreria ICU (`libicu`); le distribuzioni desktop di solito la includono.
 
 ## Compilazione
 

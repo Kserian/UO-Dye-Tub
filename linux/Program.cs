@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Avalonia;
@@ -45,6 +46,11 @@ namespace HueEditor
             Styles.Add(fluent);
             RequestedThemeVariant = ThemeVariant.Dark;
             Ui.AddStyles(this);
+            Window.WindowOpenedEvent.AddClassHandler<Window>((window, opened) => window.Activated += delegate
+            {
+                var dialog = window.OwnedWindows.LastOrDefault(w => w.IsDialog && w.IsVisible);
+                if (dialog != null) Dispatcher.UIThread.Post(dialog.Activate);
+            });
         }
 
         public override void OnFrameworkInitializationCompleted()
@@ -55,18 +61,59 @@ namespace HueEditor
                 if (Program.HelpOnly) desktop.MainWindow = new HelpWindow();
                 else
                 {
-                    var main = new MainWindow();
-                    desktop.MainWindow = main;
                     Config.Migrate(Program.Root);
+                    desktop.ShutdownMode = ShutdownMode.OnExplicitShutdown;
                     Dispatcher.UIThread.UnhandledException += delegate(object s, DispatcherUnhandledExceptionEventArgs e)
                     {
                         e.Handled = true;
                         var ignored = Ui.Show(desktop.MainWindow, L.T("Błąd: ") + e.Exception.Message);
                     };
-                    main.Opened += async delegate { await main.Start(); };
+                    Dispatcher.UIThread.Post(() => Startup(desktop));
                 }
             }
             base.OnFrameworkInitializationCompleted();
+        }
+
+        static async void Startup(IClassicDesktopStyleApplicationLifetime desktop)
+        {
+            if (!Promo.Joined)
+            {
+                var welcome = new WelcomeWindow();
+                desktop.MainWindow = welcome;
+                await Alone(welcome);
+                if (!welcome.Accepted) { desktop.Shutdown(); return; }
+            }
+            if (Changelog.Unseen(Program.Root))
+            {
+                var news = new ChangelogWindow(true);
+                desktop.MainWindow = news;
+                await Alone(news);
+                Changelog.MarkSeen(Program.Root);
+            }
+            var settings = Config.Profiles(Program.Root);
+            var profile = ProfileStore.Startup(settings);
+            while (profile == null)
+            {
+                var chooser = new ProfileWindow(settings, true);
+                desktop.MainWindow = chooser;
+                await Alone(chooser);
+                if (chooser.Result == "language") continue;
+                if (chooser.Result != "ok") { desktop.Shutdown(); return; }
+                profile = chooser.Chosen;
+            }
+            var main = new MainWindow();
+            desktop.MainWindow = main;
+            main.Opened += async delegate { await main.Start(profile); };
+            Ui.ShowOnPrimary(main);
+            desktop.ShutdownMode = ShutdownMode.OnLastWindowClose;
+        }
+
+        static Task Alone(Window window)
+        {
+            var done = new TaskCompletionSource();
+            window.Closed += delegate { done.TrySetResult(); };
+            Ui.ShowOnPrimary(window);
+            return done.Task;
         }
     }
 }

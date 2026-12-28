@@ -35,7 +35,7 @@ Program sam informuje, gdy wyjdzie nowsza wersja.
 
 ## Wymagania
 
-Windows z .NET Framework 4 albo 64-bitowy (x64) Linux z pulpitem. Potrzebne są też własne pliki klienta Ultimy Online.
+Windows z .NET Framework 4 albo 64-bitowy (x64) Linux z pulpitem. Potrzebne są też własne pliki klienta Ultimy Online. Na Linuksie musi być zainstalowana biblioteka ICU (`libicu`); dystrybucje z pulpitem zwykle ją mają.
 
 ## Budowanie
 

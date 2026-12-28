@@ -35,7 +35,7 @@ Levy 制作的 Ultima Online hue 编辑器。调出自己的颜色，先在 pape
 
 ## 系统要求
 
-装有 .NET Framework 4 的 Windows，或带桌面环境的 64 位 (x64) Linux。还需要你自己的 Ultima Online 客户端文件。
+装有 .NET Framework 4 的 Windows，或带桌面环境的 64 位 (x64) Linux。还需要你自己的 Ultima Online 客户端文件。Linux 上需要安装 ICU 库 (`libicu`)，桌面发行版通常已自带。
 
 ## 构建
 

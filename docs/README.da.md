@@ -35,7 +35,7 @@ Programmet giver besked, når der er en nyere version.
 
 ## Krav
 
-Windows med .NET Framework 4 eller 64-bit (x64) Linux med skrivebord. Du skal også have dine egne Ultima Online-klientfiler.
+Windows med .NET Framework 4 eller 64-bit (x64) Linux med skrivebord. Du skal også have dine egne Ultima Online-klientfiler. På Linux skal ICU-biblioteket (`libicu`) være installeret; skrivebordsdistributioner har det som regel.
 
 ## Byg
 
