@@ -5,13 +5,15 @@ namespace HueEditor
 {
     public static class Bwt
     {
+        const uint LengthKey = 0x8E2C9A3D;
+
         public static byte[] Decode(byte[] data)
         {
-            if (data.Length < 1029) throw new InvalidDataException("BWT");
+            if (data.Length < 1028) throw new InvalidDataException("BWT");
             var table = new byte[256];
             for (int i = 0; i < 256; i++) table[i] = (byte)i;
             var list = new byte[data.Length - 4];
-            for (int i = 0; i < data.Length - 5; i++)
+            for (int i = 0; i < list.Length; i++)
             {
                 int at = data[4 + i];
                 byte v = table[at];
@@ -28,7 +30,7 @@ namespace HueEditor
                 if (count[i] < 0) throw new InvalidDataException("BWT");
                 total += count[i];
             }
-            if (total > list.Length - 1024) throw new InvalidDataException("BWT");
+            if (total > list.Length - 1024 || total != (BitConverter.ToUInt32(data, 0) ^ LengthKey)) throw new InvalidDataException("BWT");
             var result = new byte[total];
             if (total == 0) return result;
 

@@ -626,3 +626,4 @@ Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub
 Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	オプション：「プログラムの色」ウィンドウを追加。グラデーション、項目ごとの色、ライブプレビュー対応。
 Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	装備できないアイテムは「ゲーム内プレビュー」に表示されます。ガイドの画像を更新しました。
 Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows：このバージョンから64ビット版の Windows 10 以降が必要です。
+Poprawka: rozpakowywanie plików UOP z kompresją BWT (metoda z UOFiddlera).	修正：BWT圧縮されたUOPファイルの展開（UOFiddlerの方式）。

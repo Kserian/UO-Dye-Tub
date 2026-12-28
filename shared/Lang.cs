@@ -424,6 +424,7 @@ namespace HueEditor
             { "Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.", "Options: a new “Program colors” window with gradients, separate colors for elements and a live preview." },
             { "Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.", "A non-wearable item is shown in the “In game preview” window. The guide has new screenshots." },
             { "Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.", "Windows: from this version on, 64-bit Windows 10 or newer is required." },
+            { "Poprawka: rozpakowywanie plików UOP z kompresją BWT (metoda z UOFiddlera).", "Fix: unpacking UOP files with BWT compression (method from UOFiddler)." },
             { "Kolory programu…", "Program colors…" },
             { "Kolory programu", "Program colors" },
             { "Gotowe kolory", "Ready colors" },

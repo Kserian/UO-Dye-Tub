@@ -4,14 +4,6 @@
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>uo-dye-tub</AssemblyName>
     <AssemblyName Condition="$(RuntimeIdentifier.StartsWith('win'))">UO Dye Tub</AssemblyName>
-    <AssemblyName Condition="$(RuntimeIdentifier.StartsWith('win'))">UO Dye Tub</AssemblyName>
-    <AssemblyName Condition="$(RuntimeIdentifier.StartsWith('win'))">UO Dye Tub</AssemblyName>
-    <AssemblyName Condition="$(RuntimeIdentifier.StartsWith('win'))">UO Dye Tub</AssemblyName>
-    <AssemblyName Condition="$(RuntimeIdentifier.StartsWith('win'))">UO Dye Tub</AssemblyName>
-    <AssemblyName Condition="$(RuntimeIdentifier.StartsWith('win'))">UO Dye Tub</AssemblyName>
-    <AssemblyName Condition="$(RuntimeIdentifier.StartsWith('win'))">UO Dye Tub</AssemblyName>
-    <AssemblyName Condition="$(RuntimeIdentifier.StartsWith('win'))">UO Dye Tub</AssemblyName>
-    <AssemblyName Condition="$(RuntimeIdentifier.StartsWith('win'))">UO Dye Tub</AssemblyName>
     <RootNamespace>HueEditor</RootNamespace>
     <Nullable>disable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>

@@ -24,6 +24,8 @@ namespace HueEditor
 
         public static readonly Entry[] Entries =
         {
+            new Entry("1.6.7",
+                "Poprawka: rozpakowywanie plików UOP z kompresją BWT (metoda z UOFiddlera)."),
             new Entry("1.6.6",
                 "Windows: program działa teraz na tym samym interfejsie co wersja na Linuksa.",
                 "Przypisz do ID: przycisk „Pierwszy wolny” wpisuje najniższy wolny numer hue.",
