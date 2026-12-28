@@ -175,7 +175,7 @@ Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Stjerne|Denne 
 Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Post 0|Ingen hue: genstanden i sit oprindelige udseende.
 Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Knapper|Kopiér og Sæt ind flytter en hel hue. Gendan henter versionen fra filen.
 Losowanie kolorów	Tilfældige hues
-Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Vælg en metode i den første liste og typen i den anden, og klik så TILFÆLDIG eller tryk R.
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij GENERUJ lub naciśnij R.	Vælg en metode i den første liste og typen i den anden, og klik så GENERER eller tryk R.
 Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Gradient|Færdige stilarter fra mørk til lys, fx Metal, Træ, Ild, Guld.
 Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Variation af nuv.|Omarbejder din hue: diskret, kraftigt eller kun én egenskab.
 Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	Egen farve|Vælg en farve med farvevælgeren og få skygger og højlys, der passer.
@@ -201,7 +201,6 @@ Zestawy kolorów	Hue-sæt
 Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Et sæt er din egen hylde til hues, fx “metaller” eller “isfarver”.
 Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Tilføj|Med knappen, ved at trække fra hue-listen eller med et højreklik.
 Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Tilføj tom hue|Opretter en ny hue uden nummer, så intet bliver overskrevet.
-Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	Tildel til ID|Gemmer den nye hue under det hue-nummer, du vælger.
 Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	Tilfældig fra sæt|Viser en tilfældig hue fra sættet.
 Paperdoll&Art	Paperdoll&Art
 Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Visning af figuren med udstyr og af genstanden alene.
@@ -240,7 +239,6 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Fortryd og gentag.
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Denne vejledning. README.exe åbner den også.
 Ustawienia|Leżą w folderze config obok programu.	Indstillinger|Gemmes i mappen config ved siden af programmet.
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	I spillet|Kun spillere med samme hues.mul kan se en ny hue.
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	For udviklere|Genbyg: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - sådan bruges det
 Wstecz	Tilbage
 Dalej	Næste
@@ -568,5 +566,63 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	Spørgsmålet om
 Obsługa plików UOP z kompresją BWT.	Understøttelse af UOP-filer med BWT-komprimering.
 Program sprawdza, czy jest nowsza wersja.	Programmet tjekker, om der er en nyere version.
 Pierwsza publiczna wersja.	Første offentlige version.
+Windows: program działa teraz na tym samym interfejsie co wersja na Linuksa.	Windows: programmet bruger nu samme brugerflade som Linux-versionen.
 Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux: startvinduerne vises et ad gangen og på den primære skærm.
 Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux: et klik på vinduet nedenunder henter dialogen frem igen.
+Pierwszy wolny	Første ledige
+Brak wolnych numerów hue.	Ingen ledige hue-numre.
+Przypisz do ID: przycisk „Pierwszy wolny” wpisuje najniższy wolny numer hue.	Tildel til ID: knappen „Første ledige” indsætter det laveste ledige hue-nummer.
+Panele: pojedyncze okienko można zwęzić, przeciągając jego boczną krawędź.	Paneler: et enkelt vindue kan gøres smallere ved at trække i sidekanten.
+GENERUJ	GENERER
+Kolory programu…	Programfarver…
+Kolory programu	Programfarver
+Gotowe kolory	Færdige farver
+Gradienty	Gradienter
+Własny kolor	Egen farve
+Kolor 1	Farve 1
+Kolor 2	Farve 2
+Jak reszta	Som resten
+Najechanie myszą	Mus over
+Zaznaczenie i kliknięcie	Markering og klik
+Aktywne przyciski	Aktive knapper
+Suwaki	Skydere
+Ptaszki i kropki	Flueben og prikker
+Ramka aktywnego pola	Kant på aktivt felt
+Ramka podpowiedzi	Kant på værktøjstip
+Nagłówki w tekstach	Overskrifter i tekster
+Zakładki i linie paneli	Panelfaner og linjer
+Paski nagłówków paneli	Panelernes toplinjer
+Linie zmiany rozmiaru	Linjer til størrelse
+Uchwyty pojedynczych okienek	Greb på enkelte vinduer
+Zwykłe przyciski	Almindelige knapper
+Tekst	Tekst
+Tekst pomocniczy (szary)	Sekundær tekst (grå)
+Tło Paperdoll	Baggrund for Paperdoll
+Tło art	Baggrund for art
+Tło podglądu animacji	Baggrund for animationen
+Ostatnio użyte	Senest brugte
+Okno główne	Hovedvindue
+Podpowiedź	Værktøjstip
+Okno profili	Profilvindue
+Menu	Menu
+Podstawowe	Grundlæggende
+Ramka pól wyboru	Kant på afkrydsningsfelter
+Paski przewijania	Rullepaneler
+Pokaż podgląd	Vis eksempel
+Wyłącz podgląd	Slå eksempel fra
+Hue 0 to brak koloru - nie ma czego zmieniać.	Hue 0 er ingen farve - der er intet at ændre.
+Pobrany plik jest uszkodzony. Spróbuj jeszcze raz.	Den hentede fil er beskadiget. Prøv igen.
+Jest nowa wersja, ale paczka dla tego systemu nie jest jeszcze gotowa. Spróbuj później.	Der er en ny version, men pakken til dette system er ikke klar endnu. Prøv igen senere.
+Poprawki: AltGr+S wpisuje „ś”, bezpieczniejsze aktualizacje i konwerter, szybsza zakładka Body.	Rettelser: AltGr+S skriver „ś”, sikrere opdateringer og konverter, hurtigere Body-fane.
+UOP ↔ MUL|W menu Opcje: przepakowuje art i gumpy, gdy inny program potrzebuje drugiego formatu. Zapisuje do wskazanego folderu.	UOP ↔ MUL|I menuen Indstillinger: ompakker art og gumps, når et andet program har brug for det andet format. Skriver til den mappe, du vælger.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue. „Pierwszy wolny” sam wpisuje najniższy wolny numer.	Tildel til ID|Gemmer den nye hue under det valgte nummer. „Første ledige” indsætter selv det laveste ledige nummer.
+Przedmiot nienoszony|Jego grafika pokazuje się w tym oknie zamiast postaci.	Genstand der ikke kan bæres|Dens grafik vises i dette vindue i stedet for figuren.
+Zwężanie|Przeciągnij boczną krawędź pojedynczego panelu, żeby zwęzić tylko jego.	Smallere|Træk i sidekanten af et enkelt panel for kun at gøre det smallere.
+Wygląd programu ustawisz w menu Opcje, w pozycji „Kolory programu”.	Programmets udseende indstiller du i menuen Indstillinger under „Programfarver”.
+Elementy|Zaznacz po lewej to, co chcesz zmienić, także kilka naraz. „Podstawowe” zmienia kolor bazowy akcentów.	Elementer|Sæt flueben til venstre ved det, du vil ændre, gerne flere på én gang. „Grundlæggende” ændrer den grundlæggende accentfarve.
+Kolory i gradienty|Wybierz gotowy, ostatnio użyty albo własny. Pole „Gradient” łączy dwa kolory.	Farver og forløb|Vælg en færdig, en senest brugt eller din egen. Feltet „Gradient” blander to farver.
+Podgląd|Pomniejszone okna po prawej zmieniają się na żywo. Zawinięta strzałka je chowa i pokazuje.	Eksempel|De små vinduer til højre ændres med det samme. Den buede pil skjuler og viser dem.
+Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub „Jak reszta” cofa zaznaczone elementy.	Knapper|OK gemmer, Annuller gendanner det tidligere udseende, og „Standard” eller „Som resten” nulstiller de markerede.
+Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	Indstillinger: nyt vindue „Programfarver” med forløb, egne farver for elementer og direkte eksempel.
+Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	En genstand, der ikke kan bæres, vises i vinduet „Visning i spillet”. Vejledningen har nye skærmbilleder.
+Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows: fra denne version kræves 64-bit Windows 10 eller nyere.

@@ -27,6 +27,7 @@
 - Ручне малювання всіх 32 відтінків: градієнти, копіювання та вставлення, скасування й повтор
 - Перегляд на paperdoll, зображенні предмета та в анімації як у грі (людина, ельф, гаргулья та істоти)
 - Набори кольорів, зокрема нові кольори без ID
+- Кольори програми: власні кольори та градієнти кнопок, підсвічувань, тексту, тла тощо з переглядом наживо
 - Експорт у JPG: paperdoll, art і вигляд у грі
 - Читає файли клієнта `.mul` і `.uop`, має конвертер UOP ↔ MUL
 - Автоматична резервна копія `hues.mul` перед кожним збереженням
@@ -35,20 +36,22 @@
 
 ## Вимоги
 
-Windows із .NET Framework 4 або 64-бітний (x64) Linux із графічним середовищем. Також потрібні ваші власні файли клієнта Ultima Online. У Linux має бути встановлена бібліотека ICU (`libicu`); у настільних дистрибутивах вона зазвичай уже є.
+64-розрядна Windows 10 або новіша, або 64-бітний (x64) Linux із графічним середовищем. Також потрібні ваші власні файли клієнта Ultima Online. У Linux має бути встановлена бібліотека ICU (`libicu`); у настільних дистрибутивах вона зазвичай уже є.
 
 ## Збірка
 
+.NET 10 SDK.
+
+Windows:
+
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
+dotnet publish linux/UODyeTub.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
-SDK не потрібен: скрипт використовує компілятор C#, що входить до Windows.
-
-Версія для Linux (.NET 10 SDK):
+Linux:
 
 ```
-dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
 ## Спільнота

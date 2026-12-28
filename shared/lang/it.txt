@@ -175,7 +175,7 @@ Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Asterisco|Ques
 Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Voce 0|Nessun hue: l'oggetto con il suo aspetto originale.
 Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Pulsanti|Copia e Incolla spostano un intero hue. Ripristina riporta la versione del file.
 Losowanie kolorów	Hue casuali
-Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Scegli un metodo nel primo elenco e il tipo nel secondo, poi clicca CASUALE o premi R.
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij GENERUJ lub naciśnij R.	Scegli un metodo nel primo elenco e il tipo nel secondo, poi clicca GENERA o premi R.
 Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Sfumatura|Stili pronti dallo scuro al chiaro, come Metallo, Legno, Fuoco, Oro.
 Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Variazione|Rielabora l'hue che hai: poco, molto o una sola proprietà.
 Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	Colore tuo|Scegli un colore col selettore e ottieni ombre e luci abbinate.
@@ -201,7 +201,6 @@ Zestawy kolorów	Set di hue
 Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Un set è il tuo scaffale personale per gli hue, es. “metalli” o “ghiacciati”.
 Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Aggiunta|Col pulsante, trascinando dall'elenco hue o col tasto destro.
 Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Aggiungi hue vuoto|Crea un nuovo hue ancora senza numero, così nulla viene sovrascritto.
-Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	Assegna a ID|Salva quel nuovo hue nel numero di hue che scegli.
 Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	A caso dal set|Mostra un hue a caso dal set.
 Paperdoll&Art	Paperdoll&Art
 Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Anteprima del personaggio equipaggiato e del solo oggetto.
@@ -240,7 +239,6 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Annulla e ripeti.
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Questa guida. La apre anche README.exe.
 Ustawienia|Leżą w folderze config obok programu.	Impostazioni|Si trovano nella cartella config accanto al programma.
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	In gioco|Solo i giocatori con lo stesso hues.mul vedranno un nuovo hue.
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	Per sviluppatori|Ricompilare: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - come si usa
 Wstecz	Indietro
 Dalej	Avanti
@@ -568,5 +566,63 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	La richiesta di 
 Obsługa plików UOP z kompresją BWT.	Supporto ai file UOP con compressione BWT.
 Program sprawdza, czy jest nowsza wersja.	Il programma controlla se esiste una versione più recente.
 Pierwsza publiczna wersja.	Prima versione pubblica.
+Windows: program działa teraz na tym samym interfejsie co wersja na Linuksa.	Windows: il programma usa ora la stessa interfaccia della versione Linux.
 Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux: le finestre di avvio compaiono una alla volta, sullo schermo principale.
 Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux: un clic sulla finestra sottostante riporta la finestra di dialogo in primo piano.
+Pierwszy wolny	Primo libero
+Brak wolnych numerów hue.	Nessun numero hue libero.
+Przypisz do ID: przycisk „Pierwszy wolny” wpisuje najniższy wolny numer hue.	Assegna a ID: il pulsante «Primo libero» inserisce il numero hue libero più basso.
+Panele: pojedyncze okienko można zwęzić, przeciągając jego boczną krawędź.	Pannelli: una singola finestra si può restringere trascinando il bordo laterale.
+GENERUJ	GENERA
+Kolory programu…	Colori del programma…
+Kolory programu	Colori del programma
+Gotowe kolory	Colori pronti
+Gradienty	Sfumature
+Własny kolor	Colore personale
+Kolor 1	Colore 1
+Kolor 2	Colore 2
+Jak reszta	Come il resto
+Najechanie myszą	Mouse sopra
+Zaznaczenie i kliknięcie	Selezione e clic
+Aktywne przyciski	Pulsanti attivi
+Suwaki	Cursori
+Ptaszki i kropki	Spunte e pallini
+Ramka aktywnego pola	Bordo del campo attivo
+Ramka podpowiedzi	Bordo dei suggerimenti
+Nagłówki w tekstach	Titoli nei testi
+Zakładki i linie paneli	Schede e linee
+Paski nagłówków paneli	Barre di intestazione
+Linie zmiany rozmiaru	Linee di ridimensionamento
+Uchwyty pojedynczych okienek	Maniglie delle finestre
+Zwykłe przyciski	Pulsanti normali
+Tekst	Testo
+Tekst pomocniczy (szary)	Testo secondario (grigio)
+Tło Paperdoll	Sfondo del Paperdoll
+Tło art	Sfondo dell’art
+Tło podglądu animacji	Sfondo dell’animazione
+Ostatnio użyte	Usati di recente
+Okno główne	Finestra principale
+Podpowiedź	Suggerimento
+Okno profili	Finestra dei profili
+Menu	Menu
+Podstawowe	Di base
+Ramka pól wyboru	Bordo delle caselle
+Paski przewijania	Barre di scorrimento
+Pokaż podgląd	Mostra anteprima
+Wyłącz podgląd	Disattiva anteprima
+Hue 0 to brak koloru - nie ma czego zmieniać.	Hue 0 significa nessun colore: non c’è nulla da modificare.
+Pobrany plik jest uszkodzony. Spróbuj jeszcze raz.	Il file scaricato è danneggiato. Riprova.
+Jest nowa wersja, ale paczka dla tego systemu nie jest jeszcze gotowa. Spróbuj później.	C’è una nuova versione, ma il pacchetto per questo sistema non è ancora pronto. Riprova più tardi.
+Poprawki: AltGr+S wpisuje „ś”, bezpieczniejsze aktualizacje i konwerter, szybsza zakładka Body.	Correzioni: AltGr+S scrive «ś», aggiornamenti e convertitore più sicuri, scheda Body più veloce.
+UOP ↔ MUL|W menu Opcje: przepakowuje art i gumpy, gdy inny program potrzebuje drugiego formatu. Zapisuje do wskazanego folderu.	UOP ↔ MUL|Nel menu Opzioni: riconverte art e gump quando un altro programma richiede l’altro formato. Scrive nella cartella scelta.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue. „Pierwszy wolny” sam wpisuje najniższy wolny numer.	Assegna a ID|Salva questo nuovo hue nel numero scelto. «Primo libero» inserisce il numero libero più basso.
+Przedmiot nienoszony|Jego grafika pokazuje się w tym oknie zamiast postaci.	Oggetto non indossabile|La sua grafica appare in questa finestra al posto del personaggio.
+Zwężanie|Przeciągnij boczną krawędź pojedynczego panelu, żeby zwęzić tylko jego.	Restringere|Trascina il bordo laterale di un singolo pannello per restringere solo quello.
+Wygląd programu ustawisz w menu Opcje, w pozycji „Kolory programu”.	L’aspetto del programma si imposta nel menu Opzioni, alla voce «Colori del programma».
+Elementy|Zaznacz po lewej to, co chcesz zmienić, także kilka naraz. „Podstawowe” zmienia kolor bazowy akcentów.	Elementi|Spunta a sinistra ciò che vuoi cambiare, anche più voci insieme. «Di base» cambia il colore di accento principale.
+Kolory i gradienty|Wybierz gotowy, ostatnio użyty albo własny. Pole „Gradient” łączy dwa kolory.	Colori e sfumature|Scegli un colore pronto, usato di recente o tuo. La casella «Sfumatura» unisce due colori.
+Podgląd|Pomniejszone okna po prawej zmieniają się na żywo. Zawinięta strzałka je chowa i pokazuje.	Anteprima|Le piccole finestre a destra cambiano dal vivo. La freccia curva le nasconde e le mostra.
+Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub „Jak reszta” cofa zaznaczone elementy.	Pulsanti|OK salva, Annulla ripristina l’aspetto precedente, «Predefinito» o «Come il resto» azzera le voci spuntate.
+Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	Opzioni: nuova finestra «Colori del programma» con sfumature, colori per elemento e anteprima dal vivo.
+Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	Un oggetto non indossabile appare nella finestra «Anteprima in gioco». La guida ha nuove schermate.
+Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows: da questa versione serve Windows 10 a 64 bit o successivo.

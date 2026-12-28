@@ -72,9 +72,10 @@ namespace HueEditor
             Window[] dialogs =
             {
                 new WelcomeWindow(), new ProfileWindow(Config.Profiles(work), true), new SavedWindow(2, Path.Combine(work, "hues.mul"), null),
-                new ToolsWindow(""), new HelpWindow(), new ChangelogWindow()
+                new ToolsWindow(""), new HelpWindow(), new ChangelogWindow(), new FolderDialog("Test", work),
+                new FileDialog(true, L.T("Zapisz jako"), "hues.mul|*.mul", work, "hues.mul")
             };
-            string[] names = { "welcome", "profile", "saved", "tools", "help", "changelog" };
+            string[] names = { "welcome", "profile", "saved", "tools", "help", "changelog", "folder", "file" };
             for (int i = 0; i < dialogs.Length; i++)
             {
                 dialogs[i].Show();
@@ -97,19 +98,31 @@ namespace HueEditor
                 "/releases/download/v9.0.0/UO-Dye-Tub.zip\"},{\"browser_download_url\":\"https://github.com/" + Updater.Repository +
                 "/releases/download/v9.0.0/UO-Dye-Tub-linux-x64-v9.0.0.tar.gz\"}]}";
             var info = Updater.Parse(json);
-            Check(info != null && info.Version == "9.0.0" && info.Url.EndsWith(".tar.gz") && Updater.Newer(info.Version, App.Version), "update check picks the Linux archive");
+            bool windows = OperatingSystem.IsWindows();
+            var program = windows ? Updater.WindowsProgram : Updater.Program;
+            var pending = Updater.Parse("{\"tag_name\":\"v9.0.0\",\"assets\":[]}");
+            Check(pending != null && pending.Url == null, "new release without a package is noticed");
+            var data = new byte[] { 1, 2, 3 };
+            var digest = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(data));
+            var signed = Updater.Parse(json.Replace("{\"browser_download_url\"", "{\"size\":3,\"digest\":\"sha256:" + digest + "\",\"browser_download_url\""));
+            Check(Updater.Matches(data, signed) && !Updater.Matches(new byte[] { 1, 2, 4 }, signed) && !Updater.Matches(new byte[] { 1 }, signed), "download is verified");
+            Check(info != null && info.Version == "9.0.0" && info.Url.EndsWith(windows ? ".zip" : ".tar.gz") && Updater.Newer(info.Version, App.Version), "update check picks the archive for this system");
             var source = Path.Combine(work, "release");
             var target = Path.Combine(work, "installed");
             Directory.CreateDirectory(source);
             Directory.CreateDirectory(target);
-            File.WriteAllText(Path.Combine(source, Updater.Program), "new");
-            File.WriteAllText(Path.Combine(target, Updater.Program), "old");
-            var archive = Path.Combine(work, "release.tar.gz");
-            using (var file = File.Create(archive))
-            using (var zip = new GZipStream(file, CompressionMode.Compress))
-                TarFile.CreateFromDirectory(source, zip, false);
+            File.WriteAllText(Path.Combine(source, program), "new");
+            File.WriteAllText(Path.Combine(target, program), "old");
+            var archive = Path.Combine(work, windows ? "release.zip" : "release.tar.gz");
+            if (windows) ZipFile.CreateFromDirectory(source, archive);
+            else
+            {
+                using (var file = File.Create(archive))
+                using (var zip = new GZipStream(file, CompressionMode.Compress))
+                    TarFile.CreateFromDirectory(source, zip, false);
+            }
             Updater.Apply(archive, target);
-            Check(File.ReadAllText(Path.Combine(target, Updater.Program)) == "new", "update replaces the program");
+            Check(File.ReadAllText(Path.Combine(target, program)) == "new", "update replaces the program");
             Updater.Clean(target);
             Check(Directory.GetFiles(target, "*.old").Length == 0, "old files removed");
         }
@@ -140,6 +153,53 @@ namespace HueEditor
 
     public partial class MainWindow
     {
+        void Drag(Control surface, Point from, double down, double right = 0)
+        {
+            var at = surface.TranslatePoint(from, this).Value;
+            var to = at + new Point(right, down);
+            this.MouseDown(at, Avalonia.Input.MouseButton.Left);
+            this.MouseMove(to, Avalonia.Input.RawInputModifiers.LeftMouseButton);
+            this.MouseUp(to, Avalonia.Input.MouseButton.Left);
+            SelfTest.Settle();
+        }
+
+        void ResizeByEdge(string layout)
+        {
+            SelfTest.Settle();
+            var surface = (DockSurface)dock.Child;
+            var group = surface.Groups().First(t => t.Bounds.Bottom >= surface.Bounds.Height - 1);
+            double before = group.Bounds.Height;
+            Drag(surface, new Point(group.Bounds.Center.X, group.Bounds.Bottom - 2), -150);
+            SelfTest.Check(group.Bounds.Height < before - 100 && surface.Gaps().Count() == 1, "panel shortened by its bottom edge: " + before + " -> " + group.Bounds.Height);
+            var saved = dock.Serialize();
+            SelfTest.Check(dock.Restore(saved) && surface.Gaps().Count() == 1, "shortened panel kept in layout");
+            SelfTest.Settle();
+            group = surface.Groups().First(t => surface.Gaps().Any(g => g.Bounds.X == t.Bounds.X && g.Bounds.Y > t.Bounds.Y));
+            Drag(surface, new Point(group.Bounds.Center.X, group.Bounds.Bottom + 3), 400);
+            SelfTest.Check(!surface.Gaps().Any(), "empty area removed when dragged back");
+            SelfTest.Settle();
+            group = surface.Groups().First(g => g.Sides);
+            var others = surface.Groups().Where(g => g != group).Select(g => g.Bounds).ToList();
+            double wide = group.Bounds.Width;
+            Drag(surface, new Point(group.Bounds.Right - 2, group.Bounds.Center.Y), 0, -150);
+            SelfTest.Settle();
+            SelfTest.Check(group.Bounds.Width < wide - 100 && surface.Gaps().Count() == 1, "single panel narrowed: " + wide + " -> " + group.Bounds.Width);
+            SelfTest.Check(others.SequenceEqual(surface.Groups().Where(g => g != group).Select(g => g.Bounds)), "other panels untouched");
+            Drag(surface, new Point(group.Bounds.Right + 3, group.Bounds.Center.Y), 0, 400);
+            SelfTest.Check(!surface.Gaps().Any(), "narrowed panel widened back");
+            dock.Restore("main h 0.21 0 t hues hues h 0.512 0 v 0.57 0 h 0.479 0 t anim anim t doll doll v 0.77 0 t editor editor e h 0.66 0 v 0.5 0 t sets sets t body body t items items");
+            SelfTest.Settle();
+            var preview = surface.Groups().First(g => g.Active == "anim");
+            var doll = surface.Groups().First(g => g.Active == "doll");
+            double start = preview.Bounds.Width, both = start + doll.Bounds.Width;
+            Drag(surface, new Point(preview.Bounds.Right + 3, preview.Bounds.Center.Y), 0, 100);
+            SelfTest.Check(preview.Bounds.Width > start + 60, "bar between side by side panels moves: " + start + " -> " + preview.Bounds.Width + " of " + both);
+            Drag(surface, new Point(preview.Bounds.Right + 3, preview.Bounds.Center.Y), 0, -200);
+            SelfTest.Check(preview.Bounds.Width < start - 30, "bar moves back: " + preview.Bounds.Width);
+            dock.Restore(layout);
+            SelfTest.Settle();
+        }
+
         public void Exercise(string client, string outDir, string work)
         {
             var load = Load(client);
@@ -235,6 +295,38 @@ namespace HueEditor
             LoadSets();
             SelfTest.Check(CurrentSet != null && CurrentSet.Hues.Count == 3, "sets saved to disk");
             RandomFromSet();
+
+            int second = NewDraft();
+            int place = hues.Real - 2;
+            Assign(second, place);
+            SelectHue(place);
+            Change(c => c[31] ^= 1);
+            var written = assigned.Where(p => hues.IsModified(p.Value)).Select(p => p.Key).ToList();
+            var other = Path.Combine(work, "assigned.mul");
+            File.Copy(hues.Path, other, true);
+            hues.Save(other);
+            foreach (int i in written) assigned.Remove(i);
+            SaveDrafts();
+            SelfTest.Check(DraftStore.Load(DraftsFile, uo.Dir, HueFile.Load(other)).Count == 0, "assigned colour edited before saving does not return");
+
+            SelectHue(2);
+            var was = (ushort[])Cur.Colors.Clone();
+            Change(c => c[0] ^= 1);
+            Rename("kept");
+            UndoRedo(undo, redo);
+            SelfTest.Check(Cur.Name == "kept" && Cur.Colors.SequenceEqual(was), "undo keeps a name typed later");
+            SelectNoColor();
+            Change(c => c[0] ^= 1);
+            LeaveNoColor();
+            UndoRedo(undo, redo);
+            var chosen = (ushort[])Cur.Colors.Clone();
+            SelectNoColor();
+            DeleteSegment();
+            colorClip = new ushort[] { 123 };
+            PasteSegment();
+            SelfTest.Check(Cur.Colors.SequenceEqual(chosen), "no colour: delete and paste change nothing");
+            colorClip = null;
+            LeaveNoColor();
             rndMode.SelectedIndex = Variations.Cross;
             Randomize();
 
@@ -285,6 +377,9 @@ namespace HueEditor
             dock.Toggle("anim");
             SelfTest.Check(!dock.IsOpen("anim"), "panel closed");
             SelfTest.Check(dock.Restore(layout) && dock.IsOpen("anim"), "layout restored");
+            ResizeByEdge(layout);
+            var spare = FirstFree();
+            SelfTest.Check(spare != null && hues.Hues[int.Parse(spare) - 1].IsFree && int.Parse(spare) > 1 && !hues.Hues.Skip(1).Take(int.Parse(spare) - 2).Any(h => h.IsFree), "first free hue: " + spare);
 
             var converted = Path.Combine(work, "uop");
             var back = Path.Combine(work, "mul");
@@ -307,7 +402,7 @@ namespace HueEditor
             closeNow = true;
             Close();
             SelfTest.Settle();
-            SelfTest.Check(File.Exists(LayoutFile(workspace)) && File.ReadAllText(LayoutFile(workspace)).Contains("\"items\""), "floating panel saved on close");
+            SelfTest.Check(File.Exists(LayoutFile(workspace)) && File.ReadAllText(LayoutFile(workspace)).Contains("\nfloat "), "floating panel saved on close");
         }
     }
 }

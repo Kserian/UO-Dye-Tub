@@ -1,10 +1,9 @@
 using System;
-using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
-using Avalonia.Layout;
 using Avalonia.Media;
 using Avalonia.Media.Imaging;
 using Avalonia.Platform;
@@ -16,9 +15,7 @@ namespace HueEditor
         public static WriteableBitmap From(Canvas c)
         {
             var bmp = new WriteableBitmap(new PixelSize(c.W, c.H), new Vector(96, 96), PixelFormat.Bgra8888, AlphaFormat.Unpremul);
-            using (var fb = bmp.Lock())
-                for (int y = 0; y < c.H; y++)
-                    Marshal.Copy(c.Pixels, y * c.W, fb.Address + y * fb.RowBytes, c.W);
+            Copy(c, bmp);
             return bmp;
         }
 
@@ -29,9 +26,18 @@ namespace HueEditor
             return From(c);
         }
 
-        public static Color Of(System.Drawing.Color c) { return Color.FromRgb(c.R, c.G, c.B); }
+        static readonly ConditionalWeakTable<Sprite, WriteableBitmap> thumbs = new ConditionalWeakTable<Sprite, WriteableBitmap>();
 
-        public static System.Drawing.Color To(Color c) { return System.Drawing.Color.FromArgb(255, c.R, c.G, c.B); }
+        public static WriteableBitmap Thumb(Sprite s) { return thumbs.GetValue(s, From); }
+
+        public static void Copy(Canvas c, WriteableBitmap bmp)
+        {
+            using (var fb = bmp.Lock())
+                for (int y = 0; y < c.H; y++)
+                    Marshal.Copy(c.Pixels, y * c.W, fb.Address + y * fb.RowBytes, c.W);
+        }
+
+        public static Color Of(System.Drawing.Color c) { return Color.FromRgb(c.R, c.G, c.B); }
 
         public static Color Of555(ushort c) { return Of(Col.From555(c)); }
     }
@@ -43,7 +49,9 @@ namespace HueEditor
         public double Fixed;
         public double MaxZoom = 6;
         public string Note = "";
-        public Color Fill = Colors.Black;
+        public string Role;
+        Color fill = Colors.Black;
+        public Color Fill { get { return Role == null ? fill : Palette.Of(Role)[0]; } set { fill = value; } }
         public Action<int> Wheel;
 
         public PixelView() { ClipToBounds = true; Focusable = true; }
@@ -55,8 +63,12 @@ namespace HueEditor
         public void Set(Canvas c)
         {
             canvas = c;
-            if (picture != null) picture.Dispose();
-            picture = c == null ? null : Bitmaps.From(c);
+            if (c != null && picture != null && picture.PixelSize.Width == c.W && picture.PixelSize.Height == c.H) Bitmaps.Copy(c, picture);
+            else
+            {
+                if (picture != null) picture.Dispose();
+                picture = c == null ? null : Bitmaps.From(c);
+            }
             InvalidateVisual();
         }
 
@@ -70,7 +82,7 @@ namespace HueEditor
         public override void Render(DrawingContext g)
         {
             var area = new Rect(Bounds.Size);
-            g.FillRectangle(new SolidColorBrush(Fill), area);
+            g.FillRectangle(Role == "paper" ? Ui.PaperFill : Role == "art" ? Ui.ArtFill : Role == "anim" ? (IBrush)Ui.AnimFill : new SolidColorBrush(Fill), area);
             if (picture != null)
             {
                 double z = Fixed > 0 ? Fixed : Math.Min(MaxZoom, Math.Max(1, Math.Floor(Math.Min(area.Width / canvas.W, area.Height / canvas.H))));
@@ -90,9 +102,9 @@ namespace HueEditor
 
     public static class Draw
     {
-        public static FormattedText Text(string s, double size, IBrush brush)
+        public static FormattedText Text(string s, double size, IBrush brush, FontWeight weight = FontWeight.Normal)
         {
-            var text = new FormattedText(s, System.Globalization.CultureInfo.CurrentCulture, FlowDirection.LeftToRight, Typeface.Default, size, brush);
+            var text = new FormattedText(s, System.Globalization.CultureInfo.CurrentCulture, FlowDirection.LeftToRight, new Typeface(Ui.Font, FontStyle.Normal, weight), size, brush);
             text.SetFontFeatures(Ui.Features);
             return text;
         }
@@ -276,7 +288,7 @@ namespace HueEditor
         public ValueSlider(string title, int min, int max, int value)
         {
             caption.Text = title;
-            caption.Width = 82;
+            caption.Width = 78;
             caption.TextWrapping = TextWrapping.NoWrap;
             caption.TextTrimming = TextTrimming.CharacterEllipsis;
             shown.Width = 36;

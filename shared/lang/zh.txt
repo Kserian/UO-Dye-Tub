@@ -175,7 +175,7 @@ Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	星号|此 hue
 Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	条目 0|无 hue：物品的原始外观。
 Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	按钮|“复制”和“粘贴”可转移整个 hue。“还原”恢复文件中的版本。
 Losowanie kolorów	随机 hue
-Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	在第一个列表选方法，第二个选类型，然后点击“随机生成”或按 R。
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij GENERUJ lub naciśnij R.	在第一个列表选方法，第二个选类型，然后点击“生成”或按 R。
 Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	渐变|现成的由暗到亮风格，如金属、木质、火焰、黄金。
 Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	当前颜色变体|改造现有 hue：轻微、强烈或只改一项属性。
 Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	自选颜色|用取色器选色，自动配出相应的阴影和高光。
@@ -201,7 +201,6 @@ Zestawy kolorów	Hue 色组
 Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	色组是你自己的 hue 收藏架，例如“金属”或“冰系”。
 Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	添加|用按钮、从 hue 列表拖入，或右键点击。
 Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	添加空 hue|新建一个尚无编号的 hue，不会覆盖任何内容。
-Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	指定到 ID|将这个新 hue 存到你选的 hue 编号下。
 Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	色组内随机|随机显示色组中的一个 hue。
 Paperdoll&Art	Paperdoll&Art
 Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	预览穿戴装备的角色和单独的物品。
@@ -240,7 +239,6 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|撤销和重做。
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|本指南。README.exe 也可打开。
 Ustawienia|Leżą w folderze config obok programu.	设置|保存在程序旁的 config 文件夹中。
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	游戏中|只有使用相同 hues.mul 的玩家才能看到新 hue。
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	开发者|重新构建：powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - 使用方法
 Wstecz	上一步
 Dalej	下一步
@@ -568,5 +566,63 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	欢迎窗口之�
 Obsługa plików UOP z kompresją BWT.	支持 BWT 压缩的 UOP 文件。
 Program sprawdza, czy jest nowsza wersja.	程序会检查是否有新版本。
 Pierwsza publiczna wersja.	首个公开版本。
+Windows: program działa teraz na tym samym interfejsie co wersja na Linuksa.	Windows：程序现在使用与 Linux 版相同的界面。
 Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux：启动窗口依次出现在主显示器上。
 Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux：点击下面的窗口会让对话框回到最前面。
+Pierwszy wolny	第一个空位
+Brak wolnych numerów hue.	没有空闲的颜色编号。
+Przypisz do ID: przycisk „Pierwszy wolny” wpisuje najniższy wolny numer hue.	分配到 ID：“第一个空位”按钮会填入最小的空闲编号。
+Panele: pojedyncze okienko można zwęzić, przeciągając jego boczną krawędź.	面板：拖动窗口的侧边可单独缩窄该窗口。
+GENERUJ	生成
+Kolory programu…	程序颜色…
+Kolory programu	程序颜色
+Gotowe kolory	预设颜色
+Gradienty	渐变
+Własny kolor	自定义颜色
+Kolor 1	颜色 1
+Kolor 2	颜色 2
+Jak reszta	与其他相同
+Najechanie myszą	鼠标悬停
+Zaznaczenie i kliknięcie	选中与点击
+Aktywne przyciski	激活的按钮
+Suwaki	滑块
+Ptaszki i kropki	复选框和圆点
+Ramka aktywnego pola	当前输入框边框
+Ramka podpowiedzi	提示框边框
+Nagłówki w tekstach	文本中的标题
+Zakładki i linie paneli	面板标签和线条
+Paski nagłówków paneli	面板标题栏
+Linie zmiany rozmiaru	调整大小的分隔线
+Uchwyty pojedynczych okienek	单个窗口的拖动条
+Zwykłe przyciski	普通按钮
+Tekst	文字
+Tekst pomocniczy (szary)	辅助文字（灰色）
+Tło Paperdoll	Paperdoll 背景
+Tło art	art 背景
+Tło podglądu animacji	动画预览背景
+Ostatnio użyte	最近使用
+Okno główne	主窗口
+Podpowiedź	提示框
+Okno profili	配置文件窗口
+Menu	菜单
+Podstawowe	基本
+Ramka pól wyboru	复选框边框
+Paski przewijania	滚动条
+Pokaż podgląd	显示预览
+Wyłącz podgląd	关闭预览
+Hue 0 to brak koloru - nie ma czego zmieniać.	Hue 0 表示无颜色，没有可更改的内容。
+Pobrany plik jest uszkodzony. Spróbuj jeszcze raz.	下载的文件已损坏，请重试。
+Jest nowa wersja, ale paczka dla tego systemu nie jest jeszcze gotowa. Spróbuj później.	有新版本，但此系统的安装包尚未就绪，请稍后再试。
+Poprawki: AltGr+S wpisuje „ś”, bezpieczniejsze aktualizacje i konwerter, szybsza zakładka Body.	修复：AltGr+S 可输入“ś”，更新与转换器更安全，Body 标签页更快。
+UOP ↔ MUL|W menu Opcje: przepakowuje art i gumpy, gdy inny program potrzebuje drugiego formatu. Zapisuje do wskazanego folderu.	UOP ↔ MUL|位于“选项”菜单：当其他程序需要另一种格式时，重新打包 art 和 gump，写入你选择的文件夹。
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue. „Pierwszy wolny” sam wpisuje najniższy wolny numer.	分配到 ID|将这个新 hue 保存到你选择的编号。“第一个空位”会自动填入最小的空闲编号。
+Przedmiot nienoszony|Jego grafika pokazuje się w tym oknie zamiast postaci.	不可穿戴物品|该窗口显示物品图像，而不是角色。
+Zwężanie|Przeciągnij boczną krawędź pojedynczego panelu, żeby zwęzić tylko jego.	收窄|拖动单个面板的侧边，可只收窄该面板。
+Wygląd programu ustawisz w menu Opcje, w pozycji „Kolory programu”.	在“选项”菜单的“程序颜色”中设置程序外观。
+Elementy|Zaznacz po lewej to, co chcesz zmienić, także kilka naraz. „Podstawowe” zmienia kolor bazowy akcentów.	项目|在左侧勾选要更改的项目，可同时多选。“基本”更改基础强调色。
+Kolory i gradienty|Wybierz gotowy, ostatnio użyty albo własny. Pole „Gradient” łączy dwa kolory.	颜色与渐变|可选预设、最近使用或自定义颜色。勾选渐变可混合两种颜色。
+Podgląd|Pomniejszone okna po prawej zmieniają się na żywo. Zawinięta strzałka je chowa i pokazuje.	预览|右侧的小窗口会实时变化。弯箭头可隐藏或显示它们。
+Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub „Jak reszta” cofa zaznaczone elementy.	按钮|“确定”保存，“取消”恢复原外观，“默认”或“与其他相同”重置所勾选的项目。
+Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	选项：新增“程序颜色”窗口，支持渐变、各元素独立颜色和实时预览。
+Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	不可穿戴物品会显示在“游戏内预览”窗口。指南更新了截图。
+Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows：从此版本起需要 64 位 Windows 10 或更高版本。

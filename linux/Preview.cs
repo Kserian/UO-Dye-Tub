@@ -117,10 +117,15 @@ namespace HueEditor
         {
             var t = scene.Selected;
             if (t == null) return;
-            int id = t.Id, interval;
-            var list = uo.StaticFrames(id, out interval);
-            if (t.Animated && list.Count > 0) id = list[staticFrame % list.Count];
-            artView.Set(scene.Art(id));
+            artView.Set(!Creature && !t.Wearable ? null : scene.Art(ArtFrame()));
+        }
+
+        int ArtFrame()
+        {
+            var t = scene.Selected;
+            int interval;
+            var list = uo.StaticFrames(t.Id, out interval);
+            return t.Animated && list.Count > 0 ? list[staticFrame % list.Count] : t.Id;
         }
 
         void UpdateAnim()
@@ -134,23 +139,30 @@ namespace HueEditor
             var c = scene.Animation(body, Action, direction, frame, !mob, out count, out missing);
             string note = count == 0 ? L.T("Brak tej animacji dla body ") + body : "";
             var t = scene.Selected;
-            if (!mob && t != null && !t.Wearable) note = L.T("Ten przedmiot nie jest noszony - zobacz grafikę obok.");
+            bool loose = !mob && t != null && !t.Wearable;
+            if (loose) note = "";
             else if (missing.Count > 0) note = L.T("Brak animacji w tej akcji: ") + string.Join(", ", missing.ToArray());
             animView.Note = note;
             FitZoom(mob, body, scene.Content);
-            animView.Set(c);
+            animView.Set(loose ? scene.Art(ArtFrame()) : c);
         }
 
         void Tick()
         {
             if (uo == null || play.IsChecked != true) return;
-            double step = 1000.0 / (double)(speed.Value ?? 8), now = clock.Elapsed.TotalMilliseconds;
+            double step = 1000.0 / (double)speed.Value, now = clock.Elapsed.TotalMilliseconds;
             if (now < nextFrame) return;
             nextFrame = now - nextFrame > step ? now + step : nextFrame + step;
             frame = (frame + 1) % 3600;
-            UpdateAnim();
-            if (scene.Selected != null && scene.Selected.Animated) { staticFrame++; UpdateArt(); }
+            if (OnScreen(animView)) UpdateAnim();
+            if (scene.Selected != null && scene.Selected.Animated)
+            {
+                staticFrame++;
+                if (OnScreen(artView)) UpdateArt();
+            }
         }
+
+        static bool OnScreen(Control view) { return TopLevel.GetTopLevel(view) != null && view.IsEffectivelyVisible; }
 
         void SetRace(int race)
         {
@@ -240,7 +252,7 @@ namespace HueEditor
         {
             var l = scene.Outfit.Select(w => (w.Item.Name.Length > 0 ? w.Item.Name : "0x" + w.Item.Id.ToString("X")) + " [" + (w.Hue > 0 ? HueLabel(w.Hue - 1) : "0") + "]").ToList();
             outfitLabel.Text = l.Count == 0 ? L.T("Strój: pusty") : L.T("Strój: ") + string.Join(", ", l.ToArray());
-            ToolTip.SetTip(outfitLabel, outfitLabel.Text);
+            Ui.Tip(outfitLabel, outfitLabel.Text);
         }
 
         void RandomItem()
@@ -273,7 +285,10 @@ namespace HueEditor
                 var body = Selected(bodyList);
                 if (body != null) ShowBody(body.Value);
             }, RoutingStrategies.Bubble, true);
-            return Page(bodySearch, bodyList, null);
+            var p = new Sheet(250, 460);
+            p.Put(bodySearch, 10, 8, 230, 24, Pin.TLR);
+            p.Put(bodyList, 10, 38, 230, 412, Pin.Fill);
+            return p;
         }
 
         public void ShowBody(int body)
@@ -295,7 +310,7 @@ namespace HueEditor
             bodies.Clear();
             bodyList.ItemsSource = new List<int>();
             actionKey = "";
-            if (dock.IsOpen("body")) LoadBodies();
+            if (dock.Showing("body")) LoadBodies();
         }
 
         public void LoadBodies()
@@ -304,8 +319,10 @@ namespace HueEditor
             bodiesDir = uo.Dir;
             Cursor = new Cursor(StandardCursorType.Wait);
             bodies.Clear();
+            uo.Probing = true;
             for (int b = 1; b <= MaxBody; b++)
                 if (!uo.IsEquipment(b) && StandFrames(b) != null) bodies.Add(b);
+            uo.Probing = false;
             Cursor = Cursor.Default;
             FillBodies();
         }
@@ -345,7 +362,7 @@ namespace HueEditor
         {
             var f = StandFrames(body);
             var s = f == null ? null : Array.Find(f, x => x != null && x.W > 0 && x.H > 0);
-            var picture = s == null ? null : Bitmaps.From(s);
+            var picture = s == null ? null : Bitmaps.Thumb(s);
             return new Row(64, (g, area) =>
             {
                 if (picture != null)

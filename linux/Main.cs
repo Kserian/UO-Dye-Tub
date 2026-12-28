@@ -8,7 +8,6 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Interactivity;
-using Avalonia.Platform.Storage;
 using Avalonia.Threading;
 using SkiaSharp;
 
@@ -84,6 +83,7 @@ namespace HueEditor
                 if (await ConfirmDiscard()) Quit();
                 return;
             }
+            FlushDrafts();
             SaveWorkspace();
             timer.Stop();
             dock.CloseAll();
@@ -151,6 +151,7 @@ namespace HueEditor
                 return ex.Message;
             }
             finally { Cursor = Cursor.Default; }
+            FlushDrafts();
             if (uo != null) uo.Dispose();
             uo = nu; hues = nh;
             LoadDrafts();
@@ -301,7 +302,11 @@ namespace HueEditor
         void RefreshHue()
         {
             if (current < 0) return;
-            if (IsDraft(current)) SaveDrafts();
+            if (IsDraft(current))
+            {
+                if (typingName) SaveDraftsSoon();
+                else SaveDrafts();
+            }
             UpdateRandomButton();
             hueTitle.Text = noColor ? L.T("Hue 0  •  brak koloru") :
                 IsDraft(current) ? L.T("Nowy kolor ") + (current - hues.Real + 1) + L.T("  •  bez ID") :
@@ -457,7 +462,7 @@ namespace HueEditor
         void UpdateRandomButton()
         {
             if (rnd == null) return;
-            var text = L.T("LOSUJ   (R)");
+            var text = L.T("GENERUJ");
             var tip = L.T("Zablokowane kolory (prawy klik > Zablokuj) zostają");
             if (rndMode.SelectedIndex == Variations.Cross)
             {
@@ -469,7 +474,7 @@ namespace HueEditor
                       (n >= 2 ? "" : L.T(" Dopóki jest ich mniej, kolory są brane z całej listy."));
             }
             Ui.SetText(rnd, text);
-            ToolTip.SetTip(rnd, tip);
+            Ui.Tip(rnd, tip);
         }
 
         ushort[] CrossColors(string type)
@@ -485,7 +490,7 @@ namespace HueEditor
             if (pool.Count < 2) { Status(L.T("Za mało kolorów do krzyżówki.")); return null; }
             int a = pool[mixRandom.Next(pool.Count)], b = a;
             while (b == a) b = pool[mixRandom.Next(pool.Count)];
-            Status(L.T("Krzyżówka ") + from + ": hue " + HueLabel(a) + " i " + HueLabel(b) + ".");
+            Status(L.T("Krzyżówka ") + from + ": hue " + HueLabel(a) + " + " + HueLabel(b) + ".");
             return Variations.Mix(hues.Hues[a].Colors, hues.Hues[b].Colors, type);
         }
 
@@ -501,9 +506,9 @@ namespace HueEditor
         void AddHistory(ushort[] colors)
         {
             var bar = new HueBar(colors, 14) { Width = 40 };
-            var b = new Button { Content = bar, Padding = new Thickness(3), MinHeight = 22 };
+            var b = new Button { Content = bar, Padding = new Thickness(0), Width = 48, Height = 22, MinWidth = 0, MinHeight = 0, Margin = new Thickness(0, 0, 4, 4) };
             b.Click += delegate { Change(c => Array.Copy(colors, c, 32)); };
-            ToolTip.SetTip(b, L.T("Wróć do tego losowania"));
+            Ui.Tip(b, L.T("Wróć do tego losowania"));
             history.Children.Insert(0, b);
             while (history.Children.Count > 8) history.Children.RemoveAt(history.Children.Count - 1);
         }
@@ -590,8 +595,16 @@ namespace HueEditor
             Status(L.T("Skopiowano barwy: ") + HueLabel(hue));
         }
 
+        bool NothingToChange()
+        {
+            if (!noColor) return false;
+            Status(L.T("Hue 0 to brak koloru - nie ma czego zmieniać."));
+            return true;
+        }
+
         void Paste()
         {
+            if (NothingToChange()) return;
             if (clipboard == null || current < 0) { Status(L.T("Najpierw skopiuj hue.")); return; }
             Change(c => { Array.Copy(clipboard.Colors, c, 32); Cur.Name = clipboard.Name; });
             loading = true; hueName.Text = Cur.Name; loading = false;
@@ -621,6 +634,7 @@ namespace HueEditor
 
         void DeleteSegment()
         {
+            if (NothingToChange()) return;
             int lo = strip.Lo, hi = strip.Hi;
             Change(c => { for (int i = lo; i <= hi; i++) c[i] = 0; });
         }
@@ -634,6 +648,7 @@ namespace HueEditor
 
         void PasteSegment()
         {
+            if (NothingToChange()) return;
             if (colorClip == null || current < 0) { Status(L.T("Najpierw skopiuj barwy.")); return; }
             var src = colorClip;
             int lo = strip.Lo, hi = strip.Hi;
@@ -708,25 +723,14 @@ namespace HueEditor
             File.WriteAllLines(file, lines.ToArray());
         }
 
-        async Task<string> AskOpen(string title, string name, params string[] patterns)
+        Task<string> AskOpen(string title, string name, params string[] patterns)
         {
-            var found = await StorageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
-            {
-                Title = title,
-                FileTypeFilter = new[] { new FilePickerFileType(name) { Patterns = patterns }, new FilePickerFileType(L.T("Wszystkie")) { Patterns = new[] { "*" } } }
-            });
-            return found.Count == 0 ? null : found[0].TryGetLocalPath();
+            return FileDialog.Open(this, title, name + "|" + string.Join(";", patterns) + "|" + L.T("Wszystkie") + "|*.*");
         }
 
-        async Task<string> AskSave(string filter, string name, string start)
+        Task<string> AskSave(string filter, string name, string start)
         {
-            var types = new List<FilePickerFileType>();
-            var parts = filter.Split('|');
-            for (int i = 0; i + 1 < parts.Length; i += 2) types.Add(new FilePickerFileType(parts[i]) { Patterns = new[] { parts[i + 1] } });
-            var options = new FilePickerSaveOptions { SuggestedFileName = name, FileTypeChoices = types, ShowOverwritePrompt = true, DefaultExtension = Path.GetExtension(parts[1]).TrimStart('.') };
-            if (!string.IsNullOrEmpty(start)) options.SuggestedStartLocation = await StorageProvider.TryGetFolderFromPathAsync(start);
-            var file = await StorageProvider.SaveFilePickerAsync(options);
-            return file == null ? null : file.TryGetLocalPath();
+            return FileDialog.Save(this, filter, name, start);
         }
 
         async void ImportHue()
@@ -783,8 +787,13 @@ namespace HueEditor
             try
             {
                 int count = mod.Count;
+                var written = assigned.Where(p => hues.IsModified(p.Value)).Select(p => p.Key).ToList();
                 var backup = hues.Save(target);
-                if (!saveAs) hues.Adopt(target);
+                if (!saveAs)
+                {
+                    hues.Adopt(target);
+                    foreach (int draft in written) assigned.Remove(draft);
+                }
                 SaveDrafts();
                 Status(L.T("Zapisano ") + target + (backup != null ? L.T("   |   kopia: ") + Path.GetFileName(backup) : ""));
                 Redraw(hueList);
@@ -802,7 +811,7 @@ namespace HueEditor
             if (Updater.Busy) return true;
             var focus = TopLevel.GetTopLevel(this).FocusManager.GetFocusedElement();
             bool typing = focus is TextBox;
-            bool ctrl = e.KeyModifiers.HasFlag(KeyModifiers.Control);
+            bool ctrl = e.KeyModifiers.HasFlag(KeyModifiers.Control) && !e.KeyModifiers.HasFlag(KeyModifiers.Alt);
             if (ctrl && e.Key == Key.S) { Save(false); return true; }
             if (typing) return false;
             if (!ctrl && e.Key == Key.F1) { ShowHelp(); return true; }

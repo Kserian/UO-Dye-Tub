@@ -175,7 +175,7 @@ Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	アスタリ�
 Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	エントリー 0|hueなし。アイテム本来の見た目です。
 Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	ボタン|コピーと貼り付けはhue全体を移します。復元はファイルの状態に戻します。
 Losowanie kolorów	ランダムhue
-Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	1つ目のリストで方式、2つ目でタイプを選び、「ランダム生成」を押すかRキーを押します。
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij GENERUJ lub naciśnij R.	1つ目のリストで方式、2つ目でタイプを選び、「生成」を押すかRキーを押します。
 Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	グラデーション|金属、木、炎、金など、暗から明への既製スタイルです。
 Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	現在の色の変化|今のhueを控えめに、大胆に、または1要素だけ作り直します。
 Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	指定色から|ピッカーで色を選ぶと、合う影とハイライトが作られます。
@@ -201,7 +201,6 @@ Zestawy kolorów	Hueセット
 Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	セットは「金属系」や「氷系」のように、hueを整理する自分用の棚です。
 Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	追加|ボタン、hueリストからのドラッグ、または右クリックで追加します。
 Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	空のhueを追加|番号のない新規hueを作ります。何も上書きされません。
-Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	IDに割り当て|新規hueを指定したhue番号に保存します。
 Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	セットからランダム|セット内のhueをランダムに表示します。
 Paperdoll&Art	Paperdoll&Art
 Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	装備したキャラクターと、アイテム単体のプレビューです。
@@ -240,7 +239,6 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|元に戻す／やり直し。
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|このガイド。README.exe でも開けます。
 Ustawienia|Leżą w folderze config obok programu.	設定|プログラムの隣の config フォルダーに保存されます。
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	ゲーム内|新しいhueは、同じhues.mulを持つプレイヤーにだけ見えます。
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	開発者向け|再ビルド: powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - 使い方
 Wstecz	戻る
 Dalej	次へ
@@ -568,5 +566,63 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	更新の確認�
 Obsługa plików UOP z kompresją BWT.	BWT圧縮の UOP ファイルに対応。
 Program sprawdza, czy jest nowsza wersja.	新しいバージョンがあるか確認します。
 Pierwsza publiczna wersja.	最初の公開版。
+Windows: program działa teraz na tym samym interfejsie co wersja na Linuksa.	Windows：Linux版と同じインターフェースになりました。
 Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux：起動時のウィンドウが一つずつ、メインモニターに表示されます。
 Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux：背後のウィンドウをクリックすると、ダイアログが手前に戻ります。
+Pierwszy wolny	最初の空き
+Brak wolnych numerów hue.	空いている色番号がありません。
+Przypisz do ID: przycisk „Pierwszy wolny” wpisuje najniższy wolny numer hue.	IDに割り当て：「最初の空き」ボタンで一番小さい空き番号が入力されます。
+Panele: pojedyncze okienko można zwęzić, przeciągając jego boczną krawędź.	パネル：左右の端をドラッグすると、ウィンドウ単体の幅を狭くできます。
+GENERUJ	生成
+Kolory programu…	プログラムの色…
+Kolory programu	プログラムの色
+Gotowe kolory	用意された色
+Gradienty	グラデーション
+Własny kolor	自分の色
+Kolor 1	色 1
+Kolor 2	色 2
+Jak reszta	他と同じ
+Najechanie myszą	マウスオーバー
+Zaznaczenie i kliknięcie	選択とクリック
+Aktywne przyciski	有効なボタン
+Suwaki	スライダー
+Ptaszki i kropki	チェックと丸印
+Ramka aktywnego pola	入力中の欄の枠
+Ramka podpowiedzi	ツールチップの枠
+Nagłówki w tekstach	文章内の見出し
+Zakładki i linie paneli	パネルのタブと線
+Paski nagłówków paneli	パネルの見出しバー
+Linie zmiany rozmiaru	サイズ変更の線
+Uchwyty pojedynczych okienek	ウィンドウ単体のつまみ
+Zwykłe przyciski	通常のボタン
+Tekst	文字
+Tekst pomocniczy (szary)	補助の文字（灰色）
+Tło Paperdoll	Paperdoll の背景
+Tło art	art の背景
+Tło podglądu animacji	アニメーションの背景
+Ostatnio użyte	最近使った色
+Okno główne	メイン画面
+Podpowiedź	ツールチップ
+Okno profili	プロファイル画面
+Menu	メニュー
+Podstawowe	基本
+Ramka pól wyboru	チェックボックスの枠
+Paski przewijania	スクロールバー
+Pokaż podgląd	プレビューを表示
+Wyłącz podgląd	プレビューを非表示
+Hue 0 to brak koloru - nie ma czego zmieniać.	Hue 0 は色なしです。変更するものがありません。
+Pobrany plik jest uszkodzony. Spróbuj jeszcze raz.	ダウンロードしたファイルが壊れています。もう一度お試しください。
+Jest nowa wersja, ale paczka dla tego systemu nie jest jeszcze gotowa. Spróbuj później.	新しいバージョンがありますが、このシステム用のパッケージはまだ準備中です。後でもう一度お試しください。
+Poprawki: AltGr+S wpisuje „ś”, bezpieczniejsze aktualizacje i konwerter, szybsza zakładka Body.	修正: AltGr+S で「ś」を入力可能に、更新と変換をより安全に、Body タブを高速化。
+UOP ↔ MUL|W menu Opcje: przepakowuje art i gumpy, gdy inny program potrzebuje drugiego formatu. Zapisuje do wskazanego folderu.	UOP ↔ MUL|オプションメニューにあります。別のプログラムがもう一方の形式を必要とするときに art と gump を変換し、指定したフォルダーに保存します。
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue. „Pierwszy wolny” sam wpisuje najniższy wolny numer.	IDに割り当て|この新しい hue を指定した番号に保存します。「最初の空き」を押すと、いちばん小さい空き番号が入ります。
+Przedmiot nienoszony|Jego grafika pokazuje się w tym oknie zamiast postaci.	装備できないアイテム|キャラクターの代わりに、このウィンドウにアイテム画像が表示されます。
+Zwężanie|Przeciągnij boczną krawędź pojedynczego panelu, żeby zwęzić tylko jego.	幅を縮める|パネルの左右の端をドラッグすると、そのパネルだけ狭くできます。
+Wygląd programu ustawisz w menu Opcje, w pozycji „Kolory programu”.	見た目はオプションメニューの「プログラムの色」で設定します。
+Elementy|Zaznacz po lewej to, co chcesz zmienić, także kilka naraz. „Podstawowe” zmienia kolor bazowy akcentów.	項目|左側で変更したいものにチェックを入れます（複数可）。「基本」は基本のアクセント色を変えます。
+Kolory i gradienty|Wybierz gotowy, ostatnio użyty albo własny. Pole „Gradient” łączy dwa kolory.	色とグラデーション|用意された色、最近使った色、自分の色から選びます。グラデーションのチェックで2色を混ぜます。
+Podgląd|Pomniejszone okna po prawej zmieniają się na żywo. Zawinięta strzałka je chowa i pokazuje.	プレビュー|右側の小さな画面がその場で変わります。曲がった矢印で表示と非表示を切り替えます。
+Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub „Jak reszta” cofa zaznaczone elementy.	ボタン|OKで保存、キャンセルで元の見た目に戻ります。「デフォルト」「他と同じ」でチェックした項目を戻します。
+Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	オプション：「プログラムの色」ウィンドウを追加。グラデーション、項目ごとの色、ライブプレビュー対応。
+Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	装備できないアイテムは「ゲーム内プレビュー」に表示されます。ガイドの画像を更新しました。
+Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows：このバージョンから64ビット版の Windows 10 以降が必要です。

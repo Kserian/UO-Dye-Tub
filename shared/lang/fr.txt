@@ -175,7 +175,7 @@ Gwiazdka|Ten kolor został zmieniony i nie jest jeszcze zapisany.	Astérisque|Ce
 Pozycja 0|Brak koloru, czyli przedmiot w oryginalnym wyglądzie.	Entrée 0|Aucune hue : l'objet avec son apparence d'origine.
 Przyciski|Kopiuj i Wklej przenoszą cały kolor. Przywróć cofa zmiany do wersji z pliku.	Boutons|Copier et Coller déplacent une hue entière. Restaurer reprend la version du fichier.
 Losowanie kolorów	Hues aléatoires
-Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij LOSUJ lub naciśnij R.	Choisissez une méthode dans la première liste et son type dans la seconde, puis cliquez sur GÉNÉRER ou appuyez sur R.
+Z pierwszej listy wybierz sposób, z drugiej jego typ, a potem kliknij GENERUJ lub naciśnij R.	Choisissez une méthode dans la première liste et son type dans la seconde, puis cliquez sur GÉNÉRER ou appuyez sur R.
 Gradient|Gotowe style od ciemnego do jasnego, np. Metal, Drewno, Ogień, Złoto.	Dégradé|Des styles prêts, du sombre au clair : Métal, Bois, Feu, Or.
 Wariacja bieżącego|Przerabia kolor, który już masz: delikatnie, wyraźnie albo tylko wybraną cechę.	Variation actuelle|Retravaille votre hue : subtilement, fortement ou une seule propriété.
 Od mojego koloru|Wskazujesz barwę próbnikiem, a program dobiera do niej cienie i światła.	Ma couleur|Choisissez une couleur à la pipette et obtenez les ombres et reflets assortis.
@@ -201,7 +201,6 @@ Zestawy kolorów	Sets de hues
 Zestaw to Twoja własna półka na kolory, np. „metale” albo „lodowe”.	Un set est votre propre étagère de hues, p. ex. “métaux” ou “glaciales”.
 Dodawanie|Przyciskiem, przeciągnięciem z listy kolorów albo prawym przyciskiem myszy.	Ajouter|Avec le bouton, en glissant depuis la liste des hues ou par un clic droit.
 Dodaj pusty kolor|Tworzy nowy kolor, który nie ma jeszcze numeru i niczego nie nadpisuje.	Ajouter une hue vide|Crée une nouvelle hue sans numéro, rien n'est donc écrasé.
-Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue.	Assigner à un ID|Range cette nouvelle hue sous le numéro de votre choix.
 Losuj z zestawu|Pokazuje przypadkowy kolor z zestawu.	Au hasard du set|Affiche une hue du set prise au hasard.
 Paperdoll&Art	Paperdoll&Art
 Podgląd postaci z ekwipunkiem oraz samego przedmiotu.	Aperçu du personnage équipé et de l'objet seul.
@@ -240,7 +239,6 @@ Ctrl+Z / Ctrl+Y|Cofnij i ponów.	Ctrl+Z / Ctrl+Y|Annuler et rétablir.
 F1|Ta instrukcja. Otworzysz ją też plikiem README.exe.	F1|Ce guide. README.exe l'ouvre aussi.
 Ustawienia|Leżą w folderze config obok programu.	Réglages|Conservés dans le dossier config à côté du programme.
 W grze|Nowy kolor zobaczą tylko gracze z tym samym plikiem hues.mul.	En jeu|Seuls les joueurs ayant le même hues.mul verront une nouvelle hue.
-Dla programisty|Przebudowa: powershell -ExecutionPolicy Bypass -File windows\\build.ps1	Développeurs|Recompiler : powershell -ExecutionPolicy Bypass -File windows\\build.ps1
  - jak używać	 - mode d'emploi
 Wstecz	Retour
 Dalej	Suivant
@@ -568,5 +566,63 @@ Pytanie o aktualizację pojawia się zaraz po oknie powitalnym.	La question de m
 Obsługa plików UOP z kompresją BWT.	Prise en charge des fichiers UOP compressés en BWT.
 Program sprawdza, czy jest nowsza wersja.	Le programme vérifie si une version plus récente existe.
 Pierwsza publiczna wersja.	Première version publique.
+Windows: program działa teraz na tym samym interfejsie co wersja na Linuksa.	Windows : le programme utilise désormais la même interface que la version Linux.
 Linux: okna startowe pojawiają się po kolei i na głównym monitorze.	Linux : les fenêtres de démarrage apparaissent une par une, sur l’écran principal.
 Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch.	Linux : cliquer sur la fenêtre du dessous ramène la boîte de dialogue au premier plan.
+Pierwszy wolny	Premier libre
+Brak wolnych numerów hue.	Aucun numéro de hue libre.
+Przypisz do ID: przycisk „Pierwszy wolny” wpisuje najniższy wolny numer hue.	Attribuer à un ID : le bouton « Premier libre » saisit le plus petit numéro de hue libre.
+Panele: pojedyncze okienko można zwęzić, przeciągając jego boczną krawędź.	Panneaux : une seule fenêtre peut être rétrécie en faisant glisser son bord latéral.
+GENERUJ	GÉNÉRER
+Kolory programu…	Couleurs du programme…
+Kolory programu	Couleurs du programme
+Gotowe kolory	Couleurs prêtes
+Gradienty	Dégradés
+Własny kolor	Couleur personnalisée
+Kolor 1	Couleur 1
+Kolor 2	Couleur 2
+Jak reszta	Comme le reste
+Najechanie myszą	Survol de la souris
+Zaznaczenie i kliknięcie	Sélection et clic
+Aktywne przyciski	Boutons actifs
+Suwaki	Curseurs
+Ptaszki i kropki	Cases et points
+Ramka aktywnego pola	Bordure du champ actif
+Ramka podpowiedzi	Bordure des infobulles
+Nagłówki w tekstach	Titres dans les textes
+Zakładki i linie paneli	Onglets et lignes
+Paski nagłówków paneli	Barres d’en-tête
+Linie zmiany rozmiaru	Lignes de redimensionnement
+Uchwyty pojedynczych okienek	Poignées des fenêtres
+Zwykłe przyciski	Boutons ordinaires
+Tekst	Texte
+Tekst pomocniczy (szary)	Texte secondaire (gris)
+Tło Paperdoll	Fond du Paperdoll
+Tło art	Fond de l’art
+Tło podglądu animacji	Fond de l’animation
+Ostatnio użyte	Récemment utilisées
+Okno główne	Fenêtre principale
+Podpowiedź	Infobulle
+Okno profili	Fenêtre des profils
+Menu	Menu
+Podstawowe	De base
+Ramka pól wyboru	Bordure des cases
+Paski przewijania	Barres de défilement
+Pokaż podgląd	Afficher l’aperçu
+Wyłącz podgląd	Désactiver l’aperçu
+Hue 0 to brak koloru - nie ma czego zmieniać.	Hue 0 signifie sans couleur : il n’y a rien à modifier.
+Pobrany plik jest uszkodzony. Spróbuj jeszcze raz.	Le fichier téléchargé est endommagé. Réessayez.
+Jest nowa wersja, ale paczka dla tego systemu nie jest jeszcze gotowa. Spróbuj później.	Une nouvelle version existe, mais le paquet pour ce système n’est pas encore prêt. Réessayez plus tard.
+Poprawki: AltGr+S wpisuje „ś”, bezpieczniejsze aktualizacje i konwerter, szybsza zakładka Body.	Corrections : AltGr+S écrit « ś », mises à jour et convertisseur plus sûrs, onglet Body plus rapide.
+UOP ↔ MUL|W menu Opcje: przepakowuje art i gumpy, gdy inny program potrzebuje drugiego formatu. Zapisuje do wskazanego folderu.	UOP ↔ MUL|Dans le menu Options : reconditionne art et gumps quand un autre programme a besoin de l’autre format. Écrit dans le dossier choisi.
+Przypisz do ID|Zapisuje ten nowy kolor pod wybrany numer hue. „Pierwszy wolny” sam wpisuje najniższy wolny numer.	Attribuer un ID|Enregistre cette nouvelle hue sous le numéro choisi. « Premier libre » saisit le plus petit numéro libre.
+Przedmiot nienoszony|Jego grafika pokazuje się w tym oknie zamiast postaci.	Objet non équipable|Son image s’affiche dans cette fenêtre à la place du personnage.
+Zwężanie|Przeciągnij boczną krawędź pojedynczego panelu, żeby zwęzić tylko jego.	Rétrécir|Faites glisser le bord latéral d’un panneau pour ne rétrécir que celui-ci.
+Wygląd programu ustawisz w menu Opcje, w pozycji „Kolory programu”.	L’apparence du programme se règle dans le menu Options, sous « Couleurs du programme ».
+Elementy|Zaznacz po lewej to, co chcesz zmienić, także kilka naraz. „Podstawowe” zmienia kolor bazowy akcentów.	Éléments|Cochez à gauche ce que vous voulez changer, même plusieurs à la fois. « De base » change la couleur d’accent principale.
+Kolory i gradienty|Wybierz gotowy, ostatnio użyty albo własny. Pole „Gradient” łączy dwa kolory.	Couleurs et dégradés|Choisissez une couleur prête, récente ou personnelle. La case « Dégradé » mélange deux couleurs.
+Podgląd|Pomniejszone okna po prawej zmieniają się na żywo. Zawinięta strzałka je chowa i pokazuje.	Aperçu|Les petites fenêtres à droite changent en direct. La flèche courbe les masque et les affiche.
+Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub „Jak reszta” cofa zaznaczone elementy.	Boutons|OK enregistre, Annuler rétablit l’ancienne apparence, « Par défaut » ou « Comme le reste » réinitialise les éléments cochés.
+Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	Options : nouvelle fenêtre « Couleurs du programme » avec dégradés, couleurs par élément et aperçu en direct.
+Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	Un objet non équipable s’affiche dans la fenêtre « Aperçu en jeu ». Le guide a de nouvelles captures.
+Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows : à partir de cette version, Windows 10 64 bits ou plus récent est requis.

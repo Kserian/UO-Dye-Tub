@@ -27,6 +27,7 @@ Levy 制作的 Ultima Online hue 编辑器。调出自己的颜色，先在 pape
 - 手动绘制全部 32 个色阶：渐变、复制粘贴、撤销与重做
 - 在 paperdoll、物品图像和游戏动画中预览（人类、精灵、石像鬼和生物）
 - 颜色组合，包括尚无 ID 的新颜色
+- 程序颜色：自定义按钮、高亮、文字、背景等的颜色与渐变，并实时预览
 - 将 paperdoll、art 和游戏预览导出为 JPG
 - 读取 `.mul` 和 `.uop` 客户端文件，附带 UOP ↔ MUL 转换器
 - 每次保存前自动备份 `hues.mul`
@@ -35,20 +36,22 @@ Levy 制作的 Ultima Online hue 编辑器。调出自己的颜色，先在 pape
 
 ## 系统要求
 
-装有 .NET Framework 4 的 Windows，或带桌面环境的 64 位 (x64) Linux。还需要你自己的 Ultima Online 客户端文件。Linux 上需要安装 ICU 库 (`libicu`)，桌面发行版通常已自带。
+64 位 Windows 10 或更高版本，或带桌面环境的 64 位 (x64) Linux。还需要你自己的 Ultima Online 客户端文件。Linux 上需要安装 ICU 库 (`libicu`)，桌面发行版通常已自带。
 
 ## 构建
 
+.NET 10 SDK.
+
+Windows:
+
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
+dotnet publish linux/UODyeTub.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
-无需 SDK：脚本使用 Windows 自带的 C# 编译器。
-
-Linux 版（.NET 10 SDK）：
+Linux:
 
 ```
-dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
 ## 社区

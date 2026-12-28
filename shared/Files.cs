@@ -9,6 +9,12 @@ namespace HueEditor
     {
         public static Encoding Ansi = Encoding.Default;
 
+        public static bool SameFolder(string a, string b)
+        {
+            var compare = Path.DirectorySeparatorChar == '\\' ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
+            return string.Equals(Path.GetFullPath(a).TrimEnd('/', '\\'), Path.GetFullPath(b).TrimEnd('/', '\\'), compare);
+        }
+
         public static string Find(string dir, string name)
         {
             var path = Path.Combine(dir, name);

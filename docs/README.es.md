@@ -27,6 +27,7 @@ El programa te avisa cuando hay una versión más reciente.
 - Pintado manual de los 32 tonos, con degradados, copiar y pegar, deshacer y rehacer
 - Vista previa en paperdoll, gráfico del objeto y animación como en el juego (humano, elfo, gárgola y criaturas)
 - Conjuntos de colores, también con colores nuevos sin ID
+- Colores del programa: colores y degradados propios para botones, resaltados, texto, fondos y más, con vista previa en vivo
 - Exportación a JPG del paperdoll, el art y la vista del juego
 - Lee archivos de cliente `.mul` y `.uop`, con conversor UOP ↔ MUL
 - Copia de seguridad automática de `hues.mul` antes de cada guardado
@@ -35,20 +36,22 @@ El programa te avisa cuando hay una versión más reciente.
 
 ## Requisitos
 
-Windows con .NET Framework 4, o Linux de 64 bits (x64) con escritorio. También necesitas tus propios archivos del cliente de Ultima Online. En Linux debe estar instalada la biblioteca ICU (`libicu`); las distribuciones de escritorio suelen incluirla.
+Windows 10 de 64 bits o posterior, o Linux de 64 bits (x64) con escritorio. También necesitas tus propios archivos del cliente de Ultima Online. En Linux debe estar instalada la biblioteca ICU (`libicu`); las distribuciones de escritorio suelen incluirla.
 
 ## Compilación
 
+.NET 10 SDK.
+
+Windows:
+
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
+dotnet publish linux/UODyeTub.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
-No hace falta SDK: el script usa el compilador de C# que viene con Windows.
-
-Versión para Linux (.NET 10 SDK):
+Linux:
 
 ```
-dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
 ## Comunidad

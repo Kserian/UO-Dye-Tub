@@ -6,7 +6,6 @@ using System.Threading.Tasks;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.ApplicationLifetimes;
-using Avalonia.Media;
 using Avalonia.Styling;
 using Avalonia.Themes.Fluent;
 using Avalonia.Threading;
@@ -23,8 +22,22 @@ namespace HueEditor
         [STAThread]
         static int Main(string[] args)
         {
-            Files.Ansi = Encoding.Latin1;
-            if (args.Length == 2 && args[0] == "--makeclient") { TestClient.Make(args[1]); return 0; }
+            if (OperatingSystem.IsWindows())
+            {
+                Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
+                Files.Ansi = Encoding.GetEncoding(System.Globalization.CultureInfo.CurrentCulture.TextInfo.ANSICodePage);
+            }
+            else Files.Ansi = Encoding.Latin1;
+            if (args.Length == 2 && args[0] == "--makeclient")
+            {
+                if (File.Exists(args[1]) || Directory.Exists(args[1]) && Directory.EnumerateFileSystemEntries(args[1]).Any())
+                {
+                    Console.Error.WriteLine("--makeclient: the folder is not empty: " + args[1]);
+                    return 1;
+                }
+                TestClient.Make(args[1]);
+                return 0;
+            }
             if (args.Length == 3 && args[0] == "--selftest") return SelfTest.Run(args[1], args[2]);
             L.Language = L.Saved(Root);
             HelpOnly = args.Length == 1 && args[0] == "--help";
@@ -46,6 +59,7 @@ namespace HueEditor
             Styles.Add(fluent);
             RequestedThemeVariant = ThemeVariant.Dark;
             Ui.AddStyles(this);
+            Palette.Load(Program.Root);
             Window.WindowOpenedEvent.AddClassHandler<Window>((window, opened) => window.Activated += delegate
             {
                 var dialog = window.OwnedWindows.LastOrDefault(w => w.IsDialog && w.IsVisible);

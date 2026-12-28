@@ -27,6 +27,7 @@ Levy 制作の Ultima Online 用 hue エディターです。自分だけの色�
 - 32 段階すべてを手で塗れます：グラデーション、コピーと貼り付け、元に戻す、やり直し
 - paperdoll、アイテム画像、ゲーム内アニメーションでプレビュー（人間、エルフ、ガーゴイル、クリーチャー）
 - カラーセット（ID のない新しい色も可）
+- プログラムの色：ボタン、強調表示、文字、背景などの色とグラデーションを自由に設定（ライブプレビュー付き）
 - paperdoll、art、ゲーム内プレビューを JPG に出力
 - `.mul` と `.uop` のクライアントファイルに対応、UOP ↔ MUL コンバーター付き
 - 保存のたびに `hues.mul` を自動バックアップ
@@ -35,20 +36,22 @@ Levy 制作の Ultima Online 用 hue エディターです。自分だけの色�
 
 ## 動作環境
 
-.NET Framework 4 を備えた Windows、またはデスクトップ環境のある 64 ビット (x64) Linux。ご自身の Ultima Online クライアントファイルも必要です。Linux では ICU ライブラリ (`libicu`) が必要です。デスクトップ向けディストリビューションには通常含まれています。
+64 ビット版の Windows 10 以降、またはデスクトップ環境のある 64 ビット (x64) Linux。ご自身の Ultima Online クライアントファイルも必要です。Linux では ICU ライブラリ (`libicu`) が必要です。デスクトップ向けディストリビューションには通常含まれています。
 
 ## ビルド
 
+.NET 10 SDK.
+
+Windows:
+
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File windows\build.ps1
+dotnet publish linux/UODyeTub.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
-SDK は不要です。スクリプトは Windows 付属の C# コンパイラーを使います。
-
-Linux 版（.NET 10 SDK）：
+Linux:
 
 ```
-dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish linux/UODyeTub.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
 ## コミュニティ

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 
 namespace HueEditor
@@ -24,6 +24,14 @@ namespace HueEditor
 
         public static readonly Entry[] Entries =
         {
+            new Entry("1.6.6",
+                "Windows: program działa teraz na tym samym interfejsie co wersja na Linuksa.",
+                "Przypisz do ID: przycisk „Pierwszy wolny” wpisuje najniższy wolny numer hue.",
+                "Panele: pojedyncze okienko można zwęzić, przeciągając jego boczną krawędź.",
+                "Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.",
+                "Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.",
+                "Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.",
+                "Poprawki: AltGr+S wpisuje „ś”, bezpieczniejsze aktualizacje i konwerter, szybsza zakładka Body."),
             new Entry("1.6.5",
                 "Linux: okna startowe pojawiają się po kolei i na głównym monitorze.",
                 "Linux: kliknięcie okna pod spodem przywraca okno dialogowe na wierzch."),
