@@ -626,3 +626,4 @@ Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub
 Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	Indstillinger: nyt vindue „Programfarver” med forløb, egne farver for elementer og direkte eksempel.
 Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	En genstand, der ikke kan bæres, vises i vinduet „Visning i spillet”. Vejledningen har nye skærmbilleder.
 Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows: fra denne version kræves 64-bit Windows 10 eller nyere.
+Poprawka: rozpakowywanie plików UOP z kompresją BWT (metoda z UOFiddlera).	Rettelse: udpakning af UOP-filer med BWT-komprimering (metode fra UOFiddler).

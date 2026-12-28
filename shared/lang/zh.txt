@@ -626,3 +626,4 @@ Przyciski|OK zapisuje, Anuluj przywraca poprzedni wygląd, a „Domyślny” lub
 Opcje: nowe okno „Kolory programu” z gradientami, osobnymi kolorami elementów i podglądem na żywo.	选项：新增“程序颜色”窗口，支持渐变、各元素独立颜色和实时预览。
 Przedmiot nienoszony pokazuje się w oknie „Podgląd w grze”. Instrukcja ma nowe zrzuty ekranu.	不可穿戴物品会显示在“游戏内预览”窗口。指南更新了截图。
 Windows: od tej wersji potrzebny jest 64-bitowy Windows 10 lub nowszy.	Windows：从此版本起需要 64 位 Windows 10 或更高版本。
+Poprawka: rozpakowywanie plików UOP z kompresją BWT (metoda z UOFiddlera).	修复：BWT 压缩的 UOP 文件解包（采用 UOFiddler 的方法）。
